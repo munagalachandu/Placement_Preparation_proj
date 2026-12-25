@@ -1,0 +1,2636 @@
+id,category,credits,scheme,semester,source,syllabus_text,title
+19MA1ICMAT,BSC,4,2020,1,Sem38.pdf (Scheme 2020),,Engineering Mathematics I
+19PH1ICPHY,BSC,4,2020,1,Sem38.pdf (Scheme 2020),,Engineering Physics
+19EE1ICBEE,ESC,3,2020,1,Sem38.pdf (Scheme 2020),,Basic Electrical Engineering
+19CV1ICECV,ESC,3,2020,1,Sem38.pdf (Scheme 2020),,Elements of Civil Engineering and Mechanics
+19ME1ICEME,ESC,3,2020,1,Sem38.pdf (Scheme 2020),,Elements of Mechanical Engineering
+19PH1ILPHY,BSC,1,2020,1,Sem38.pdf (Scheme 2020),,Engineering Physics Laboratory
+19ME1ILMEL,ESC,1,2020,1,Sem38.pdf (Scheme 2020),,Mechanical Engineering Laboratory
+19HS1ILEGL,HSMC,1,2020,1,Sem38.pdf (Scheme 2020),,Language Laboratory –I (English)
+19MA2ICMAT,BSC,4,2020,2,Sem38.pdf (Scheme 2020),,Engineering Mathematics II
+19CH2ICCHY,BSC,4,2020,2,Sem38.pdf (Scheme 2020),,Engineering Chemistry
+19CS2ICPIC,ESC,3,2020,2,Sem38.pdf (Scheme 2020),,C Programming for Problem Solving
+19EC2ICBEE,ESC,3,2020,2,Sem38.pdf (Scheme 2020),,Basic Electronics
+19ME2ICEGR,ESC,3,2020,2,Sem38.pdf (Scheme 2020),,Engineering Graphics
+19CH2ILCHY,BSC,1,2020,2,Sem38.pdf (Scheme 2020),,Engineering Chemistry Laboratory
+19CS2ILPIC,ESC,1,2020,2,Sem38.pdf (Scheme 2020),,C Programming Laboratory
+19HS2ILEGL,HSMC,1,2020,2,Sem38.pdf (Scheme 2020),,Language Laboratory –II (English)
+20AI3DCDMS,Core,3,2020,3,Sem38.pdf (Scheme 2020),,Discrete Mathematical Structures
+20AI3DCDSA,Core,4,2020,3,Sem38.pdf (Scheme 2020),"Module
+ 1. Basic Concepts: Introduction to Data Structure and its
+ classification, the need for Data structure, Algorithm
+ 10 CO1
+ specification, performance analysis & measurements,
+ Pointer, Array, Structure and union,Sparse Matrices,
+ dynamic memory allocation.
+ 2. Stacks And Queues: Introduction to Stacks, Stacks Using
+ Dynamic Arrays, Conversion of Infix expression to Postfix
+ expression, Evaluation of Postfix Expressions, Introduction 10 CO2
+ to Queues, Types of Queue: Ordinary queue, Circular
+ Queues & Double ended queue, Application of stacks and
+ Queues.
+ 3. Linked Lists: Definition of Linked lists and Chains, Types
+ of Linked List: Singly Linked List, Circular Singly Linked
+ 10 CO3
+ List, Doubly Linked Lists & Circular doubly linked list,
+ Application of Linked List.
+4. Trees: Introduction to Binary Trees, Properties of Binary
+ Tree, Operation on Binary Tree, Traversals in Binary 10 CO4
+ Trees, Binary Search Tree, Expression Trees, Heaps.
+5. Efficient Binary Search Trees: Optimal Binary Search
+ Trees, AVL Trees, Properties of AVL tree, Construction of
+ 10 CO5
+ AVL tree, Red-Black Trees, Properties of red black tree,
+ Construction of red black tree.",Data Structures with Applications
+20AI3DCPYP,Core,3,2020,3,Sem38.pdf (Scheme 2020),"1. Python Basics: Variables, expressions, and statements: Values and types, Variables,
+ Variable names and keywords, Statements, Operators and operands, Expressions, Order
+ of operations, Modulus operator, String operations, Asking the user for input, Comments,
+ Choosing mnemonic variable names, Debugging, Conditional execution, Boolean
+ expressions, Logical operators, Conditional execution, Alternative execution, Chained
+ conditionals, Nested conditionals, Catching exceptions using try and except, Short-circuit
+ 8 CO 1
+ evaluation of logical expressions Functions: Function calls, Built-in functions, Type
+ conversion functions, Random numbers, Math functions, Adding new functions,
+ Definitions and uses, Flow of execution, Parameters and arguments, Fruitful functions
+ and void functions, Why functions Iteration: Updating variables, The while statement,
+ Infinite loops, break, Finishing iterations with continue, Definite loops using for, Loop
+ patterns, Counting and summing loops, Maximum and minimum loops
+ 2. Strings: A string is a sequence, Getting the length of a string using len, Traversal through
+ a string with a loop, String slices, Strings are immutable, Looping and counting, The in
+ operator, String comparison, string methods, Parsing strings, Format operator Lists: A list
+ is a sequence, Lists are mutable, Traversing a list, List operations , List slices, List
+ methods, Deleting elements , Lists and functions, Lists and strings, Parsing lines, Objects 8 CO 2
+ and values, Aliasing, List arguments Dictionaries: Dictionary as a set of counters,
+ Dictionaries and files, Looping and dictionaries, Advanced text parsing Tuples:
+ Immutable, Comparing tuples, Tuple Assignment, Dictionaries and Tuples, Multiple
+ Assignments with Dictionaries, Using Tuples as keys in Dictionary
+ 3. Object-Oriented Programming: Managing Larger Programs, Getting Started, Using
+ Objects, Starting with Programs, Subdividing a Problem – Encapsulation, Our First
+ Python Object, Classes as Types, Object Lifecycle, Many Instances, Inheritance, Classes 8 CO 3
+ and Methods, Operator overloads Exceptions: Exception Class Hierarchy, User-Defined
+ Exceptions
+ 4. Regular expressions: Character matching in regular expressions, Extracting data using
+ regular expressions, combining searching and extracting, Escape character Files: 8 CO 4 & CO 5
+ Persistence, Opening files, Text files and lines, Reading files, Searching through a file,
+ Letting the user choose the file name, Using try, except, and open, Writing files.
+ 5. Databases: How to Use a Database, Working With a Database , Using SQL to Query a
+ Database, Python and SQLite, Creating an SQLite DB, Pulling Data from a DB, SQLite
+ 8 CO 6
+ Database Files. Visualizing Data: Building a OpenStreetMap from geocoded Data,
+ Visualizing networks and interconnections, Visualizing mail data",Python Programming
+20AI3DCOPS,Core,3,2020,3,Sem38.pdf (Scheme 2020),"1. Overview-Introduction: What operating systems do; Operating System
+ Structure, Operating System operations. System Structures: Operating 08 CO1
+ System Services; System calls; Types of System calls.
+ 2. Process Management-Process Concept: Process concept; Process
+ scheduling; Process Scheduling: Basic concepts; scheduling criteria;
+ 08 CO2
+ Scheduling algorithms: FCFS, Pre-emptive and Non-preemtive SJF,
+ Priority Scheduling and Round Robin Scheduling
+ 3. Process Coordination- Synchronization: The Critical section problem,
+ Semaphores; Classical problems of synchronization: Bounded-Buffer
+ Problem, Reader‘s-Writer‘s Problem. Deadlocks: System model; CO3
+ 08
+ Deadlock characterization; Methods for handling deadlocks; Deadlock CO4
+ prevention; Deadlock avoidance; Deadlock detection and recovery from
+ deadlock.
+ 4. Memory Management-Memory Management Strategies: Background;
+ Contiguous memory allocation; Paging; Virtual Memory management: CO5
+ 08
+ Background; Demand paging; Page replacement
+ Algorithms:FIFO,LRU,OPTIMAL
+ 5. Storage Management-File System: File concept; Access methods;
+ Protection. Secondary Storage Structures: Overview of Mass storage
+ 08 CO6
+ structures; Disk scheduling algorithms. System Protection: Goals of
+ protection, Principles of protection, Domain of protection, Access matrix.",Operating System
+20AI3DCSWE,Core,3,2020,3,Sem38.pdf (Scheme 2020),"Unit s s
+ 1. Overview: FAQ's about software engineering, Professional and ethical responsibility;
+ Socio-Technical systems: Emergent system properties; Systems engineering;
+ Organizations, people and computer systems, Legacy systems. Software Processes: 8 CO
+ Software Process Models- waterfall model, Evolutionary development, component-based 1
+ SoftwareEngineering. Process iteration- Incremental delivery, Spiral Development.
+ Requirements Engineering: Functional and non-functional requirements; User
+ requirements; System requirements; Interface specification; The software requirements 8 CO
+ document. System Models: Context models; Behavioral models; Data models; Object 2
+ models; Structured methods.
+ Software Design
+ Architectural Design: Architectural design decisions; System organization; Modular
+ 3 decomposition styles; Control styles. Introduction to UML: Class diagram, Use Case 8 CO
+ diagram, Activity Diagram, Data Flow diagram, Sequence diagram, State diagram. 3
+ Software Development: Agile methods; Extreme programming, Rapid CO
+ 4 SoftwareDevelopment, Software Prototyping. Introduction to Design 8 4
+ thinking, Actionable Strategy, &
+ C
+ O
+ Act to Learn. Dev Ops: Introduction, Pillars of DevOps- Collaboration, Affinity,
+ 5 Tools and
+ Scaling. Exposure to the open source tools.
+ Verification and Validation, Software Testing:
+ 8 CO
+ Planning; Software inspections; Software Testing: System testing, Component 6
+ testing, Test case design, Test automation. Exposure to the open source testing tools.",Software Engineering
+20AI3DCWBT,Core,3,2020,3,Sem38.pdf (Scheme 2020),"Contents of the COs
+ s
+ Unit
+ 1. Fundamentals and Introduction to XHTML: Internet, WWW, Web Browsers, Web
+ Servers,URLs, Basic Markup and Syntax, Images, Hypertext links, Lists, Tables, Forms. 08 CO1
+ 2. Cascading Style Sheets (CSS): Introduction, Basics of CSS, Style and Style sheets,
+ 08 CO2
+ Selectors,Properties (font, list, color), Box Model.
+ 3. HTML5 and JavaScript: HTML5 (New Tags, New Inputs, Elements). Java Script:
+ JavaScript Basics, Screen Output and Keyboard Input, Control Statements, Functions, 08 CO3
+ Arrays, JavaScript Objects.
+ 4. DOM and DOM Events: Accessing and modifying DOM, Events and Event Handlers,
+ Related events, DOM 2 Event model. 08 CO4
+ Dynamic documents with JavaScript.
+ 5. React Framework: Fundamentals of React (till React DOM), Styling in React: CSS in React, CO5,
+ 08
+ Deploying a React Application. 6",Web Technologies
+20AI3DLDSL,Lab,2,2020,3,Sem38.pdf (Scheme 2020),,Data Structures Laboratory with Applications
+20AI3DLPWL,Lab,2,2020,3,Sem38.pdf (Scheme 2020),,Python and Web (Laboratory)
+20AI4DCFMC,Core,3,2020,4,Sem38.pdf (Scheme 2020),"Eigen Values and Eigen Vectors: Review of Characteristic
+ Equation, Eigen Values and Eigen Vectors, Diagonalization,
+ 1 08 CO1
+ Orthogonal Transformation, Quadratic to Canonical and Its
+ Applications. (RBT Levels:L1&L2)
+ Vector Spaces: Vector spaces and Subspaces. Null Spaces,
+ Column Spaces and Linear Transformation. Linearly independent
+ 2 sets; Bases, Dimension of Vector Space, Rank. Applications. 08 CO2
+ (RBT Levels:L1&L2)
+ Statistics: Statistics Modeling: Analyzing a data – Mean, Mode, CO3,
+ 08
+ Median, Standard Deviation-Combination of two groups, CO4
+ 3 correlation, Covariance, Linear regression and its application.
+ (RBT Levels:L1&L2) regression. Application Problems
+ Probability Distributions: Types of variables, Probability Mass &
+ Density function, Mean & Variance of random and continuous
+ variable, Geometric distribution, Poisson distribution& CO5
+ 4 08
+ Exponential and Normal distributions, and its application. (RBT
+ Levels:L1&L2)
+ Sampling Distribution and Optimization Technique : Sampling
+ distribution, Central limit theorem, Sampling with & without
+ replacement, Confidence limits for means, Student‘s t
+ 5 distribution, Gradient descent algorithms-batch, mini batch, 08 CO6
+ stochastic, their performance comparison. (RBT
+ Levels:L1&L2)Gradient descent algorithms-batch, mini batch,
+ stochastic, their performance comparison.
+Self-Study Components:
+  Module 1: Explore on Complex Eigenvectors
+  Module 2: σ properties and its applications
+  Module 3: Statistics-Measures of central tendency
+  Module 4: Probability Concepts-Addition and Multiplication law of probability
+  Module 5: F-test and 2-test",Foundation in Mathematics for Computing
+20AI4DCDAA,Core,4,2020,4,Sem38.pdf (Scheme 2020),"What is an algorithm, Fundamentals of Algorithmic Problem
+ Solving. Fundamentals of the Analysis of Algorithm
+ Efficiency: The Analysis Framework, Asymptotic and Basic 10 CO1
+ Efficiency Classes, Mathematical Analysis of Non recursive, CO2
+ Algorithms Mathematical Analysis of Recursive Algorithms.
+ Divide-And-Conquer: Introduction, Master theorem, Quick
+ sort, Mergesort, Multiplication of Large Integers and Strassen‘s
+ Matrix Multiplication.
+ DECREASE-AND-CONQUER: Representation of Graphs,
+ 10 CO3
+ 2 Insertion Sort, Depth-First Search and Breadth-First Search,
+ CO4
+ Topological Sorting.
+ Competitive Programming Practices on Divide-And-Conquer
+ and Decrease-And-Conquer.
+ Space And Time Trade-Offs: Introduction, Sorting by
+ Counting, Input Enhancement in String Matching.
+ CO3
+ Dynamic Programming: Introduction, Warshall‘s and Floyd‘s 10
+ 3 CO4
+ Algorithms, Travelling sales person problem.
+ CO5
+ Competitive Programming Practices on Dynamic
+ Programming
+ Graph Algorithms: Flow networks, Max Flow Min cut
+ theorem.
+ CO3
+ Greedy Technique: Introduction, The Bellman – Ford 10
+ 4 CO4
+ Algorithm, Prim‘s Algorithm, Kruskal‘s Algorithm, Dijkstra‘s
+ CO5
+ Algorithm,An activity-selection problem, Huffman codes.
+ Competitive Programming Practices on Greedy Technique
+ The Limitations Of Algorithm Power And Coping: Lower-
+ Bound Arguments, Decision Trees, P, NP, and NP Complete
+ Problems.
+ Backtracking& Branch-And-Bound: nqueens problem, sum CO3
+ 10
+ 5 of subset, assignment problem. Approximation Algorithms CO5
+ for NP-Hard Problems.
+ Competitive Programming Practices on Backtracking and
+ Branch and Bound",Design and Analysis of Algorithms
+20AI4DCMLA,Core,3,2020,4,Sem38.pdf (Scheme 2020),"1. Introduction to Machine Learning: What Is Machine Learning?,
+ Why Use Machine Learning?, Types of Machine Learning Systems:
+ Supervised/Unsupervised Learning, Instance-Based Versus Model-
+ Based Learning, Main Challenges of Machine Learning. 8
+ CO1
+ 2. Linear Regression: Simple Linear Regression: Estimating the
+ Coefficients, assessing the Accuracy of the Coefficient
+ Estimates,assessing the accuracy of the Model ; Multiple Linear
+ Regression: Estimating the Regression Coefficients ,some Important 8
+ Questions; Model Interpretation, Goodness of fit, Assumption CO2
+ validation, Categories as predictors-i)Label Encoding,ii)interaction,
+ Model Subset (model Selection)
+ 3. Logistic regression:Why not linear regression,The Logistic model:
+ Estimating the Regression Coefficients,Making Predictions,Multiple CO3
+ Logistic Regression,Logistic Regression for >2 Response Classes . 8
+ Goodness of fit-i)Confusion matrix ii)Precision iii)Recall iv)F1 Score
+ v)ROC / AUC
+ 4. Decision Tree: Entropy, GINI,Working of single Decision Tress,The
+ C5.0 Algorithm,CART and CHAID algorithm,Pruning (ML-2) 8 CO4
+ 5. Clustering: The Challenge of Unsupervised Learning, Principal
+ components CO5,
+ Analysis: What Are Principal Components?,Another Interpretation of CO6
+ Principal Components,More on PCA,Other Uses for Principal
+ Components; Clustering Methods : K-Means Clustering ,Hierarchical
+ Clustering,Practical Issues in Clustering.
+Text books:
+1. Hands-on Machine Learning with Scikit-Learn, Keras, and TensorFlow Concepts, Tools,
+ and Techniques to Build Intelligent Systems by Aurélien Géron
+2. An Introduction to Statistical Learning, with Applications in R (2013), by G.James, D.",Machine Learning with Applications
+20AI4DCCOJ,Core,3,2020,4,Sem38.pdf (Scheme 2020),"Fundamentals of Java, Programming in Java, Tools available 8
+ 1 for Java programming, Building application in Java CO1
+ Object oriented mechanism in Java, Class, Constructor, 8
+ 2 Inheritance, Polymorphism in Java, Access Specification. CO2
+ Interfaces, Packages, Exception handling in Java, Thread and 8
+ 3 Multithreading, Application development in Java. CO3
+ String handling, String Constructors, String Operations,
+ Character Extraction, String Comparison, Searching and 8
+ 4 Modifying Strings, StringBuffer, StringBuilder. CO4
+ Java AIML(Artificial Intelligence Markup Language),
+ 5 Understanding NLP, Using the AIML Package, Creation of 8 CO5
+ simple chatbots.",Core JAVA
+20AI4DCCON,Core,3,2020,4,Sem38.pdf (Scheme 2020),"Introduction to Computer Networking Concepts: Layered
+ Network Protocol Architectures; Personal, Local, Metropolitan
+ and Wide Area Networks; Telecommunications and Cellular
+ Networks overview. 08 CO1
+ Physical Layer: Basics of communications; Physical media types
+ 1 and their important bandwidth and bit-error-rate characteristics;
+ Wired and Wireless media including copper cables, optical fiber
+ and wireless.
+ Use of Packet Tracer Online to understand the networking devices
+ and their connection.
+ Data Link Layer and Logical Link Control (LLC) sub-layer:
+ Framing; Error control including Bit-parity, CRC and Hamming
+ Codes; Reliable transmission and Automatic Repeat Request
+ (ARQ) protocols including Stop-and-Wait, Go-back-N, Selective
+ Repeat. Performance analysis of ARQ protocols. Example 08
+ CO2
+ protocols such as HDLC and PPP.
+ Medium Access Control (MAC) sub-layer: Shared media
+2 systems; Bus, Star and Ring topologies; TDMA, FDMA, CSMA,
+ CSMA/CD, Ethernet and IEEE 802.3; IEEE 802.11 including
+ CSMA/CA protocols; Performance analysis; Shared and
+ Switched Ethernet; Related protocols such as ICMP, NAT, ARP
+ and RARP.
+ Implementation of DLL error detection and control schemes in
+ JAVA
+ Network Layer: Internet Protocol (IP) suite; Hierarchical
+ network architectures; IPv4 and IPv6 addressing and headers;
+ Routing protocols including distance-vector and link-state
+ approaches; Interior and Exterior Gateway Protocol concepts;
+ Routing Algorithms including Dijkstra's algorithm and 08 CO3
+ distributed Bellman-Ford algorithm; Example protocols: OSPF,
+ RIP, BGP.
+ Presentation of social graphs and networks based on the
+ protocols learnt.
+ Transport Layer: Reliable end-to-end transmission protocols;
+ UDP header; Details of TCP header and operation including
+ options headers and congestion control; TCP variants such as
+ 08 CO4
+4 Reno, Tahoe, Vegas, Compound and CUBIC.
+ Application Layer: Socket Interface and Socket programming;
+ Example protocols such as DNS, SMTP, FTP, and HTTP.
+ Real time multimedia application of TCP and HTTP
+ Definition and Characteristics of IoT, Physical Design of IoT:
+ Things in IoT, IoT Protocols, Logical Design of IoT: IoT
+ functional Blocks, IoT Communication Blocks, IoT
+ Communication APIs, IoT Enabling Technologies: WSN, Cloud
+ Computing, Big Data Analysis, Communication Protocols,
+ Embedded Syestems.
+ Basics of Arduino: The Arduino Hardware, The Arduino IDE,
+ Basic Arduino Programming.
+ 5 Home automation, Smart cities, Smart Environment, IoT in 08 CO5
+ Energy, Logistics, Agriculture, Industry and Health & Life style
+ secors. Case Studies: A Case study of Internet of Things Using
+ Wireless Sensor Networks and Smartphones, Security Analysis
+ of Internet-of-Things: A Case Study of August Smart Lock,
+ OpenIoT platform.
+ Certification or MOOC on IoT",Computer Networks
+20AI4DCDBM,Core,3,2020,4,Sem38.pdf (Scheme 2020),"Introduction: Introduction; An example; Characteristics of Database
+ approach; Advantages of using DBMS approach; Data models,
+ schemas and instances; Three-schema architecture and data
+ 1. independence;
+ 8 CO1
+ Entity-Relationship Model: An Example Database Application;
+ Entity Types, Entity Sets, Attributes and Keys; Relationship types,
+ Relationship Sets, Roles and Structural Constraints; Weak Entity
+ Types, sample ER Diagrams.
+ Relational Model and Relational Algebra: Relational Model
+ CO2
+ 2. Concepts, Unary Relational Operations: SELECT and PROJECT;
+ 8 &
+ Relational Algebra Operations from Set Theory; Binary Relational
+ CO4
+ Operations: JOIN and DIVISION.
+ SQL: SQL Data Definition and Data Types; Specifying basic
+ CO3
+ 3. constraints in SQL; Basic queries in SQL; More complex SQL
+ 8 &
+ Queries. Insert, Delete and Update statements in SQL, Views in
+ CO4
+ SQL, Database programming issues and techniques.
+ Database Design: Informal Design Guidelines for Relation
+ Schemas; Functional Dependencies; Normal Forms Based on CO2
+ 4.
+ Primary Keys; General Definitions of Second and Third Normal 8 &
+ Forms. CO5
+ NoSQL Databases:MongoDB: CRUD and Nesting, Indexing,
+ Aggregating, Mapreduce, Replica Sets, Sharding, GeoSpatial, and
+ GridFS;hbase;redis;neo4j
+ Database Connectivity: Using the mysql Client Program: Setting Up
+ a MySQL User Account, Creating a Database and a Sample Table,
+ What to Do if mysql Cannot Be Found, Specifying mysql Command
+ Options, Executing SQL Statements Interactively, Executing SQL
+ Statements Read from a File or Program, Controlling mysql Output
+ Destination and Format, Using User-Defined Variables in SQL
+ Statements;
+ 5. Writing MySQL-Based Programs: Connecting, Selecting a
+ 8 CO5
+ Database, and Disconnecting, Checking for Errors, Writing Library
+ Files, Executing Statements and Retrieving Results, Handling
+ Special Characters and NULL Values in Statements, Handling
+ Special Characters in Identifiers, Identifying NULL Values in
+ Result Sets, Techniques for Obtaining Connection Parameters; Big
+ Data Analytics and NoSQL; Database Connectivity and Web
+ Technologies.",Database Management Systems
+20AI4DLMLL,Lab,3,2020,4,Sem38.pdf (Scheme 2020),,Machine Learning Lab with Applications
+20AI4DLDBL,Lab,2,2020,4,Sem38.pdf (Scheme 2020),,Database Management Systems Laboratory with Minor project
+20HS4ICKAN,HSS,1,2020,4,Sem38.pdf (Scheme 2020),,Kannada/CIPE
+20HSS4ICCIP,HSS,1,2020,4,Sem38.pdf (Scheme 2020),,Kannada/CIPE
+20MA4IMMAT,MAT,0,2020,4,Sem38.pdf (Scheme 2020),,"Advanced Mathematics-II (lateral entry, non-credit)"
+19HS5ICMEP,HSS,3,2020,5,Sem38.pdf (Scheme 2020),"1 MANAGEMENT: Introduction – Meaning – nature and characteristics of 06 CO1
+ Management, Scope and Functional areas of management – Management as CO2
+ a science, art and profession – Management & Administration – Roles of
+ Management, Levels of Management.
+ PLANNING: Nature, importance and purpose of planning process –
+ Objectives – Types of plans.
+ 2 ORGANIZING AND STAFFING: Nature and purpose of organization – 10 CO1
+ Principles of organization – types of organization – Departmentation – CO2
+ Committees-Centralization Vs Decentralization of authority and
+ responsibility – Span of control – MBO and MBE (Meaning Only) Nature
+ and importance of staffing. (Case studies discussion)
+ 3 DIRECTING & CONTROLLING: Meaning and nature of directing – 06 CO3
+ Leadership styles, Motivation (Definition),characteristics, motivational CO4
+ theories (Maslow‘s theory, theory ‗X‘ and ‗Y‘), Meaning and steps in
+ controlling – Essentials of a sound control system – Methods of establishing
+ control (in brief).
+ 4 ENTREPRENEUR: Meaning of Entrepreneur; Evolution of the Concept, 08 CO3
+ Functions of an Entrepreneur, Types of Entrepreneur, and Entrepreneur – an CO4
+ emerging Class. Stages in entrepreneurial process; Role of entrepreneurs in
+ Economic Development; Entrepreneurship – its Barriers, EDP and its
+ objectives (Case studies discussion, role play / group discussion)
+ 5 SMALL SCALE INDUSTRY: Definition; Characteristics; Objectives; 10 CO5
+ Scope; role of SSI in Economic Development. Advantages of SSI, Steps CO6
+ to start an SSI, Impact of Liberalization, Privatization, Globalization on
+ S.S.I, Effect of WTO/GATT.
+ Overview of detailed project report/profile.
+ Startup India: Benefits, Policies. Action plan- simplification and
+ Handholding, Funding Support and incentives, Industry-Academia
+ Partnership and Incubation.
+ Salient features of Karnataka Startup Policy 2015-2020, Strategies
+ encouraging entrepreneurship through NAIN. Venture capitalist, SSI
+ funding schemes by banks and financial institutions, Government of India
+ Initiatives on Thrust Areas,
+ (Related case studies, supporting videos)
+ SELF-STUDY COMPONENT:
+ Preparation of
+ Project
+ report/Profile Note:
+ 1. At the end of the course students should have cultivated the ability to prepare project profile based on
+ their selectedbusiness idea.
+2. One Credit is allocated to project profile prepared by students.
+3. Project profile/report shall be submitted before the end of the course.
+ Contents /Structure of project report/profile:
+1. Introduction
+2. Market potential
+3. Basis and pre assumptions
+4. Implementation schedule
+5. Technical aspects
+6. Financial aspects and analysis
+ 8. Details of machinery and equipment/ service suppliers",Management & Entrepreneurship
+20AI5DCBDA,Core,4,2020,5,Sem38.pdf (Scheme 2020),,Big Data Analytics
+20AI5DCAML,Core,4,2020,5,Sem38.pdf (Scheme 2020),"1. Time Series Forecasting: Stationarity of Data, Time Series Decomposing, Moving
+ average, Exponential Smoothening, Holt-Winters Algorithm, ARIMA model and 10 CO1
+ Components
+2. Ensemble Technique-1:Bagging, Boosting, Voting, GBM (GradientBoosting
+ Machines), Evaluating Ensemble classifier, Random Forest Algorithm, Gradient
+ Boosting Algorithm, XG- Boost. CO2
+ Recommendation Systems: Algorithmic ingredients of a Recommendation Engine, 10
+ Dimensionality Reduction.
+3. Introduction to Neural Network:Deep Feedforwd Networks-What is neural network?,
+ How neural networks works? Gradient descent, Stochastic Gradient descent, Perceptron, 10
+ Multilayer Perceptron, Back Propagation.
+ CO3
+4. Convolutional Networks: The Convolution Operation, Motivation, Poooling, Convolution
+ and Pooling as an Infinitely Strong Prior, Variants of the Basic Convolution Function,
+ Structured Outputs, DataTypes, Efficient Convolution Algorithms, Random or Unsupervised CO4
+ Features, The Neuro scientific Basis for Convolutional Networks, Convolutional Networks and
+ the History of Deep Learning Implementation of CNN for real world problems 10
+5. Introduction to Recurrent Neural Networks (RNN)
+ What are Recurrent Neural Networks(RNNs)?, Understanding a Recurrent Neuron in Detail,
+ Long Short-Term Memory(LSTM),Back propagation Through Time(BPTT),
+ Implementation of RNN in Keras.
+ CO4,5
+ Sequence-to-Sequence Models for Building Chatbot:Hand Written Digits and 10
+ letters Classiﬁcation Using CNN Code Implementation, Importing all of the
+ dependencies, Defining the hyper parameters, Building a simple deep neural
+ network,Convolution in keras, Pooling, Drop out technique, Data augmentation.",Advanced Machine Learning
+20AI5DCCOC,Core,3,2020,5,Sem38.pdf (Scheme 2020),"CO5
+ Microsoft cloud offerings
+Unit Contents of the Unit Hours COs
+1. UNDERSTANDING CLOUD COMPUTING: Cloud Computing –
+ History of Cloud Computing – Cloud Architecture – Cloud Storage – Why Cloud
+ Computing Matters – Advantages/Disadvantages of Cloud Computing – Types of
+ 08 CO1
+ Cloud – Architecture of Cloud– Cloud Services- Web-Based Application – Pros
+ and Cons of Cloud Service
+ Development
+2. UNDERSTANDING CLOUD COMPUTING: Hardware and
+ Infrastructure: Clients – Security – Network –Services; Accessing theCloud: 08 CO2
+ Platforms – Web Applications – Web API; Cloud Storage
+3. USING CLOUD PLATFORM: Understanding Abstraction and
+ Virtualization– Capacity Planning – Exploring Platform as a Service – 08 CO3
+ Using Google web services
+4. CLOUD SERVICES AND APPLICATIONS : Understanding
+ CO4,
+ Service Oriented Architecture– Moving Applications to the cloud –Working 08
+ CO5
+ with cloud based storage – Working with productive software
+5. DEVELOPING APPLICATIONS, THIN CLIENTS AND
+ MIGRATION: Develop applications using Google, Microsoft – 08 CO5
+ Google App Engine – Microsoft Windows Azure – Virtualizing your
+ Organization – Server Solutions",Cloud Computing
+20AI5DEPDC,Dept Elective-A,3,2020,5,Sem38.pdf (Scheme 2020),"1. Introduction: Parallel Processing – Shared Memory
+ Multiprocessing
+ – Distributed Shared Memory – Message Passing ParallelComputers. 8
+ Processes & Shared Memory Programming
+ CO1
+ Processes - Shared Memory Programming – General Model Of Shared
+ Memory Programming – Forking-Creating Processes –Joining Processes
+ - Process Model Under UNIX.
+ 2. Basic Parallel Programming Techniques:
+ Loop Splitting – Ideal Speedup – Spin-Locks, Contention And Self-Scheduling.
+ Scheduling : Loop Scheduling – Variations On Loop Scheduling –Self- 8
+ CO2
+ Scheduling – Variations On Self-Scheduling
+ 3. Thread-Based Implementation
+ Thread Management – The POSIX Thread Application Programmer Interface-
+ Synchronization Primitives in POSIX- Example With Threads – Attributes Of
+ Threads – Mutual Exclusion With Threads –Mutex Usage Of Threads – Thread 8 CO3
+ Implementation – Events And Condition Variables – Deviation Computation
+ With Threads – Java
+ Threads.
+4. Programming Using the Message Passing Paradigm
+ Principles of Message-Passing Programming. The Building
+ Blocks: Send and Receive Operations. MPI: The Message
+ Passing Interface.Topologies and Embedding. 8 CO4
+ Overlapping Communication with Computation. CollectiveCommunication and
+ Computation Operations.
+5. Algorithms For Parallel Machines
+ Models Of Computation – Analysis Of Parallel Algorithms – Prefix 8
+ CO5
+ Computation – Histogram Computation – Parallel Reduction – Sorting
+ Networks - Matrix Multiplication",Parallel & Distributed Computing
+20AI5DEIRO,Dept Elective-A,3,2020,5,Sem38.pdf (Scheme 2020),"INTRODUTION TO ROBOTS: automation and its types, History and
+ evaluation of robotics, Definition of robots, Robotic Manipulators, Types of
+ 1 robots, Generations of robots, Laws of robotics, Classification of robots and 08 CO1
+ its applications, Classification of robots and its applications, Specifications
+ of robots
+ ROBOT ANATOMY: Anatomy of robots, Drive systems, Actuators and
+ 2 power Transmission system, Types of drives and its application, Hydraulic 08 CO2
+ drives, Pneumatic drives, Electric drives, hybrid drives, Robot activation and
+ feedback components.
+ SENSORS IN ROBOTICS : Touch Sensors, Tactile Sensors, Proximity and
+ Range sensors, Sensor Based Systems, Force sensor, Light sensors, Pressure
+ 3 sensors, Ultrasonic sensors, Infrared sensors, Pots, Encoders, Position & 08 CO3
+ Velocity Sensors, Materials used for robot design and its
+ properties, Transmission devices in robots and its types, End effectors, Types
+ of end effectors.
+ ROBOT CONTROLLERS AND PROGRAMMING: Classification of
+ tools and grippers, Types Tools and grippers actuations,
+ 4 08 CO4
+ Controller and its types, Need for controller in robotics, Robot programming
+ and the languages.
+ ROBOT APPLICATIONS: Industrial applications of robots, Medical,
+ Household, Entertainment, space, Underwater, Defense, Environmental and 08 CO5
+ economic issues in robot applications, Advantages and disadvantages of
+ Robotization.",Introduction to Robotics
+20AI5DEMIA,Dept Elective-A,3,2020,5,Sem38.pdf (Scheme 2020),"Fundamentals of Medical Image Processing Principles of Image Formation
+ – Coordinate System: Body – Scanner – Scene – Structure – Display; Image
+ Enhancement using Histogram Processing – Noise Suppression: Image
+ 1 Filtering:Gaussian Filtering – Median Filtering – Unsharp Masking– 08 CO1
+ Adaptive Filtering Edge Detection-Image Quality
+ Metrics – Image Artifacts – Linear Filtering – Convolution and Correlation-
+ Algorithms to remove noise
+ Segmentation and Morphological Operations
+ Image Segmentation – Region Based – Edge Based – Morphological
+ Operations – Dilation –Erosion – Chain code – Feature Extraction.
+ Radiography and Magnetic Resonance Imaging
+ 2 X-rays; interaction of x-ray beam with tissue; X-ray detectors; X-ray 08 CO2
+ detectors in CT; Data acquisition in CT; image reconstruction; spiral CT –
+ MRI - Image acquisition and reconstruction;interaction with tissue; slice
+ selection; basic pulse sequences; 3D-imaging; fast imaging
+ methods;functional imaging
+ Ultrasonic Imaging
+ Physics of acoustic waves propagation in tissues; generation and detection
+ of ultrasound; B-mode;M-mode; TM-mode processing; date acquisition.-
+ Types of noise – Noise Removal
+ 3 08 CO3
+ Nuclear Medical Imaging and Diagnosis
+ Cancer Diagnosis – Monitor the effects of chemo therapy on tumor volume
+ – Cardiovascular disease – to examine the blood flow to the
+ heart muscle –
+ Machine Intelligence
+ Data labelling – Feature Computation and selection – The learning process
+ – Neuronal algorithms: Bayes Classifier, Linear Classifier, Decision trees ,
+4 Random forests, Neural networks to diagnose a wide variety of medical 08 CO4
+ conditions such as screening for common cancers- classify tumors in PET
+ images/ –– Automated CT Scanners - Deep
+ learning architectures for segmentation – U-Net
+5 Future Trends in Medical Imaging 08 CO5
+ Optical Imaging – Optical Coherence Tomography – Diffuse Reflectance
+ and Trans illumination Imaging – Model Based and Multiscale Analysis-
+ Diffusion Tensor Imaging – Thermography –
+ Microwave imaging",Machine Intelligence for Medical Image Analysis
+20AI5DEAIR,Dept Elective-A,3,2020,5,Sem38.pdf (Scheme 2020),,Algorithms for Intelligence Web and Information Retrieval
+20AI5DEBLC,Dept Elective-B,3,2020,5,Sem38.pdf (Scheme 2020),"INTRODUCTION TO BLOCKCHAIN Blockchain- A history of
+ Blockchain-how the computation environment evolved, What is a Blockchain,
+ Problems with centralized system, Centralized vs decentralized vs distributed,
+ Blockchain as Public Ledgers, Bitcoin and Blockchain, Technology behind
+ bitcoin—The Blockchain, Blockchain 2.0 and Smart Contracts, Block in a
+ 1. 8 CO1
+ Blockchainsecuring data, Structure of a Block, Block Header, The blockchain
+ Replicas, Distributed Consensus, Permission less consensus and Permissioned
+ Model of Blockchain 2.0, Cryptographically secured Hash Function,
+ Cryptographically secured chain of blocks, Properties of a hash function-Hash
+ pointer, Merkle tree and its use
+ BITCOIN AND CRYPTOCURRENCY A basic crypto primitives: Digital
+ signature, reducing signature size, introduction to cryptocurrency using digital
+ signature and hashchain, What is bitcoin, Creation of bitcoins, Payments and
+ 2. 8 CO3
+ double spending, FORTH – How FORTH works, Bitcoin Scripts , Bitcoin P2P
+ Network, Transaction in Bitcoin Network , Block Mining in bitcoin network,
+ Block Flooding, Block propagation and block relay,
+ BITCOIN CONSENSUS Introduction to Consensus, Distributed consensus,
+ Consensus in a Bitcoin network, Proof of Work (PoW)- Cryptographic Hash as
+ PoW, Hashcash PoW, Bitcoin PoW, Tempering of PoW- Sybil attacks, DoS
+ 3. attacks, PoW power consumption, monopoly problem- Proof of Stake, Proof of 8 CO4
+ Burn, Proof of Elapsed Time. Basics of PoET, Mining bitcoin, Difficulty in
+ mining, Hash rate vs difficulty, Mining Pool, Permissioned model of blockchain
+ and use cases, Design issues for Permissioned Blockchains, State
+ machine replication, smart contract state machine – crowd funding, Distributed
+ state machine replication,
+ DISTRIBUTED CONSENSUS, HYPER LEDGER FABRIC &
+ ETHERUM : Consensus algorithm- RAFT Consensus, PAXOS consensus,
+ Byzantine general model, Byzantine general problem, Lamport-Shostak-Pease,
+ CO4 &
+ 4. Practical Byzantine Fault Tolerance. Introduction to hyperledger fabric v1.1, 8
+ CO5
+ Architecture of Hyperledger fabric v1.1, Ethereum: Ethereum network, EVM,
+ Transaction fee, Mist Browser, Ether, Gas, Solidity, Smart contracts, Truffle-
+ Design and issue Crypto currency, Mining, DApps, DAO.
+ BLOCKCHAIN APPLICATIONS Understanding business problems,
+ understanding the participants, Building communities in blockchain network,
+ 5. 8 CO5
+ Blockchain in Financial services, Supply chain management, revolutionizing
+ global trade.",Block chain
+20AI5DEDAM,Dept Elective-B,3,2020,5,Sem38.pdf (Scheme 2020),"1. INTRODUCTION Relation To Statistics, Databases- Data Mining
+ Functionalities-Steps In Data Mining Process-Architecture Of A Typical Data
+ 08 CO1
+ Mining Systems- Classification Of Data Mining Systems - Overview Of Data
+ Mining Techniques.
+2. DATA PREPROCESSING Why Preprocessing, Cleaning, Integration,
+ Transformation, Reduction, Discretization, Concept Hierarchy Generation,
+ Data Mining Primitives, Query Language, Graphical User Interfaces,
+ 08 CO2
+ Architectures, Concept Description, Data Generalization, Characterizations,
+ Class Comparisons, Descriptive Statistical Measures.
+3. ASSOCIATION RULES Association Rule Mining, Single-Dimensional
+ Boolean Association Rules from Transactional Databases, Multi-Level
+ 08 CO3
+ Association Rules from Transaction Databases
+4. PREDICTIVE MODELING Classification and Prediction, Issues, Decision
+ Tree Induction, Bayesian Classification, Association Rule Based, Other
+ CO3,
+ Classification Methods, Prediction, Classifier Accuracy, Cluster Analysis, 08
+ 4,5
+ Types of data, Categorization of methods, Partitioning methods, Outlier
+ Analysis.
+5. RECENT TRENDS Mining Complex Data Types:Mining Sequence Data:
+ Time-Series, Symbolic Sequences, and Biological Sequences, Mining Graphs
+ and Networks,Mining Other Kinds of Data.Other Methodologies of Data
+ Mining :Statistical Data Mining,Views on Data Mining Foundations,Visual CO4,
+ 08
+ and Audio Data Mining .Data Mining Applications: Data Mining for Financial 5
+ Data Analysis,Data Mining for Retail and Telecommunication Industries
+ ,Data Mining in Science and Engineering,Data Mining for Intrusion Detection
+ and Prevention,Data Mining and Recommender Systems.",Data mining
+20AI5DEIEAI,Dept Elective-B,3,2020,5,Sem38.pdf (Scheme 2020),,Design Patterns
+20AI5DEGRA,Dept Elective-B,3,2020,5,Sem38.pdf (Scheme 2020),"1. Introduction to Computer Graphics:Computer Graphics Pipeline, Raster
+ Images, Coordinate-Reference Frames, Coordinate systems, Graphics Output
+ 08 CO1
+ Primitives and algorithms.
+2. Interactive 3D Graphics Functions:3D coordinate systems, Homogeneous Co-
+ ordinate systems, 3D Linear transformations – Affine - Rotation, Translation,
+ Scale, Reflection and Shear; General Composite Transformations,
+ 08 CO2
+ Transformations Between Coordinate Systems, 3D Viewing pipeline.
+3. 3D Modeling -The Camera Transformations - Orthographic, isometric,
+ Perspective, and stereo-graphic views. 3D representation - Polygon, Plane
+ 08 CO3
+ Equations, Wire-frame, Curves - Splines and Bezier curves, Boundary
+ representation.
+ 3D Modeling - II Triangle Meshes, Constructing a torus, Procedural models,
+ Fractal models, Grammar-based models, Octrees, Sweep, Boundary
+ representations – Splines, Bézier curve
+4. 3D Rendering - Back face detection, Z-buffer method, Painter's algorithm,
+ scan-line algorithm, BSP-trees, Area sub-division method, Basic illumination
+ CO3,
+ Models. 08
+ 3D Rendering - II Color models, Polygon- Rendering Methods, Shading, Flat,
+ Phong and Gouraud, Virtual reality rendering
+5. 3D Animation-Principles of Animation, Design of Animation Sequences,
+ Keyframing, Deformations, Character Animation, Physics-Based Animation,
+ Procedural Techniques, Motion Specifications, Direct Motion Specification,
+ Morphing CO4
+ 08",3D Graphics and Animation
+20AI5DLCBL,Lab,2,2020,5,Sem38.pdf (Scheme 2020),,Cloud & Big Data Laboratory with Minor-project
+20AI5DLAML,Lab,2,2020,5,Sem38.pdf (Scheme 2020),,Advanced Machine Learning Lab with applications
+20AI5DCETG,Core (CIE only),2,2020,5,Sem38.pdf (Scheme 2020),,Emerging Technologies
+19HS6ICEEM,HSS,3,2020,6,Sem38.pdf (Scheme 2020),"1 Introduction to Engineering economics - Engineering Decision makers, 8 CO1
+ Engineering and Economics, Problem solving and Decision making, Intuition CO2
+ and Analysis, Tactics & Strategy.
+ Time value of Money – Interest, Interest rate, simple interest & Compound
+ interest, Nominal and Effective interest rate, Cash- flow diagrams for
+ different situations, Numerical Exercises.
+ 2 Present Worth Comparison - Conditions for present worth comparisons, 8 CO3
+ Present worth by the 72 rule, Basic Present worth comparisons, Present worth
+ equivalence, Net Present worth, Assets with equal and unequal lives, Future
+ worth comparison, Pay back comparison, Numerical Exercises.
+ 3 Equivalent Annual Worth Comparisons –Structure of a capital recovery 8 CO3
+ annuity, Equivalent Annual Worth ,Comparison methods, Situations for CO4
+ Equivalent Annual Worth Comparison, Consideration of asset life,
+ comparison of assets with equal and unequal lives, Use of sinking fund
+ method ,Annual average cost method, Equivalent annual cost method, ,
+ Numerical Exercises.
+ Rate of Return Calculations: Rate of return, Minimum acceptable rate
+ of return, IRR, ERR, Numerical Exercises on Rate of return calculations.
+ 4 Depreciation: Meaning of depreciation, Causes of Depreciation, methods of 8 CO5
+ computing depreciation, Straight line method of depreciation, Declining
+ balance method, Sum of year‘s digits method and Sinking fund method.
+ Breakeven analysis: Introduction to breakeven analysis, calculation of
+ BEQ, BEP, Numerical Exercises.
+ 5 Replacement Analysis: Deterioration, obsolescence, inadequacy, Economic 8 CO6
+ life for cycle replacements, individual replacement, Numerical Exercises.
+ Costing: Elements of cost, Components of cost, preparation of cost sheet,
+ Numerical Exercises.
+SELF-STUDY COMPONENT/ASSIGNMENT:
+Unit-1: Law of demand and supply, Law of returns.
+Unit-2: Comparison of assets with infinite lives.
+Unit-3: Rate of return calculations by using ERR method.
+Unit-4: Depreciation computations by using double declining balance method
+Unit-5: Group replacement analysis.",Engineering Economics
+20AI6DCCYS,Core,4,2020,6,Sem38.pdf (Scheme 2020),"Introduction to Cybercrime: Cybercrime: Definition and Origins of the s
+ Word, Cybercrime and Information Security, Who are Cybercriminals?
+ Classifications of Cybercrimes, Cybercrime: The Legal Perspectives,
+ Cybercrimes: Perspective, Cybercrime and the Indian ITA 2000, A Global CO1,C
+ Perspective on Cybercrimes, Cybercrime Era: Survival Mantra for the O3
+ Netizens. Cyber offenses: How Criminals Plan Them: How Criminals Plan 10
+ the Attacks, Social Cyber stalking Cyber cafe and Cybercrimes, Botnets:
+ The Fuel for Cybercrime, Attack Vector, Cloud Computing.
+ Tools and Methods Used in Cybercrime: Introduction, Proxy Servers and
+ Anonymizers, Phishing, Password Cracking, Key loggers and Spywares,
+ Virus and Worms, Trojan Horses and Backdoors, Steganography, DoS and
+ 2 DDoS Attacks, SQL Injection, Buffer Overflow, Attacks on Wireless CO1
+ Networks. Phishing and Identity Theft: Introduction, Phishing, Identity
+ 10
+ Theft (ID Theft).
+ Risk Management: Introduction, An Overview of Risk Management, Risk
+ Identification, Risk Assessment, Risk Control strategies, Selecting a Risk
+ Control Strategy, Quantitative versus Qualitatative Risk Control Practices,
+ 3 Risk Management Discussion Points, Recommended Risk Control CO2
+ Practices. Record Layer Protocol 10
+ Understanding Computer Forensics: Introduction, Historical Background
+ of Cyber forensics, Digital Forensics Science, The Need for Computer
+ Cyber forensics and Digital Evidence, Forensics Analysis of E- Mail, Digital
+ 4 Forensics Life Cycle, Chain of Custody Concept, Network Forensics, CO4
+ Approaching a Computer Forensics Investigation, Setting up a 10
+ Computer Forensics Laboratory: Understanding the Requirements,
+ Computer Forensics and Steganography, Relevance of the OSI 7 Layer
+ Model to Computer Forensics, Forensics and Social Networking Sites:
+ The Security/Privacy Threats, Computer Forensics from Compliance
+ Perspective, Challenges in Computer Forensics, Special Tools and
+ Techniques, Forensics Auditing, Anti forensics.
+ The Legal Perspectives on Cybercrimes and Cyber security: The legal
+ landscape around the world. Need of Cyber laws in the Indian context.
+ 5 The Indian IT Act. Digital signatures and The Indian IT Act. Amendments 10 CO5
+ to The Indian IT Act. Cybercrime and Punishment.",Cyber Security
+20AI6DCIOT,Core,3,2020,6,Sem38.pdf (Scheme 2020),,Internet of Things
+20AI6DCMLP,Core,3,2020,6,Sem38.pdf (Scheme 2020),"1. Intro to MLOPs (6 Hours)
+ Unit
+ What is MLOPs? Machine Learning Life Cycle, 6
+ MLOPs Motivation: High-level view, MLOPs challenges
+ MLOPs Components, MLOPs maturity models
+ Detailed MLOPs and stages –Versioning, Testing, Automation (CI/CD),
+ Reproducibility, Deployment, Monitoring.
+ MLOPs tool ecosystem, Different Roles involved in MLOPs
+ ML Pipeline Vs Automation Pipeline, Introduction to CI and CD
+ Steps involved in the CI/CD implementation in ML lifecycle and workflow
+ 2. Intro to Git and GitHub (8 hours)
+ Overview of Git, Understanding branching strategies and repo, 8
+ Standard GIT branching strategies (development, feature, bug, release,
+ UAT), Practicing important Git commands (LINUX)
+ Intro to github, Create github account, Github action overview
+ 3. Intro to Docker and Kubernetes Docker Foundation
+ Kubernetes Overview, Kubernetes Architecture, Kubernetes Resources, 8
+ Kubernetes Deployment Strategy
+ 4. Intro to Azure DevOps (6 hours) 10
+ ML Software serving processes, Adoption of DevOps practices in ML world,
+ Complexities involved in MLOPs (Difference for regular Software
+ Engineering), Intro to CI / CD for Machine Learning, Tools for CI / CD for
+ ML, Intro to Cloud Environment
+ Spinning resource with Azure Cloud, Automation with CI/CD,
+ YAML coding
+ 5. Azure MLOPs (12 hours) 8
+ Azure Machine learning studio, Azure ML components
+ Fully automated end-to-end CI/CD ML pipelines, Customer Churn
+ Prediction, Serialize the model, Introduction to Streamlit - Streamlit
+ HTML CSS, Create a basic Streamlit app,
+ Web hosting for the app, Interacting with ML app with Get/POST methods,
+ Introduction to Model Monitoring, Post deployment challenges",MLOps
+20AI6DENLP,Dept Elective-C,3,2020,6,Sem38.pdf (Scheme 2020),"s s
+ Introduction :
+ INTRODUCTION Origins and challenges of NLP–Language
+ 1. Modeling: 8 CO1
+ Grammar-based LM, Statistical LM, Regular Expressions, Finite-
+ State Automata – English Morphology, Transducers for lexicon and
+ rules, Tokenization, Detecting, Correcting Spelling Errors, Minimum
+ Edit Distance
+ Word Level Analysis :
+ Unsmoothed N-grams, Evaluating N-grams, Smoothing,
+ Interpolation and Backoff, Word Classes, Part-of-Speech Tagging, 8 CO2
+ 2.
+ Rule-based, Stochastic, Transformation-based tagging, Issues in PoS
+ tagging, Hidden Markov and, Maximum Entropy models.
+ Syntactic Analysis :
+ Context-Free Grammars, Grammar rules for English, Treebanks,
+ Normal Forms for grammar, Dependency Grammar – Syntactic
+ 3. Parsing, Ambiguity, Dynamic Programming parsing, Shallow parsing 8 CO3
+ – Probabilistic CFG, Probabilistic CYK, Probabilistic, Lexicalized
+ CFGs ,Feature structures, Unification of feature structures.
+ Semantics and Pragmatics : CO4
+ 4. Requirements for representation, First-Order Logic, Description Logi 8
+ – Syntax-Driven Semantic analysis, Semantic attachments – Word &
+ Senses, Relations between Senses, Thematic Roles, selectional CO5
+ restrictions, Word Sense Disambiguation, WSD using Supervised,
+ Dictionary & Thesaurus, Bootstrapping methods , Word Similarity us
+ Thesaurus and Distributional methods.
+ Discourse Analysis and Lexical Resources :
+ Discourse segmentation, Coherence – Reference Phenomena,
+ Anaphora Resolution using Hobbs and Centering Algorithm, –
+ 5 Coreference Resolution, Resources: Porter Stemmer, Lemmatizer, 8 CO5
+ . Penn Treebank, Brill‘s Tagger, WordNet, PropBank, FrameNet,
+ Brown Corpus, British National Corpus (BNC)
+ Text books:
+1. Daniel Jurafsky, James H. Martin―Speech and Language Processing: An Introduction to
+ Natural Language Processing, Computational Linguistics and Speech, Pearson Publication,
+ 2014.
+2. Steven Bird, Ewan Klein and Edward Loper, ―Natural Language Processing with Python, First
+ Edition, OReilly Media, 2009.",Natural Language Processing
+20AI6IEIAI,Institutional Elective-1,3,2020,6,Sem38.pdf (Scheme 2020),,Introduction to Artificial Intelligence
+20AI6DCMIP,Project,3,2020,6,Sem38.pdf (Scheme 2020),,Mini Project
+20AI6DLMOL,Lab,2,2020,6,Sem38.pdf (Scheme 2020),,MLOps Lab
+20AI6DLCSL,Lab,2,2020,6,Sem38.pdf (Scheme 2020),,Cyber Security Applications Lab
+20AI7DCAIN,Core,4,2020,7,Sem38.pdf (Scheme 2020),"Module-1: Introduction and History: What is AI? , Foundation of AI,History of AI, State of the
+1 Art in AI 10 C01
+ Intelligent Agents: Agents and Environments, Good Behavior: Concept
+ of Rationality, Nature of Environments, Structure of Agents
+ Solving Problem by Searching: Problem Solving Agents: Well-defined problems and solutions,
+ Formulating problems
+ Example Problems: Toy problems, Real-world problems
+ Module-2: ,
+2 Searching for solutions: Infrastructure for search algorithms, Measuringproblem-solving 10 CO2
+ performance
+ Adversarial Search and Games: Game Theory- Game Theory, Optimal Decision in Games,
+ Heuristic Alpha–Beta Tree Search, Monte Carlo Tree Search
+ Module-3: Logical Agents: Knowledge Based Agents, The WumpusWorld, Logic,
+ Propositional Logic: A Very Simple Logic, propositional Theorem Proving, Effective Propositional
+3 10 CO3
+ Model Checking, Agents Based on Propositional Logic
+ Module-4: Knowledge Representation: Ontological Engineering, Categories and Objects, Events,
+4 10 CO4
+ Mental Events and Mental Object, Reasoning system for categories, Reasoning with Default
+ Information
+ Module-5: Planning: Definition of Classical Planning, Algorithms for Planning with State- Space
+ Search, Planning Graphs, other Classical Planning Approaches, and Analysis of Planning approaches.
+ 5 The Ethics of AI- Introduction, Unfair and Illegal Discrimination, Privacy, Surveillance Capitalism, 10 CO5
+ Right to Life, Liberty and Security of Persons, AI for Good and the SDGs",Artificial Intelligence
+20AI7DEGAI,Dept Elective-D,3,2020,7,Sem38.pdf (Scheme 2020),"1. Introduction to text mining,Text Preprocessing,N-grams,Text Normalization – Tokenization, Stemming and
+ Lemmatization,Regex Basics,Bag of word Models,Text Vectorization,DTM and TDM,Text Corpus and
+ Wordcloud,Dimensionality reduction,Singular Value Decomposition,Handling Sparsity,Text multiclass
+ 08
+ classification,Text clustering with K-means and DBSCAN, Embeddings,TF,TF-IDF,Word2Vec,RNN
+ 2. Attention mechanism:Why attention,Self-attention,
+ Encoders and Decoders,Variational encoders, Introduction to BERT,BERT Architecture,Boltzmann machine
+ 08
+ network, Generative Modelling:Generative Modelling and AI,Generative Modelling Framework
+ 3. Representation learning,GANs (Generative Adversarial Network),Autoregressive Models: LSTM.
+ RNN Extensions:Stacked RNN,Gated RNN, Bidirectional RNN. 08
+ Diffusion Models,Transformers:GPT,T5, GPT 3, GPT-4, Controllers, training Controllers
+4 Large Language Models,Transfer Learning,Introduction to Energy based models, Content Generation – music
+ Pixel CNN: Masked Convolution, Mixture Distribution
+ 08
+5. Reinforcement Learning, Prompt Engineering, Multimodal Models, DALLE architecture, LLAMMA
+ architecture,The future of Gen AI,Gen AI Ethics and Challenges
+ 08",Generative AI
+20AI7DEBIN,Dept Elective-D,3,2020,7,Sem38.pdf (Scheme 2020),"1. Basics of Bioinformatics
+ Introduction to Bioinformatics, Goals, Scope, Applications in biological science and medicine and Limitations,
+ a) Sequence Databases b) Structure Databases c) Special Databases and applications: Mapping databases –
+ genome wide maps. Chromosome specific human maps. Applications of these databases. Database Similarity
+ 08
+ Searching: Unique Requirements of Database Searching. Heuristic Database searching, Basic Local Alignment
+ Search Tool (BLAST), FASTA, Comparison of FASTA and BLAST, Database Searching with the Smith–
+ Waterman Method.
+ 2. Sequence Alignment
+ Evolutionary basis, Homology vs Similarity, Similarity vs Identity. Types of Sequence alignment - Pairwise and
+ Multiple sequence alignment, Alignment algorithms, Scoring matrices, Statistical significance of sequence
+ 08
+ alignment. Multiple Sequence Alignment: Scoring function, Exhaustive algorithms, Heuristic algorithms,
+ Practical issues. Profiles and Hidden Markov Models: Position-Specific scoring matrices, Profiles, Markov
+ Model and Hidden Markov Model.
+ 3. Motifs and Domains
+ Motif and Domain databases, Identification of Motifs and Domains in Multiple Sequence Alignment using
+ Regular expressions, Motif and Domain Databases statistical models, Protein Family databases, Motif Discovery
+ in unaligned sequences. Sequence logos. Gene and Promoter Prediction: Promoter and Regulatory elements in
+ 08
+ Prokaryotes and Eukaryotes. Promoter and Regulatory element prediction – algorithms. Gene prediction. Gene
+ prediction in Prokaryotes and Eukaryotes. Categories of Gene Prediction Programs. Prediction algorithms.
+ Discussions with case studies.
+ 4 Molecular Phylogenetics
+ Phylogenetics Basics. Molecular Evolution and Molecular Phylogenetics - Terminology, Gene Phylogeny v/s
+ Species Phylogeny, Forms of Tree Representation. Phylogenetic Tree Construction Methods and Programs -
+ 08
+ Distance-Based Methods, CharacterBased Methods. Phylogenetic Tree evaluation methods. Phylogenetic
+ analysis software and algorithms. Bootstrap methods.
+ 5. Future techniques in bioinformatics
+ Genetic Programming, Cellular Automata, Hybrid Methods 08
+ Case study implementation",Bioinformatics
+20AI7DEIFR,Dept Elective-D,3,2020,7,Sem38.pdf (Scheme 2020),"1. Introduction to Information Retrieval Systems: Definition of Information Retrieval System, Objectives of
+ Information Retrieval Systems, Functional Overview, Relationship to Database Management Systems, Digital
+ Libraries and Data Warehouses 08
+ Information Retrieval System Capabilities:
+ Search Capabilities, Browse Capabilities, Miscellaneous Capabilities
+ 2. Cataloging and Indexing: History and Objectives of Indexing, Indexing Process, Automatic Indexing,
+ Information Extraction
+ Data Structure: Introduction to Data Structure, Stemming Algorithms, Inverted File Structure, N-Gram Data
+ 08
+ Structures, PAT Data Structure, Signature File Structure, Hypertext and XML Data Structures, Hidden
+ Markov Models
+ 3. Automatic Indexing: Classes of Automatic Indexing, Statistical Indexing, Natural Language, Concept
+ Indexing, Hypertext Linkages
+ Document and Term Clustering: Introduction to Clustering, Thesaurus Generation, Item Clustering,
+ 08
+ Hierarchy of Clusters
+ 4 User Search Techniques: Search Statements and Binding, Similarity Measures and Ranking, Relevance
+ Feedback, Selective Dissemination of Information Search, Weighted Searches of Boolean Systems, Searching
+ the INTERNET and Hypertext 08
+ Information Visualization: Introduction to Information Visualization, Cognition and Perception, Information
+ Visualization Technologies
+ 5. Text Search Algorithms: Introduction to Text Search Techniques, Software Text Search Algorithms,
+ Hardware Text Search Systems
+ Multimedia Information Retrieval: Spoken Language Audio Retrieval, Non-Speech Audio Retrieval,
+ Graph Retrieval, Imagery Retrieval, Video Retrieval 08",Information Retrieval
+20AI7DESCP,Dept Elective-D,3,2020,7,Sem38.pdf (Scheme 2020),"1. INTRODUCTION TO SOFT COMPUTING:Introduction-Artificial Intelligence-Artificial Neural Networks-Fuzzy Systems-
+ Genetic Algorithm and Evolutionary Programming-Swarm Intelligent Systems-Classification of ANNs-McCulloch and Pitts
+ 08
+ Neuron Model-Learning Rules: Hebbian and Delta- Perceptron Network-Adaline Network-Madaline Network.
+ 2. ARTIFICIAL NEURAL NETWORKS:Back propagation Neural Networks - Kohonen Neural Network -Learning Vector
+ Quantization -Hamming Neural Network - Hopfield Neural Network- Bi-directional Associative Memory -Adaptive Resonance
+ Theory Neural Networks- Support Vector Machines - Spike Neuron Models. 08
+ 3. FUZZY SYSTEMS :Introduction to Fuzzy Logic, Classical Sets and Fuzzy Sets - Classical Relations and Fuzzy Relations -
+ Membership Functions -Defuzzification - Fuzzy Arithmetic and Fuzzy Measures - Fuzzy Rule Base and Approximate
+ 08
+ Reasoning - Introduction to Fuzzy Decision Making.
+ 4 GENETIC ALGORITHMS:Basic Concepts- Working Principles -Encoding- Fitness Function - Reproduction - Inheritance
+ Operators - Cross Over - Inversion and Deletion -Mutation Operator - Bit-wise Operators -Convergence of Genetic Algorithm. 08
+ 5. HYBRID SYSTEMS 9
+ Hybrid Systems -Neural Networks, Fuzzy Logic and Genetic -GA Based Weight Determination - LR-Type Fuzzy Numbers -
+ Fuzzy Neuron - Fuzzy BP Architecture - Learning in Fuzzy BP- Inference by Fuzzy BP - Fuzzy ArtMap: A Brief Introduction 08
+ - Soft Computing Tools - GA in Fuzzy Logic Controller Design - Fuzzy Logic Controller",Soft Computing
+20AI7DEQTC,Dept Elective-E,3,2020,7,Sem38.pdf (Scheme 2020),"1. INTRODUCTION AND BACKGROUND: Overview, Computers and the Strong Church–Turing Thesis, The Circuit
+ Model of Computation, A Linear Algebra Formulation of the Circuit Model, Reversible Computation
+ LINEAR ALGEBRA AND THE DIRAC NOTATION: The Dirac Notation and Hilbert Spaces, Dual Vectors, 08
+ Operators, The Spectral Theorem, Functions of Operators, Tensor Products, The Schmidt Decomposition Theorem
+2. QUBITS AND THE FRAMEWORK OF QUANTUM MECHANICS: The State of a Quantum System, Time-
+ Evolution of a Closed System, Composite Systems, Measurement, Mixed States and General Quantum Operations,
+ Mixed States, Partial Trace, General Quantum Operations. 08
+3. A QUANTUM MODEL OF COMPUTATION: The Quantum Circuit Model, Quantum Gates, 1-Qubit Gates,
+ Controlled-U Gates, Universal Sets of Quantum Gates, Efficiency of Approximating Unitary Transformations,
+ Implementing Measurements with Quantum Circuits, SUPERDENSE CODING AND QUANTUM 08
+ TELEPORTATION: Superdense Coding, Quantum Teleportation, An Application of Quantum Teleportation.
+4 INTRODUCTORY QUANTUM ALGORITHMS: Probabilistic Versus Quantum Algorithms, Phase Kick-Back,
+ The Deutsch Algorithm, The Deutsch–Jozsa Algorithm, Simon‘s Algorithm, Grover‘s Quantum Search Algorithm.
+ 08
+5. QUANTUM ERROR CORRECTION: Classical Error Correction, The Error Model, Encoding, Error Recovery, The
+ Classical Three-Bit Code, Fault Tolerance, Quantum Error Correction, Error Models for Quantum Computing,
+ Encoding, Error Recovery, Three- and Nine-Qubit Quantum Codes, The Three-Qubit Code for Bit-Flip Errors, The
+ Three-Qubit Code for Phase-Flip Errors, Quantum Error Correction Without Decoding, The Nine-Qubit Shor Code, 08
+ Fault-Tolerant Quantum Computation, Concatenation of Codes and the Threshold Theorem.",Quantum Computing
+20AI7DEAVR,Dept Elective-E,3,2020,7,Sem38.pdf (Scheme 2020),"1. Introduction to Virtual Reality (VR) Virtual Reality and Virtual Environment, Computer graphics, Real time
+ computer graphics, Flight Simulation, Virtual environment requirement, benefits of virtual reality, Historical
+ 08
+ development of VR, Scientific Landmark
+ 2. Computer Graphics and Geometric Modelling The Virtual world space, positioning the virtual observer, the
+ perspective projection, human vision, stereo perspective projection, Color theory, Conversion From 2D to 3D,
+ 3D space curves, 3D boundary representation, Simple 3D modelling, 3D clipping, Illumination models, 08
+ Reflection models, Shading algorithms, Geometrical Transformations: Introduction, Frames of reference,
+ Modelling transformations, Instances, Picking, Flying, Scaling the VE, Collision detection
+ 3. Virtual Environment Input/Output Devices: Input (Tracker, Sensor, Digital Gloves, Movement Capture, Video
+ based Input, 3D Menus & 3D Scanner, etc.), Output (Visual/Auditory/Haptic Devices)
+ Generic VR system: Introduction, Virtual environment, Computer environment, VR technology, Model of
+ interaction, VR Systems,
+ Animating the Virtual Environment: Introduction, The dynamics of numbers, Linear and Nonlinear 08
+ interpolation, the animation of objects, linear and non-linear translation, shape & object in between, free from
+ deformation, particle system
+ Physical Simulation: Introduction, Objects falling in a gravitational field, Rotating wheels, Elastic collisions,
+ projectiles, simple pendulum, springs, Flight dynamics of an aircraft
+ 4 Augmented Reality (AR) Taxonomy, Technology and Features of Augmented Reality, AR Vs VR, Challenges
+ with AR, AR systems and functionality, Augmented Reality Methods, Visualization Techniques for Augmented 08
+ Reality, Enhancing interactivity in AR Environments, Evaluating AR systems
+ 5. Development Tools and Frameworks Human factors: Introduction, the eye, the ear, the somatic senses
+ Hardware: Introduction, sensor hardware, Head-coupled displays, Acoustic hardware, Integrated VR systems
+ Software: Introduction, Modelling virtual world, Physical simulation, VR toolkits, Introduction to VRML
+ 08",Augmented Reality /Virtual Reality
+20AI7DESNA,Dept Elective-E,3,2020,7,Sem38.pdf (Scheme 2020),"1. Social Network Perspective, Fundamentals concepts in Network Analysis: Sociogram, Sociometry. Social
+ Network Data: Types of Networks: One-Mode, Two-Mode, Affiliation, Ego-centered and Special Dyadic
+ Networks, Network Data, Measurement and Collection
+ 08
+ Notations for Social Network Data: Graphs, Directed, Singed, Valued graphs, Multigraph, Relations and
+ Matrices.
+ 2. Centrality and Prestige: Prominence: Actor-Centrality, Prestige, Group-Centrality, Prestige, Non directional
+ Relations-Degree, Closeness, Betweenness, Eigen Vector Centrality, Directional Relations-Centrality, Prestige.
+ Structural Balance and Transitivity: Structural Balance: Signed Non directional, Signed Directional Relations, 08
+ Checking for Balance, Index for Balance, Clusterability-Theorems, Clustering Coefficient and Transitivity
+ 3. Cohesive Subgroups: Social Group and Subgroup-Notation, Subgroups Based on Complete Mutuality: Clique,
+ Reachability and Diameter: n-cliques, n-clans and n-clubs, Subgroups Based on Nodal Degree: k-plexes, k-
+ cores, Measures of Subgroup Cohesion, Community detection using Subgroups and Betweenness
+ 08
+ Roles and Positions: Structural Equivalence: Definition, Social Roles and , Positional Analysis, Measuring
+ Structural Equivalence, Representation of Network Positions, Block Models-Introduction, Network Positions
+ and roles-Introduction
+ 4 Dyadic and Triadic Methods: Dyads: Definitions, Dyad Census, Index, Simple Distributions, Triads: Random
+ Models and Substantive Hypotheses, Triad Census, Distribution of a Triad Census- Mean and Variance, Testing 08
+ Structural Hypotheses
+ 5. Models in Social Network: Small world network, Watt Strogatz networks, statistical models for social networks,
+ network evaluation model, Preferential attachment, power law, Random Model : Erdos -Renyi model, Barabasi 08
+ Albert model, Epidemic model, Case study: Text and opinion Analysis",Social Network Analysis
+20AI7DEBUI,Dept Elective-E,3,2020,7,Sem38.pdf (Scheme 2020),"1. BUSINESS INTELLIGENCE:Effective and timely decisions – Data, information and knowledge – Role of
+ mathematical models – Business intelligence architectures: Cycle of a business intelligence analysis – Enabling factors
+ 08
+ in business intelligence projects – Development of a business intelligence system – Ethics and business intelligence.
+ 2. KNOWLEDGE DELIVERY:The business intelligence user types, Standard reports, Interactive Analysis and Ad Hoc
+ Querying, Parameterized Reports and Self-Service Reporting, dimensional analysis, Alerts/Notifications, Visualization:
+ Charts, Graphs, Widgets, Scorecards and Dashboards, Geographic Visualization, Integrated Analytics, Considerations: 08
+ Optimizing the Presentation for the Right Message.
+ 3. EFFICIENCY:Efficiency measures – The CCR model: Definition of target objectives- Peer groups – Identification of
+ good operating practices; cross efficiency analysis – virtual inputs and outputs – Other models. Pattern matching –
+ 08
+ cluster analysis, outlier analysis
+ 4 BUSINESS INTELLIGENCE APPLICATIONS:Marketing models – Logistic and Production models – Case studies.
+ 08
+ 5. FUTURE OF BUSINESS INTELLIGENCE:Future of business intelligence – Emerging Technologies, Machine
+ Learning, Predicting the Future, BI Search & Text Analytics – Advanced Visualization – Rich Report, Future beyond 08
+ Technology.",Business Intelligence
+19AI7IESEE,Institutional Elective-2,3,2020,7,Sem38.pdf (Scheme 2020),,Software Engineering Essentials
+20AI7ICPR1,Project,2,2020,7,Sem38.pdf (Scheme 2020),,Project Phase –I
+20AI7DLNLL,Lab,2,2020,7,Sem38.pdf (Scheme 2020),,NLP Lab with Minor - Project
+20AI8ICPR2,Project,12,2020,8,Sem38.pdf (Scheme 2020),,Project Work Phase - II
+20AI8ICTHS,Seminar,2,2020,8,Sem38.pdf (Scheme 2020),,Technical Seminar
+20AI8ICHSS,Mandatory,2,2020,8,Sem38.pdf (Scheme 2020),,Swachh Bharath/Training/Innovation and Social Skills/MOOCs
+20AI8ICINT,Internship,2,2020,8,Sem38.pdf (Scheme 2020),,Internship
+22MAT31A,BSC,3,2022,3,38SS22A.pdf (Scheme 2022),"#
+ Vector spaces and Subspaces, Null Spaces, Column Spaces and Linear Transformation,
+ 1 Linearly independent sets, Bases, Dimension of Vector Space, Rank- Case Study. 8
+ Eigenvalues and Eigenvectors: Review of Characteristic Equation, Eigen Values and
+ Eigen Vectors, Diagonalization, Orthogonal Transformation, Quadratic to Canonical-
+ 2 8
+ Case Study.
+ Statistics: Analyzing a data – Mean, Mode, Median, Standard Deviation- Combination of
+ 3 two groups, correlation, Covariance, Linear regression- Case Study. 8
+ Types of variables, Probability Mass & Density function, Mean & Variance of
+ 4 random and continuous variable, Geometric distribution, Poisson distribution & 8
+ Exponential and Normal distributions- Case Study.
+ 5 Sampling Distribution and Optimization Techniques: Sampling distribution, Central limit
+ theorem, Sampling with & without replacement, Confidence limits for means, Student’s 8
+ t- distribution.
+ Convex Optimization, Gradient Descent algorithms - Batch, Mini batch, Stochastic, their
+ performance comparison- Case Study.",Mathematics for Computer Science
+22AI32,PCC,3,2022,3,38SS22A.pdf (Scheme 2022),"Introduction and History: What is AI? Foundation of AI, History of AI, State of the Art.
+ 1 Intelligent Agents: Agents and Environments, Good Behavior: Concept of Rationality,
+ Nature of Environments, Structure of Agents. 08
+ Module-2: Solving Problem by Searching: Problem Solving Agents: Well-defined problems
+ and solutions, Formulating problems, Example Problems: Toy problems, Real-world
+ 2 08
+ problems.
+ Searching for Solutions: Infrastructure for search algorithms, Measuring problem- solving
+ performance, Uninformed Search Strategies: Breadth-first search, Uniform-cost search, 08
+ 3 Depth- first search, Depth limited search, Iterative deepening depth-first search, Bidirectional
+ Search, Introduction to informed search.
+ Module-4: Logic-Based Knowledge Representation and Reasoning: Propositional Logic:
+ Syntax, semantics, truth tables, inference, Predicate Logic: Syntax, quantifiers, semantics,
+ 4 08
+ Translating English to FOL, Inference in FOL: Unification, Modus Ponens, Forward and
+ Backward Chaining, Use cases: Rule- based expert systems
+ Module-5: Knowledge Representation and Responsible AI: Ontological Engineering,
+ Categories and Objects, Events and Temporal Reasoning, Mental Events and Mental Object.
+ 5 08
+ Responsible AI and Ethics (Integrated): Bias, fairness, transparency, Accountability and
+ human-in-the-loop systems, Explainability and SDG alignment (especially SDG 16).",Introduction to Artificial Intelligence
+22AI33,IPCC,4,2022,3,38SS22A.pdf (Scheme 2022),"Introduction to Databases: Introduction, An Example, Characteristics of Database
+ approach, Advantages of using DBMS approach, Wen not to use a DBMS Database
+ System Concepts and Architecture: Data models, Schemas and instances, Three schema
+ architecture and data independence Database languages and interfaces, The database
+ 1 system environment. 8
+ SQL: SQL Data Definition and Data Types specifying basic constraints in SQL, Basic
+ retrieval queries in SQL, Insert, Delete and Update statements in SQL, Additional features
+ of SQL, More complex SQL Queries, Specifying Constraints as Assertions and Triggers,
+ Views (Virtual Tables) in SQL, Schema Change Statement in SQL.
+ Data Modeling using the Entity-Relationship(ER) model: Using High-Level
+ Conceptual Data Models for Database Design, A sample Database Application, Entity
+ types, Entity Sets, Attributes, and Keys, Relationship Types, Relationship Sets, Roles and
+ 2 8
+ Structural Constraints, Weak Entity types, Refining the ER Design, ER Diagrams, Naming
+ Conventions and Design Issues, Relationship Types of Degree Higher than two, Relational
+ Database Design using ER-to-Relational Mapping
+ Relational Data Model and Relational Database Constraints: Relational Model
+ Concepts, Relational Model Constraints and Relational Database Schemas, Update
+ Operations, Transactions and Dealing with Constraint Violations. Relational Algebra:
+ 3 Unary Relational Operations, SELECT, and PROJECT, Relational Algebra Operations 8
+ from Set Theory Binary Relational Operations: JOIN and DIVISION, Additional
+ Relational Operations, Examples of Queries in Relational Algebra.
+ Database Design Theory and Normalization: Informal Design Guidelines for Relation
+ Schemas, Functional Dependencies, Normal Forms Based on Primary Keys, General
+ 4 8
+ Definitions of Second and Third Normal Forms, Boyce-Codd Normal Form, Fourth
+ Normal Form, Fifth Normal Form.
+ Transaction Processing, Concurrency Control, and Recovery: Introduction to
+ Transaction Processing, Transaction and System Concepts, Desirable Properties of
+ Transactions, Two-Phase Locking Techniques for Concurrency Control
+ Introduction to NoSQL & Evolution: Limitations of RDBMS for Big Data & ML
+ workflows, CAP Theorem (Consistency, Availability, Partition Tolerance), Overview of
+ NoSQL – Characteristics, Need, and Use in AI/ML. 8
+ Types of NoSQL Databases : Overview and Examples: Document-based, Key-Value
+ Stores , Column-family Stores, Graph Databases
+ Working with Mongo DB – Basics: Mongo DB architecture and features, Collections
+ v/s Tables, Documents v/s Rows, CRUD operations with Mongo DB Shell / Compass,
+ Data Modeling and schema design.
+Laboratory Hours
+ Experiments
+Session
+ 1 Lab Prerequisites Basic SQL commands 2
+ 2 Lab Prerequisites Complex SQL commands 2
+ 3 SQL Database 1- Database Creation 2
+ 4 SQL Database 1-Query execution 2
+ 5 SQL Database 2- Database Creation 2
+ 6 SQL Database 2-Query execution 2
+ 7 SQL Database 3- Database Creation 2
+ 8 SQL Database 3-Query execution 2
+ 9 Mongo DB Prerequisites 2
+ 10 NoSQL Database 1 Creation and Query execution 2
+ 11 NoSQL Database 2 Creation and Query execution 2
+ 12 Micro Project Review 2",Database Management System
+22AI34,IPCC,4,2022,3,38SS22A.pdf (Scheme 2022),"Basic Concepts: Introduction to Data Structure and its classification, the need for Data
+ 1 structure, Algorithm specification, performance analysis & measurements, Pointer, Array, 8
+ Structure and union, Sparse Matrices, dynamic memory allocation.
+ Stacks And Queues: Introduction to Stacks, Stacks Using Dynamic Arrays, Conversion of
+ Infix expression to Postfix expression, Evaluation of Postfix Expressions, Introduction to
+ 2 8
+ Queues, Types of Queue: Ordinary queue, Circular Queues & Double ended queue,
+ Application of stacks and Queues
+ Linked Lists: Definition of Linked lists and Chains, Types of Linked List: Singly Linked
+ 3 List, Circular Singly Linked List, Doubly Linked Lists & Circular doubly linked list, 8
+ Application of Linked List.
+ Trees: Introduction to Binary Trees, Properties of Binary Tree, Operation on Binary Tree,
+ 4 Traversals in Binary Trees, Binary Search Tree, Expression Trees, Heaps. 8
+ 5 Efficient Binary Search Trees: Optimal Binary Search Trees, AVL Trees, Construction of
+ AVL tree, Red-Black Trees, Construction of red black tree Graps : Representation of 8
+ Graphs - Adjacency/ Cost Matrix, Adjacency Lists, and Traversal of Graphs (BFS and
+ DFS)
+Laboratory Hours
+ Session Experiments
+ 1 Programs on Pointers 2
+ 2 Programs on arrays 2
+ Programs on structures, Union 2
+ 4 Programs on Stacks 2
+ 5 Programs on Linear Queue, Circular Queue 2
+ 6 Programs on Double Ended Queue 2
+ 7 Programs on Single Linked List 2
+ 8 Programs on Double Linked List 2
+ 9 Programs on Heaps 2
+ 10 Programs on Hashing 2
+ 11 Programs on Binary Search Trees 2
+ 12 Programs on AVL Trees, Red Black Trees 2",Data Structures with Applications
+22AIL35,PCCL,1,2022,3,38SS22A.pdf (Scheme 2022),"Session
+ 1 Python , steps to install Anaconda on OS installation, simple program using python 2
+ without using package
+ 2 Simple program using python with using package 2
+ 3 Write a simple python program using NumPy package. 2
+ a. Vectorized Linear Regression Prediction
+ b. Mean Squared Error (MSE)
+ c. Feature Normalization (Z-score scaling)
+ d. Gradient Descent
+ e. Generate Random Dataset
+ Sigmoid Function
+ 4 Read and write data of different formats using Python —CSV, Excel, JSON, 2
+ HTML, Text, XML, pickle and SQL.
+ 5 Read and process data from Web URL and Analyze Data. 2
+ a. CSV package (without using pandas).
+ b. pandas package
+ script that converts between multiple formats
+ 6 Building a web scraper that extracts data from a publicly accessible website and 2
+ exports it in multiple file formats.
+ 7 Write a python program to Read df1.csv and perform following operations: 2
+ a. Get all rows where country name = India
+ b. Get the unique country name
+ c. What is the average age of Indian students
+ d. Group by average age for course
+ 8 Write a python program to Read both df1 and df2 and perform following 2
+ operations:
+ a. Get all those rows common in both data sets
+ b. Get all common values from rows with common in both data sets
+ c. Concatenate by row of both data frames
+ Get the average age of students by country from the concatenated dataset
+ 9 Build the python program to reading, processing, analyzing, and converting 2
+ unstructured data like text, images, logs, audio etc.
+ 10 Simple program using crypto package to demonstrate encryption and decryption 2
+ using Fernet symmetric key encryption.
+ 11 Design a python program for Analyzing and Visualizing given Datasets with Static
+ visualization, Interactive charts, Dashboards and Geospatial plots
+ 12 Write simple python program using sklearn package",Python for Machine Learning Lab
+22AI361,ESC/ETC/PLC,3,2022,3,38SS22A.pdf (Scheme 2022),"Logic Gates and Boolean Algebra: Basic Gates, Universal Gates, Boolean Postulates and
+ 1 Laws, Canonical Forms, Logic Minimization using K-Map and Quine–McCluskey method 8
+ Combinational Circuits: Adders, Subtractors, Code Converters, Multiplexers,
+ 2 Demultiplexers, Encoders, Decoders, Comparators 8
+ Sequential Circuits - I: Flip-Flops – SR, D, T, JK, Master-Slave FF, Flip-Flop
+ 3 Conversions, Latches, Timing Diagrams 8
+ Sequential Circuits - II: Counters – Asynchronous, Synchronous, Modulo Counters, Shift
+ 4 Registers, Design of Synchronous Counters 8
+ 5 Finite State Machines and PLDs : Design of Mealy and Moore Machines, State
+ Reduction, ASM Charts, Introduction to PLDs – PAL, PLA, ROM",Logical of Design
+22AI362,ESC/ETC/PLC,3,2022,3,38SS22A.pdf (Scheme 2022),"Basic Structure of Computers and Instruction Set Architecture:
+ Functional Units, Basic Operational Concepts, Number Representation and Arithmetic
+ 1 Operations, Memory Locations and Addresses, Memory Operations, Instructions and
+ Instruction Sequencing, Addressing Modes 08
+ Introduction to Assembly Language Concepts: Stacks, Subroutines, Additional
+ Instruction Basic Input/Output: Accessing I/O Devices, Interrupts, Bus Structure, Bus
+ 2 Operation Arbitration 08
+ Memory System: Basic Concepts, Semiconductor RAM Memories, Read only Memories 08
+ 3 Direct Memory Access, Memory Hierarchy, Cache Memories: Mapping Functions, Virtual
+ Memory
+ Arithmetic: Addition and Subtraction of Signed Numbers, Design of Fast Adders,
+ Multiplication of Unsigned Numbers, Multiplication of Signed Numbers. Fast
+ 08
+ Multiplication: Bit-Pair Recoding of Multipliers, Carry- Save Addition of Summand,
+ 4 Summand Addition Tree using 3- 2 Reducers, Integer Division, Floating-Point Numbers
+ and Operations: Arithmetic Operations on Floating-Point Numbers, Guard Bits and
+ Truncation, Implementing Floating-Point Operations
+ Basic Processing Unit: Some Fundamental Concepts, Instruction Execution, Hardware
+ Components, Instruction Fetch and Execution Steps, Hardwired Control. Parallel Computer
+ 08
+ Architecture: Processor Architecture and Technology Trends, Flynn’s Taxonomy of Parallel
+ 5 Architectures, Memory Organization of Parallel Computers: Computers with Distributed
+ Memory Organization, Computers with Shared Memory Organization, Thread-Level
+ Parallelism: Simultaneous Multithreading Multicore Processors",Computer Organization and Architecture
+22AI363,ESC/ETC/PLC,3,2022,3,38SS22A.pdf (Scheme 2022),"Introduction to Graphs: Definitions and examples, subgraphs, complements, isomorphism,
+ 1 8
+ degree of vertex, paths and cycles, Eulerian and Hamiltonian graphs, bipartite graphs.
+ Trees and Connectivity: Properties of trees, rooted trees, spanning trees, Kruskal's and
+ 2 8
+ Prim’s algorithms, Dijkstra’s algorithm, connectivity and components.
+ Combinatorics: Basics of counting, sum and product rules, permutations and combinations,
+ 3 binomial coefficients, Catalan numbers. 8
+ Recurrence Relations and Generating Functions: Linear recurrence relations, homogeneous
+ 4 and non-homogeneous, solution techniques, ordinary generating functions. 8
+ 5 Advanced Counting Techniques: Inclusion–Exclusion principle, derangements, pigeonhole
+ principle, applications in computer science. 8",Graph Theory & Combinatorics
+22AI364,ESC/ETC/PLC,3,2022,3,38SS22A.pdf (Scheme 2022),"Introduction to Optimization: Types of optimization problems, applications in
+ 1 engineering, AI/ML. Linear Programming – Formulation, Graphical Method. 8
+ Simplex Method: Standard form, Basic feasible solutions, Simplex algorithm, Artificial
+ 2 8
+ variables, Big M and Two-phase methods.
+ Duality and Sensitivity: Dual formulation, Dual simplex method, Shadow prices,
+ 3 Sensitivity analysis. 8
+ Transportation and Assignment Problems: North-West Corner, Least Cost, Vogel’s
+ 4 Approximation, MODI method; Hungarian method. 8
+ Nonlinear, Integer & Dynamic Programming: Unconstrained/constrained optimization,
+ 5 Kuhn- Tucker conditions, Integer programming (branch & bound), Dynamic programming. 8",Theory of Optimization
+22SCR37,SCR,1,2022,3,38SS22A.pdf (Scheme 2022),"Plantation and adoption of a tree: Plantation of a tree that will be adopted for four
+ years by a group of Students. They will also make an excerpt either as a documentary or a
+ 1 3
+ photo blog describing the plant’s origin, its usage in daily life, and its appearance in
+ folklore and literature. Field visits, Case studies and practice sessions
+ Heritage walk and crafts corner: Heritage tour, knowing the history and culture of the
+ city, connecting to people around through their history, knowing the city and its
+ 2 3
+ craftsman, photo blog and documentary on evolution and practice of various craft forms.
+ Field visits, Case studies and practice session
+ Organic farming and waste management: usefulness of organic farming, wet waste
+ 3 management in neighboring villages, and implementation in the campus. Field visits, Case 3
+ studies and practice session
+ Water Conservation: Knowing the present practices in surrounding villages and
+ 4 implementation in the campus, documentary or photo blogs presenting the current 3
+ practices. Field visits, Case studies and practice sessions.
+ Food Walk City’s culinary practices, food lore, and indigenous materials of the region
+ 5 3
+ used in Cooking. Field visits, Case studies and practice sessions",Social Connect and Responsibility
+22AIL381,AEC/SEC,1,2022,3,38SS22A.pdf (Scheme 2022),,Robotic Process Automation
+22AIL382,AEC/SEC,1,2022,3,38SS22A.pdf (Scheme 2022),,Internet and Web Programming
+22AIL383,AEC/SEC,1,2022,3,38SS22A.pdf (Scheme 2022),"Session
+ Introduction to Linux OS: Architecture of Linux, features, file system hierarchy, basic
+ 1 2
+ commands, users/groups, permissions, VI editor, Bash scripting.
+ Introduction to Linux OS: Architecture of Linux, features, file system hierarchy, basic
+ 2 2
+ commands, users/groups, permissions, VI editor, Bash scripting.
+ 3 Shell Programming: Shell variables, decision making, loops, functions, input/output 2
+ redirection, filters, grep, awk, sed.
+ 4 Shell Programming: Shell variables, decision making, loops, functions, input/output
+ redirection, filters, grep, awk, sed.
+ 5 File and Process System Calls : open, read, write, close, lseek, stat, dup, fork, exec,
+ wait, exit, getpid, nice. 2
+ File and Process System Calls : open, read, write, close, lseek, stat, dup, fork, exec, wait,
+ 6 2
+ exit, getpid, nice.
+ Mini Linux Shell: Develop a simple command interpreter using fork(), exec(), and wait()
+ 7 to execute basic Linux commands entered by the user. 2
+ Inter-process Communication (IPC): Pipes, named pipes (FIFOs), message queues,
+ 8 2
+ semaphores, shared memory.
+ Inter-process Communication (IPC): Pipes, named pipes (FIFOs), message queues, 2
+ 9 semaphores, shared memory.
+ 10 Socket Programming: Introduction to sockets, client-server model, TCP/IP socket
+ functions, basic examples.
+ 11 Socket Programming: Introduction to sockets, client-server model, TCP/IP socket
+ functions, basic examples.
+ 12 TCP File Transfer Application: Implement a TCP client-server application where the
+ client requests a file and the server reads the file using system calls (open(), read(), 2
+ write(), close()) and transfers it to the client.",Linux Programming
+22AIL384,AEC/SEC,1,2022,3,38SS22A.pdf (Scheme 2022),,Mobile Application Development Lab
+22MATDIP31,NCMC,0,2022,3,38SS22A.pdf (Scheme 2022),,"Additional Mathematics -I (lateral entry, non-credit)"
+22MAT41A,BSC,3,2022,4,38SS22A.pdf (Scheme 2022),"Set Theory and Number Theory: Sets and Subsets, Set Operations and the Laws of Set
+ 1 Theory, Addition Principles, Concept of Number Theory-Simple Problems Case study. 8
+ Application: Representation of Set Theory problems using Venn diagrams
+ Fundamentals of Logic: Basic Connectives and Truth Tables, Logical Equivalence – The
+ 2 Laws of Logic, Logical Implication– Rules of Inference, Quantifiers with one variable- 8
+ Case study. Application: AND- OR gate problems for real time.
+ Relations: Properties of Relations, Computer Recognition: Zero One Matrices and Directed
+ 3 Graphs, Partial Orders – Hasse Diagrams, Equivalence Relations and Composition of 8
+ Relations Case study. Application: Recurrence relation to solve Tower of Hanoi, Fibonacci
+ numbers and Rabbit Population Problem.
+ 4 Functions: Cartesian Products, Functions – Plain and One-to- One, Onto Functions – 8
+ Stirling Numbers of the Second Kind, Function Composition- Case study. Application:
+ Pigeon Hole Principle for allocations.
+ 5 Graph Theory & Its Applications: Definitions and Examples, Sub graphs, Complements,
+ and Graph Isomorphism, Euler Trails and Circuits, Hamiltonian paths, cycles, Basics of 8
+ Graph Coloring-Case study. Application: Coloring of Maps, Solving Sudoko, Coloring of
+ graphs resulting in Bipartite graphs.",Discrete Mathematical Structures
+22AI42,PCC,3,2022,4,38SS22A.pdf (Scheme 2022),"Overview-Introduction: What operating systems do; Operating System Structure,
+ 1 Operating System operations. System Structures: Operating System Services; System 6+6
+ calls; Types of System calls.
+ Process Management-Process Concept: Process concept; Process scheduling; Process
+ 2 Scheduling: Basic concepts, process creation and termination; scheduling criteria; 6+4
+ Scheduling algorithms: FCFS, Pre-emptive and Non-preemptive SJF, Priority Scheduling
+ and Round Robin Scheduling
+ Process Coordination- Synchronization: The Critical section problem, Peterson
+ solution, mutex locks, Semaphores; Classical problems of synchronization: Bounded-
+ 3 6+4
+ Buffer Problem, Reader’s-Writer’s Problem. Deadlocks: System model; Deadlock
+ characterization; Methods for handling deadlocks; Deadlock prevention; Deadlock
+ avoidance; Deadlock detection and recovery from deadlock.
+ Memory Management-Memory Management Strategies: Background; Contiguous
+ 4 memory allocation; Paging; Virtual Memory management: Background; Demand paging; 4+6
+ Page replacement Algorithms: FIFO, LRU,OPTIMAL
+ Storage Management-File System: File concept; Access methods; Protection.
+ 5 Secondary Storage Structures: Overview of Mass storage structures; Disk scheduling 4+6
+ algorithms.
+ System Protection: Goals of protection, Principles of protection, Domain of protection,
+ Access matrix.",Operating System
+22AI43,IPCC,4,2022,4,38SS22A.pdf (Scheme 2022),"Introduction: What is an Algorithm?, Algorithm Specification, Analysis Framework,
+ Performance Analysis: Space complexity, Time complexity . Asymptotic Notations: Big-
+ 1 Oh notation (O), Omega notation (Ω), Theta notation (Θ), and Little-oh notation (o), 8
+ Mathematical analysis of Non-Recursive and recursive Algorithms with Examples.
+ Brute Force Approaches: Selection Sort and Bubble Sort, Sequential Search and Brute
+ Force String Matching, Exhaustive Search (Travelling Salesman probem and Knapsack
+ Problem).
+ Divide and Conquer: General method, Binary search, Recurrence equation for divide
+ and conquer, Finding the maximum and minimum , Merge sort, Quick sort , Strassen’s
+ 2 8
+ matrix multiplication , Advantages and Disadvantages of divide and conquer.
+ Decrease and Conquer Approach: Insertion Sort, Topological Sort.
+ Greedy Method: General method, Coin Change Problem, Knapsack Problem, Job
+ 3 sequencing with deadlines. Minimum cost spanning trees: Prim’s Algorithm, Kruskal’s 8
+ Algorithm. Single source shortest paths: Dijkstra's Algorithm.
+ Optimal Tree problem: Huffman Trees and Codes
+ Transform and Conquer Approach: Heaps and Heap Sort
+ Dynamic Programming: General method with Examples, Transitive Closure: Warshall’s
+ 4 Algorithm, All Pairs Shortest Paths: Floyd's Algorithm, Optimal Binary Search Trees, 8
+ Knapsack problem , Bellman-Ford Algorithm , Travelling Sales Person problem
+ Backtracking: General method, N-Queens problem, Sum of subsets problem, Graph
+ 5 coloring, Hamiltonian cycles.
+ Branch and Bound: Assignment Problem, Travelling Sales Person problem, 0/1 8
+ Knapsack problem: LC Branch and Bound solution, FIFO Branch and Bound solution.
+ NP Complete and NP-Hard problems: Basic concepts, non-deterministic algorithms, P,
+ NP, NP- Complete, and NP-Hard classes.
+Labora
+ tory Hours
+ Sessi Experiments
+ on
+ Apply Brute Force technique to perform sorting and searching in Arrays and Strings,
+ 1 2
+ TSP. Knapsack.
+ 2 Demonstration of Divide and Conquer techniques and compare time complexity with 2
+ brute force techniques.
+ Demonstration of Divide and Conquer techniques and compare time complexity with
+ 3 2
+ parallel programming.
+ Demonstration of Divide and Conquer techniques and compare time complexity with
+ 4 2
+ brute force techniques.
+ 5 Demonstrate how Dynamic Programming strategy is better than Greedy techniques 2
+ with examples.
+ 6 Demonstrate how Dynamic Programming strategy is better with parallel programming. 2
+ 7 Implement Greedy concept with graph problems. 2
+ 8 Implement Greedy concept with graph problems. 2
+ 9 Implement Decrease and Conquer concept with graph problems. 2
+ 10 Implement Decrease and Conquer concept with graph problems. 2
+ 11 Illustrate the usage of Backtracking by implementation of real-time problems. 2
+ 12 Illustrate the usage of Branch and Bound by implementation of real-time problems. 2",Design and Analysis of Algorithms
+22AI44,IPCC,4,2022,4,38SS22A.pdf (Scheme 2022),"Module1: Introduction: Applications of machine learning, Branches of ML, Types of
+ 1 Machine Learning, Machine Learning Process, Data types and Data Analytics for 8
+ Machine learning, Statistical tests: Mean, Median, Mode, Standard Deviation, 5-point
+ Summary, Student t test, Z test, Chi-square test, Correlation, ANOVA, Hypothesis
+ Testing.
+ Module2:Linear Regression: Introduction, Advantages and Disadvantages, Applications,
+ Simple Linear Regression, Train Test split, Cost function, Multiple Linear Regression,
+ 2 8
+ Model Interpretation, Goodness of fit, Model Selection, Assumptions of Linear
+ Regression. Feature Engineering - Categories as predictors – Dummy Variable, Label
+ Encoding, Interaction, Scaling, Standardization, Missing value treatment, Outlier
+ Treatment, Feature Extraction, Transformation.
+ Module-3 Logistic regression: Why not linear regression? (S Shaped Curve) Need for
+ 3 logistic regression, Introduction, Advantages and Disadvantages, Applications, The 8
+ Logistic model: Estimating the Regression Coefficients, Making Predictions. Goodness of
+ fit-i) Confusion matrix ii) Precision iii) Recall iv) F1 Score v) ROC / AUC Handling
+ Imbalance class
+ Module-4: Decision Tree: Decision Tree learning Model, Entropy, GINI, Working of
+ 4 single Decision Tress, CART and CHAID algorithm, validating and Pruning of Decision 8
+ Trees, Probability based Learning, Bayes Theorem, Classification using Bayes Model,
+ Naïve Bayes Algorithm for Continuous Attributes, Other Naïve Bayes Classifiers
+ Module- 5: Clustering: Introduction to clustering, Applications of clustering, Distance
+ Measures, Euclidean, Hamming, Manhattan, Minkowski. Hierarchical Clustering, K 8
+ Means Algorithm, K Mode, K Prototype, DBSCAN (Density based Clustering), Cluster
+ validation Dimensionality Reduction - PCA (Principal Component Analysis).
+Laboratory Experiments Hours
+ Session
+ 1 Introduction to ML package in python, Statistical Tests using Python 2
+ 2 Perform tests using python, 2
+ 3 Linear Regression 2
+ 4 Multiple Linear Regression 2
+ 5 Logistic Regression 2
+ 6 Decision Trees CART 2
+ 7 Decision Trees CHAID 2
+ 8 KNN 2
+ 9 Naïve Bayesian Classifier 2
+ 10 DBSCAN 2
+ 11 PCA 2
+ 12 K Means Clustering 2",Machine Learning Essentials
+22AIL45,PCCL,1,2022,4,38SS22A.pdf (Scheme 2022),"Session
+ HR ANALYTICS DASHBOARD
+ 1. KPI Requirement : Overall Employees, Attrition , Attrition Rate (%), Avg
+ Age, Avg Salary, Years At Company
+ 2. Pie Chart : Attrition Rate By Education
+ 1 2
+ 3. Table : Job Role
+ 4. Stacked Bar Chart: Attrition By Age
+ 5. Attrition By Salary Slab
+ Add Slicers
+ SHOPIFY ANALYSIS
+ 1. Transaction Performance : Net Sales, Total Quantity, Net Avg Order Value
+ 2. Bar Chart : City Level Performance
+ 2 3. Area Chart : Trend By Day 2
+ 4. Line Chart : Trend By Hour
+ 5. Pie Chart: Net Sales By Gateway Payment Method
+ Add 2 Slicers
+ UBER TRIP ANALYSIS
+ KPI :Requirements
+ Total Bookings – How Many Trips Were Booked Over A Given Period?
+ Total Booking Value – What Is The Total Revenue Generated From All Bookings?
+ 3 Average Booking Value – What Is The Average Revenue Per Booking? 2
+ Arts:
+ 1. Pie Chart: Total Bookings By Payment Type
+ 2. Total Bookings By Trip ( Day/ Night)
+ 3. Total Bookings By Day Add 2 Slicers
+ ZOMATO RESTAURANTS ANALYSIS
+ 1. KPI REQUIREMENT : No. Of Restaurants, No. Of Cities, No. Of Countries, Avg
+ Rating, No. Of Votes
+ 2. Map: City Wise Count Of Restaurants 2
+4 3. Count Of Cuisines And Average Of Rating By Cuisines
+ 4. Pie Chart: Table Booking
+ 5. Bar Chart: Online Delivery Add 2 Slicers
+ INVENTORY & SUPPLY CHAIN ANALYSIS
+ 1. KPI Requirement : Warehouse Utilization, Day Sales Of Inventory, Inventory
+ Turnover Ratio
+ 2. Chart : Warehouse Utilization
+5 3. Sum Of Transportation Cost By Region And Category 2
+ 4. Sum Of Units Sold By Year
+ 5. Count Of Backorder By Order Status
+ Add 2 Slicers
+ AMAZON PRODUCTS ANALYSIS
+ 1. KPI Requirements : Ytd Sales, Qtd Sales, Ytd Products Sold, Ytd Reviews
+ 2. Charts: Sales By Month
+ 3. Sales By Week
+6 2
+ 4. Sales By Product Category
+ 5. Top 5 Products By Ytd Sales
+ 6. Top 5 Products By Ytd Reviews
+ Add 2 Slicers
+ CAR SALES ANALYSIS
+ 1. KPI Requirement : Ytd Total Sales, Ytd Avg Price, Ytd Cars Sold
+ 2. Charts: Ytd Sales Weekly Trend
+7 3. YTD Cars Sold By Dealer Region 2
+ 4. Company Wise Sales Trend
+ 5. YTD Sales By Color, YTD Sales By Body Style
+ Add 2 Slicers
+ HOSPITAL EMERGENCY ROOM DASHBOARD
+ 1. KPI Requirement: No. Of Patients, Avg Waiting Time, Patient Satisfaction Score, No
+ Of Patients Referred
+ 2. Create 4 Sheets : Monthly View, Consolidated View, Patient Details
+ 3. Monthly View Sheet: Patient Admission Status, % Of Patients Seen Within 30 Mins,
+8 No Of Patients By Day & Hour, No Of Patients By Age Group 2
+ 4. Consolidated View: Provide A Holistic Summary Of Hospital Performance For A
+ Selected Date Range.
+ 5. Patient Details Sheet : Charts To Develop: A Grid Displaying Essential Fields:
+ Patient Id, Patient Full Name, Gender, Age, Admission Date, Patient Race, Wait Time,
+ Department Referral, Admission Status.
+ EIC (VEHICLE INSURANCE DATA ANALYSIS)
+ 1. KPI Requirement: Policies opened , total premium, total claims paid, avg premium,
+ claim count
+ 2. CHARTS: Slicer - policy year
+9 3. Premium vs claims (average) 2
+ 4. Who claims most?
+ 5. Profitable segments
+ 6. Top 10 makes
+ 7. Who buys our policies? - Clustered bar chart
+ REAL ESTATE DASHBOARD
+ 1. Create a bar or pie chart to visualize the count of properties categorized by their
+ type.
+10
+ 2. Utilize a map visualization to display property locations, highlighting areas with 2
+ higher concentrations
+ 3. Use a combination of bar charts and slicers to compare occupancy rates across
+ different property types.
+ 4. Create a matrix or clustered bar chart to analyze average rental incomes,
+ segmented by property type and region.
+ 5. Develop a scatter plot to examine the relationship between maintenance
+ expenses and property age or square footage.
+ 6. Use a combination of visuals to highlight properties with low rental
+ yields and analyze contributing factors like location, size, or
+ amenities.
+ Implement a bar chart to compare turnover rates, providing insights into management
+ performance.
+ TFL BUS SAFETY:
+ 1. Create a bar chart on boroughs field to visualize the trend in the count.
+ 2. Create a line chart for date of incidence for each month in a 1 quarter,
+ comment on possibilities and suitability of different charts for this timeline.
+11 3. In above question, apply formatting to display the first letter of the month on X-
+ axis.
+ 4. Create tree maps of all the data fields except date & year and comment on
+ significance of tree map.
+ 5. Create an interactive dashboard for the above data.
+ GDP dataset:
+ 1. Visualize the countries data given in the dataset with country name using
+ symbol maps.
+ 2. Create a bar graph to compare GDP of Belgium between 2006 – 2022.
+ 3. Using pie chart, visualize the GDP of India, Nepal, Romania, South Asia,
+12
+ Singapore by the year 2010.
+ 4. Visualize the countries Bhutan & Costa Rica competing in terms of GDP.
+ 5. Create a scatter plot or circle views of GDP of Mexico, Algeria, Fiji, Estonia
+ from 2004 to 2006.
+ 6. Build an interactive dashboard.",Data Visualization Lab
+22AI461,ESC/ETC/PLC,3,2022,4,38SS22A.pdf (Scheme 2022),"Introduction: Professional Software Development - Software Engineering, Case
+ studies. Software Processes: Software process models - Waterfall Model, Incremental
+ 1 Model and Spiral Model, Software Process Activities 8
+ Requirement Engineering; Requirements Specification, Requirement elicitation and
+ analysis, Requirements Validation, Requirements Management, Functional Specification
+ and Non-Functional Requirements.
+ Software Design and Modeling Concepts : What is OO orientation? What is OO
+ development , OO themes, Modeling as design technique, modeling, abstraction, The
+ 2 three models, object and class concepts , Links and association concepts, A sample class 8
+ model.
+ System Models: Context models. Interaction models. Structural models. Behavioral
+ models. Model- driven engineering
+ Agile Software Development: Agile methods, Plan-driven and agile development,
+ 3 Extreme programming, Agile project management, Scaling agile methods. SCRUM 8
+ Methodology, SCRUM. Project Scheduling: Basic Concepts, Project Scheduling,
+ Defining a Task set for the software Project, Defining a Task network, Scheduling.
+ Software Testing: Development testing, Test-driven development, Release testing, User
+ 4 testing, Dataflow testing and Path Testing, Case Study: Commission Problem 8
+ Software Evolution: Evolution processes, Program evolution dynamics, Software
+ maintenance, Legacy system management
+ Project planning: Software pricing, Plan-driven development, Project scheduling, Agile
+ 5 planning, Estimation techniques, COCOMO cost modeling. Case Study on Project
+ Planning and Management
+ Quality management: Software quality, Software standards, Reviews and inspections,
+ Software measurement and metrics
+ Business Strategy: The concept of strategy, Introduction and objectives, Role of
+ Strategy in success, Framework of strategy analysis, Brief history of Business strategy,
+ The Strategy process.",Software Engineering
+22AI462,ESC/ETC/PLC,3,2022,4,38SS22A.pdf (Scheme 2022),"Introduction to Software Quality: Definitions, quality attributes, assurance vs control,
+ 1 quality in SDLC, quality costs. SQA activities and roles. 8
+ Software Quality Models & Metrics: McCall’s model, Boehm, Dromey, ISO 9126, ISO
+ 2 25010. Software product/process metrics: reliability, defect, maintainability. 8
+ Software Standards and Frameworks: ISO 9000 series, CMM/CMMI, Six Sigma, SPICE.
+ 3 Quality certification processes, process maturity. 8
+ Software Quality Planning and Audits: Software reviews, walkthroughs, inspections, test
+ 4 plans. Risk identification and analysis, audit types and preparation. 8
+ Process Improvement & Tools: PDCA, QFD, cause-effect diagrams, Pareto analysis, root
+ 5 cause analysis. Business strategy in quality improvement. 8",System Design and Architecture
+22AI463,ESC/ETC/PLC,3,2022,4,38SS22A.pdf (Scheme 2022),"Introduction to Software Quality: Definitions, quality attributes, assurance vs control,
+ 1 quality in SDLC, quality costs. SQA activities and roles. 8
+ Software Quality Models & Metrics: McCall’s model, Boehm, Dromey, ISO 9126, ISO
+ 2 25010. Software product/process metrics: reliability, defect, maintainability. 8
+ Software Standards and Frameworks: ISO 9000 series, CMM/CMMI, Six Sigma, SPICE.
+ 3 Quality certification processes, process maturity. 8
+ Software Quality Planning and Audits: Software reviews, walkthroughs, inspections, test
+ 4 plans. Risk identification and analysis, audit types and preparation. 8
+ Process Improvement & Tools: PDCA, QFD, cause-effect diagrams, Pareto analysis, root
+ 5 cause analysis. Business strategy in quality improvement. 8",Software Quality Management
+22AI464,ESC/ETC/PLC,3,2022,4,38SS22A.pdf (Scheme 2022),"Introduction to OOSE: OO paradigms, lifecycle models, differences between traditional
+ 1 and OO methods, use-case driven development. 8
+ UML Modeling and Requirements: Use-case diagrams, class diagrams, sequence
+ 2 diagrams, activity/state diagrams, object diagrams. 8
+ Object-Oriented Analysis and Design: Identifying objects, CRC cards, responsibilities,
+ 3 relationships, cohesion and coupling. 8
+ Design Patterns and Architecture: Creational, Structural, and Behavioral design patterns;
+ 4 8
+ architectural views and frameworks.
+ Metrics and Testing: OO metrics (CK, MOOD), software testing for OO systems, test
+ 5 8
+ driven development, unit and integration testing strategies.",Object-Oriented Software Engineering
+22AIL471,AEC/SEC,1,2022,4,38SS22A.pdf (Scheme 2022),,Java Programming Lab
+22AIL472,AEC/SEC,1,2022,4,38SS22A.pdf (Scheme 2022),,GoLang Programming Lab
+22AIL473,AEC/SEC,1,2022,4,38SS22A.pdf (Scheme 2022),,Statistical Modeling with R Lab
+22AIL474,AEC/SEC,1,2022,4,38SS22A.pdf (Scheme 2022),,Logic Design Lab
+22UH48,UHV,1,2022,4,38SS22A.pdf (Scheme 2022),,Universal human values course
+22AI49,POJ,2,2022,4,38SS22A.pdf (Scheme 2022),,Mini Project-I (listed as 22XX49 in scheme table)
+22MATDIP41,NCMC,0,2022,4,38SS22A.pdf (Scheme 2022),,"ADDITIONAL MATHEMATICS - II (lateral entry, non-credit)"
+22AI51,PCC,3,2022,5,38SS22A.pdf (Scheme 2022),"Foundations of Data Science & Statistical Thinking
+ What is Data Science? Data lifecycle, CRISP-DM, OSEMN, Structured vs semi/unstructured
+ 1 data, Data types and variables (nominal, ordinal, ratio, etc.), Populations and samples, types 8
+ of studies, Distributions: normal, binomial, uniform (intro), Measures of central tendency
+ and variability, Real- world role of statistics in data understanding
+ Exploratory Data Analysis (EDA) & Visualization
+ Univariate, bivariate, multivariate EDA, Descriptive stats: skewness, kurtosis, variance,
+ 2 Correlation and covariance: Pearson, Spearman, Outlier detection: Z-score, IQR, Hypothesis 9
+ testing basics: t- test, chi-square (intuitive), EDA visualizations: histograms, boxplots,
+ scatterplots, Profiling and storytelling with EDA, Case study on interpreting datasets.
+ Data Cleaning, Integration & Preprocessing
+ Data cleaning: missing values, noise, duplicates, Data integration: schema mismatch,
+ 3 redundancy Feature scaling: min-max, z-score, Data transformation: binning, normalization, 8
+ discretization Data reduction: sampling, aggregation, PCA (intro), Hands-on logic of
+ preprocessing workflows, Overview of reproducible pipeline components.
+ Foundations of Data Engineering
+ Data acquisition: APIs, files, databases, Web scraping basics: Beautiful Soup, Selenium
+ 4 (concept only), ETL vs ELT workflows, Data warehouse schemas: star vs snowflake, 9
+ Introduction to DAGs and workflow design, Data provenance and metadata, Practical cases
+ in data wrangling and integration
+ Data Modeling, Documentation & Ethics
+ 5 ER modeling: entities, attributes, relationships, Schema design and documentation using 8
+ JSON/YAML, Basics of data dictionaries and version control for data, Ethics: bias, privacy,
+ fairness, transparency in data, Interpretable visualizations and responsible communication,
+ Sustainability and data governance in practice",Data Science
+22AI52,IPCC,4,2022,5,38SS22A.pdf (Scheme 2022),"Time Series Forecasting: Application of time series, Stationary of Data, Time Series
+ 1 Decomposing, Moving average, Exponential Smoothening, Holt- Winters Algorithm, 9
+ ARIMA model and Components.
+ Ensemble Technique-1: Bagging, Boosting, Voting, GBM (Gradient Boosting Machines),
+ 2 Evaluating Ensemble classifier, Random Forest Algorithm, Gradient Boosting Algorithm, 8
+ XG- Boost.
+ Recommendation System: Collaborative filtering techniques (User-Based and Item-
+ 3 Based), content- based filtering using TF-IDF and matrix factorization methods, hybrid 9
+ recommendation systems, evaluation metrics for recommendation quality.
+ 4 Formulation an Optimization Problem, categorizing maximization/ minimization problems, 8
+ adding constraints, simplex problem, business use cases.
+ Introduction to Reinforcement Learning, Deep reinforcement learning architectures (e.g.,
+ 5 8
+ Q- Networks), Ethical considerations in deploying RL models, and emerging trends in RL
+ applications (RLHF – Reinforcement learning from Human Feedback).
+Laboratory Hours
+ Experiments
+Session
+ 1 Mastering Time Series Forecasting 2
+ 2 Bagging Ensemble Learning techniques 2
+ 3 Boosting Ensemble Learning techniques 2
+ 4 Collaborative Filtering Systems 2
+ 5 Collaborative Filtering Systems 2
+ 6 Content-based filtering methods 2
+ 7 Hybrid Recommendation system 2
+ 8 Hybrid Recommendation system 2
+ 9 Maximization / Minimization problem formation 2
+ 10 Adding constraints to the optimization problem 2
+ 11 Reinforcement Learning Architectures 2
+ 12 Ethical and Emerging Trends in RL 2",Advanced Machine Learning
+22AI53,IPCC,4,2022,5,38SS22A.pdf (Scheme 2022),"OVERVIEW AND LANGUAGE MODELING
+ Overview: Origins and challenges of NLP, Language and Grammar, Processing Indian
+ 1 Languages, NLP Applications, Information Retrieval. Language Modeling: Various 9
+ Grammar - based Language Models, Statistical Language Model, N- Grams Model,
+ Minimum Edit Distance
+ WORD LEVEL AND SYNTACTIC ANALYSIS
+ Word Level Analysis: Regular Expressions, Finite-State Automata, Morphological
+ 2 Parsing, Spelling Error Detection and correction, Words and Word Classes, Part-of- 8
+ Speech Tagging. Syntactic Analysis: Context-free Grammar, Constituency, Parsing,
+ Probabilistic Parsing.
+ SEMANTIC ANALYSIS AND DISCOURSE PROCESSING
+ Semantic Analysis: Meaning Representation, Lexical Semantics, Ambiguity, Word
+ 3 Sense Disambiguation. Discourse Processing: Cohesion, Reference Resolution, 9
+ Discourse Coherence and Structure.
+ NATURAL LANGUAGE GENERATION AND MACHINE TRANSLATION
+ Natural Language Generation: Architecture of NLG Systems, Generation Tasks and
+ 4 Representations, Application of NLG, Machine Translation: Problems in Machine 8
+ Translation, Characteristics of Indian Languages, Machine Translation Approaches.
+ TRANSFORMERS AND LARGE LANGUAGE MODELS, CHATBOTS &
+ DIALOGUE SYSTEMS , The Transformer: A Self-Attention Network, The Language
+ Modeling Head, Large Language Models with Transformers, Large Language Models:
+ 5 Generation by Sampling, Large Language Models: Training Transformers, Potential 8
+ Harms from Language Models. Chatbots & Dialogue Systems Properties of Human
+ Conversation, Frame-Based Dialogue Systems, Dialogue Acts and Dialogue State,
+ Chatbots, Dialogue System Design
+Laboratory Hours
+ Experiments
+ Session
+ Perform text pre - processing on a given corpus without using any pre - defined NLP
+ 1 2
+ packages
+ Implement N -Gram model in python without using any predefined NLP packages.
+ 2 2
+ Note: use corpus of your own choice
+ Write a Python program to perform Part-of-Speech (POS) tagging on a given text
+ 3 2
+ corpus without using any predefined NLP packages.
+ Implement chunking to extract Noun and Verb phrases without using any 2
+ 4 pre- defined NLP packages
+ 5 Sentence completion with words or phrases using random prompts. 2
+ Implement machine learning sentiment classification without using any pre-defined 2
+ 6 NLP packages:
+ Implement Python programs for extractive and abstractive summarization without using
+ 7 2
+ predefined NLP libraries.
+ 8 Perform NER without using any pre-defined NLP packages 2
+ 9 Perform Morphological analysis without using any pre-defined NLP packages 2
+ 10 Perform Lexical semantics for a given corpus. 2
+ 11 Perform cohesion and Reference resolution for the given corpus 2
+ Create a Chatbot using Natural Language Processing techniques that can simulate a
+ real – world conversation scenario. Clearly outline the design approach, NLP 2
+ 12 methods used and evaluate its performance. (Mini Hackathon)",Natural Language Processing
+22AIL54,PCCL,1,2022,5,38SS22A.pdf (Scheme 2022),"Number Hrs.
+ JavaScript Basics : Write a JavaScript program to take a user‘s name and birth
+ 1. 2
+ year as input ( prompt () or form) and display a greeting with their age.
+ JavaScript Functions & DOM: Create a web page with a form to input two
+ 2. numbers, and display their sum, difference, product, and quotient dynamically- 2
+ using JavaScript.
+ JavaScript Arrays & Objects: Write a JavaScript program that stores student
+ 3. details (name, roll number, marks in 3 subjects) in an array of objects, calculates 2
+ total and average marks, and displays results on the web page.
+ 4. Node.js Basics: Create a Node.js script that reads a text file and counts the 2
+ number of words, lines, and characters in it.
+ Node.js + Express.js REST API: Build an Express.js server with a /greet
+ 5. endpoint that accepts a name as a query parameter and returns ―Hello, 2
+ <name>‖as-JSON.
+ MongoDB CRUD Operations: Create a MongoDB collection named students
+ and write a Node.js + MongoDB program to perform:
+  Insert a student record
+ 6. 2
+  Fetch all student records
+  Update a student‘s marks
+  Delete a student record
+ 7. Express.js + MongoDB Integration: Build an Express.js REST API for managing 2
+ a tasks collection in MongoDB with endpoints to create, read, update, and delete
+ tasks.
+ ReactJS Basics: Create a ReactJS app that displays a list of products with their
+ 8. name, price, and image using props and state. Add a button to filter products 2
+ under ₹500.
+ 9. Frontend (ReactJS) displays records, allows adding, editing, and deleting 2
+ operations. • Use REST API integration between frontend and backend.
+ ReactJS Basics: Create a ReactJS app that displays a list of products with their
+ name, price, and image using props and state. Add a button to filter products
+ 10. under ₹500. 2
+ 11. ReactJS + API Integration: Build a ReactJS component that fetches data from 2
+ the /tasks API (created in Q7) and displays them in a table with options to
+ delete a task.
+ 12. MERN Project: Design a MERN stack Project • Backend (Node.js + Express.js 2
+ + MongoDB) handles CRUD operations.",Full Stack Development Lab
+22AI551,PEC-I,3,2022,5,38SS22A.pdf (Scheme 2022),"Vector Spaces and Data Geometry
+ Definitions: Vector spaces over Rn\math{R}^n, subspaces, span, linear dependence and
+ independence. Basis, dimension, change of basis, orthonormal basis.
+ 1 Inner product spaces: definitions, norms, angles, orthogonally. Projections onto 9
+ subspaces; Best approximation theorem.
+ Mathematical Focus: Gram-Schmidt orthogonalization, projection theorem proof.
+ ML Applications: Cosine similarity, orthogonal projections in k-means and NLP.
+ Linear Maps and Matrix Algebra
+ Linear maps: kernel, image, isomorphism, rank-nullity theorem. Matrix representations of
+ linear transformations. Special matrices in ML: symmetric, orthogonal, positive
+ 2 8
+ semidefinite. Block matrices and structured matrices.
+ Mathematical Focus: Fundamental theorem of linear maps, diagonalization conditions.ML
+ Applications: TF-IDF transformation, document embedding‘s.
+ Least Squares and Regularized Linear Models
+ Systems of equations: underdetermined and over determined.
+ Least squares solution: derivation of normal equations. More–Penrose pseudo inverse:
+ 3 9
+ construction and properties. Tikhonov regularization (Ridge regression): mathematical
+ formulation.
+ Mathematical Focus: Derivation of closed-form solution to ridge regression.
+ ML Applications: Linear regression, L2 regularization, multicollinearity.
+ Spectral Decomposition and Dimensionality Reduction
+ Eigenvalues and eigenvectors, diagonalization. Spectral theorem for symmetric matrices.
+ Singular Value Decomposition (SVD): derivation and uniqueness. Low-rank
+ 4 8
+ approximations: Eckart–Young–Mirsky theorem.
+ Mathematical Focus: PCA derivation using Eigen decomposition of covariance matrix.
+ ML Applications: PCA, LSA, noise filtering, SVD in recommender systems.
+ Matrix Calculus and Optimization in Learning
+ Differentiation of scalar-valued functions with respect to vectors/matrices. Gradients,
+ Jacobeans, Hessians (matrix forms).Back propagation as recursive application of chain
+5 8
+ rule (matrix view).Introduction to convex functions and gradient descent optimization.
+ Mathematical Focus: Deriving gradients for quadratic and regularized loss functions.
+ ML Applications: Linear back propagation, optimization in neural networks",Applied Linear Algebra in ML
+22AI552,PEC-I,3,2022,5,38SS22A.pdf (Scheme 2022),"Introduction to Data Communication concepts
+ Introduction to networks: Network hardware, Network software, Reference models,
+ Physical layer connectivity (wired/wireless communication) with device standards. Data
+ 1 Communication - Networks – Network Types – Protocol Layering – TCP/IP Protocol 9
+ suite –OSI Model – Introduction to Sockets - Application
+ Data Link layer
+ The Data link layer: Design issues of DLL, Error detection and correction, Elementary data
+ 2 link protocols, Sliding window protocols. The medium access control Sub layer: The 8
+ channel allocation problem, Multiple access protocols.
+ 3 Network Layer 9
+ The Network Layer: Network Layer Design Issues, Routing Algorithms, Flow and
+ Congestion Control Algorithms, QoS.
+ Transportation Layer
+ 4 The Transport Layer: The Transport Service, Elements of transport protocols, Congestion 8
+ control, and The internet transport protocols.
+ 5 Application Layer
+ Application Layer: Principles of Network Applications, The Web and HTTP, Electronic
+ Mail in the Internet, DNS—The Internet‘s Directory Service. 8",Computer Networks and Communication
+22AI553,PEC-I,3,2022,5,38SS22A.pdf (Scheme 2022),"1 Introduction to Soft Computing: Soft computing vs. hard computing, evolution of soft 9
+ computing, features and types of soft computing, applications of soft computing.
+ Associative Memory Networks: Auto correlators, hetero correlators: Kosko‘s discrete Bi-
+ direction associative memory (BAM), Exponential BAM, Application of Character
+ Recognition
+ 2 Fuzzy Sets and Fuzzy Relations: Fuzzy versus Crisp, Crisp Sets, Fuzzy sets, Membership 8
+ functions, fuzzy set operations, properties of Fuzzy sets, Crisp Relations, Fuzzy relations –
+ Fuzzy Cartesian product, Operations of Fuzzy Relations.
+ 3 Fuzzy Logic and Inference: Crisp Logic, Predicate Logic, Fuzzy Logic, Fuzzy Quantifiers, 8
+ Fuzzy Inference, Fuzzy knowledge and rule-based system, fuzzy decision making,
+ Defuzzification, Application of fuzzy logic
+ 4 Genetic Algorithm: History of Genetic Algorithm, Basic concepts, Creation of offspring, 9
+ working principles, encoding, fitness function, reproduction, Genetic modeling: Inheritance
+ operator, crossover, inversion & deletion, mutation operator, Bitwise operator, Generational
+ Cycle, Convergence of GA,Applications & advances in GA, Differences & similarities
+ between GA & other traditional method, Hybrid systems, evolutionary computing, Genetic
+ Algorithm based on Backpropagation networks- Implementation and comparison on
+ performance of traditional algorithms with Genetic Algorithm
+ 5 Computational swarm intelligence (CSI): Optimization theory and multi-objective 8
+ optimization. Particle swarm optimization (PSO) Ant colony optimization (ACO). Bees
+ colony algorithm (BCO). Applications of Swarm intelligence applications such as: Multi-
+ robot path planning
+ Task scheduling.",Soft and Evolutionary Computing
+22AI554,PEC-I,3,2022,5,38SS22A.pdf (Scheme 2022),"1 Introduction to Optimization: Types of optimization problems, applications in engineering,
+ AI/ML. Linear Programming – Formulation, Graphical Method. 9
+ 2 Simplex Method: Standard form, Basic feasible solutions, Simplex algorithm, Artificial
+ variables, Big M and Two-phase methods.
+ 3 Duality and Sensitivity: Dual formulation, Dual simplex method, Shadow prices, 8
+ Sensitivity analysis.
+ 4 Transportation and Assignment Problems: North-West Corner, Least Cost, Vogel‘s
+ Approximation, MODI method; Hungarian method. 9
+ 5 Nonlinear, Integer & Dynamic Programming: Unconstrained/constrained optimization,
+ Kuhn-Tucker conditions, Integer programming (branch & bound), Dynamic programming. 8",Theory of Computation
+22RM56,AEC,3,2022,5,38SS22A.pdf (Scheme 2022),"Meaning, Objectives and Characteristics of research - Research methods Vs
+ Methodology - Types of research -Descriptive Vs. Analytical, Applied Vs. Fundamental,
+ 1 6+6
+ Quantitative Vs. Qualitative, Conceptual Vs. Empirical - Research process - Criteria of
+ good research – Developing a research plan, Case Study and Practice Session.
+ Defining the research problem- Selecting the problem- Necessity of defining the
+ problem - Techniques involved in defining the problem-Importance of literature review in
+ 2 defining a problem- Survey of literature-Primary and secondary sources-Reviews, treatise, 6+6
+ monographs - patents-web and source- searching the web-Identifying gap areas from
+ literature review- Development of working
+ hypothesis, Case Study and Practice Session.
+ Research design and methods –Research design–Basic Principles-Need of research
+ design– Features of good design, Development of Models-Developing a research plan-
+ exploration, Description, Diagnosis, and Experimentation – Determining experimental and
+ 3 sample designs, Sampling design-Steps in sampling design-Characteristics of good 6+6
+ sample design-Types of sample designs- Measurement and scaling techniques-Methods of
+ data collection-Collection of primary data- Data collection instruments Testing of
+ hypotheses-Basic Concepts-Procedure for hypotheses testing flow diagram for hypotheses
+ testing. Case Study and Practice Session.
+ Interpretation and report writing- Techniques of interpretation- Structure and
+ components of scientific reports- Different steps in the preparation – Layout, structure and
+ 4 language of the report - Illustrations and tables- Types of report-Technical reports and 4+6
+ thesis, Case Study and Practice Session. IPRs- Role of IP in the Economic and Cultural
+ Development of the Society, IP Governance, IP as a Global Indicator of Innovation,
+ Invention and Creativity –Intellectual Property-Importance and Protection of Intellectual
+ Property Rights (IPRs), Case Study and Practice Session.
+ A brief summary of: Patents, Copyrights, Trademarks, Industrial Designs-Integrated
+ 5 Circuits –Geographical Indications –– Application and procedures.
+ World Intellectual Property Organization (WIPO): Introduction, Origin of WIPO, 6+4
+ Salient Features of WIPO, Main Activities of WIPO, India and WIPO, Access to
+ International IP Filing Systems, Protection of Traditional Knowledge (TK), Indian web
+ portals for patents & technologies, Case Study and Practice Session.",Research Methodology and IPR
+22ES57,HSMS,2,2022,5,38SS22A.pdf (Scheme 2022),"Introduction: Environment – Definition, components of environment Ecosystem: types
+ 1 & structure of ecosystem, SDG goals. 4
+ Water resources: sources, quantity and quality, water borne diseases
+ Energy: Different types of energy, Conventional & Non-conventional sources of energy:
+ 2 solar energy, hydro electric energy, wind energy, nuclear energy, CNG, biomass & biogas, 6
+ fossil fuels, hydrogen as an alternative energy.
+ Environmental Pollution: water pollution, air pollution, noise pollution, and soil pollution
+ 3 - definition, sources, effects and remedies. 6
+ Solid Waste Management: Types of solid waste, E-waste, hazardous waste & biomedical
+ 4 waste, construction and demolition waste –definition, sources, & its effects. 6
+ Global Environmental Issues: Global warming, CO2 reduction acid rain & ozone layer
+ 5 depletion, Greenhouse gases, Regulations- commissions and Acts on EIA. 6",Environmental Studies
+22AI61,PCC,3,2022,6,38SS22A.pdf (Scheme 2022),"What is MLOps, Machine Learning Life Cycle, MLOps ecosystem, MLOps Stages and
+ challenges, MLOps features – Production ready project, Development, Deployment
+ strategies and Requirements, Monitoring, Governance, Create a Production ready
+ 1 multiclass Classification application, Model packaging with FLASK, Streamlit,.exe, 8
+ Introduction to Virtual Environment, Introduction to Auto ML
+ MLOps Principles, MLOps components, Version Control, Creating the first DevOps
+ 2 project, Preparing environment for production, YAML 8
+ Experiment tracking, Model registries, Building ML artifacts, Establishing Deployment
+ 3 strategies 8
+ Deployment to production, Building ML artifacts, Containerization and Orchestration
+ 4 8
+ 5 Monitoring and Feedback loop, Drift detection and retraining strategy, Model
+ Governance, Responsible AI 8",Machine Learning Operations
+22AI62,IPCC,4,2022,6,38SS22A.pdf (Scheme 2022),,Big Data and Cloud computing
+22AI63,IPCC,4,2022,6,38SS22A.pdf (Scheme 2022),"Introduction to Deep Learning, Artificial Neurons and Activation Functions, Loss
+ Functions and Optimization Algorithms, Feedforward Neural Networks, Back
+ 1 9
+ Propagation, Weight initialization Optimizers, Gradient Descent - Vanishing and
+ Exploding Gradients, Regularisations and Generalization: Dropout, Early Stopping, L2
+ regularization
+ Introduction to CNNs, Core building blocks of CNNs, Convolutional Operation ( For
+ 2 Feature Extraction), Pooling Layers, (Max Pooling), Padding Strides, Data Augmentation, 8
+ Application: Image classification with CNN
+ Challenges of traditional ANNs for sequential data, Vanila RNN and its types, LSTM,
+ 3 GRU, Stacked RNN, Bidirectional RNN, Application: Text Classification, Time Series 9
+ Forecasting
+ Encoder-Decoder with Seq2Seq Models, Attention Mechanism
+ 4 (Bahdanau, Luong), Seq2Seq with Attention, Transformers, SelfAttention in 8
+ Transformers, Transformer Architectures and their, comparison- (BERT, GPT, ViT),
+ Application: BERT for NLP.
+ Attention Visualization- Hugging Face, Scaled Dot Product, Multihead Attention,
+ Positional encoding Layer Normalization How the encoder and decoder utilise self-
+ attention mechanisms within the Transformer architecture. Deployment Considerations -
+ 1. model optimization (Pruning, Quantization, Knowledge Distillation),
+ 5 8
+ 2. inference efficiency,
+ 3. cloud deployment options
+ 4. Metrics (accuracy, latency, throughput) Model Explain ability
+ Lab Experiments Hours
+ Sessions
+ 1 Compare the performance of different optimizers on a simple regression or 2
+ classification task.
+ 2 Experiment with different weight initialization techniques and observe their impact 2
+ on model convergence.
+ 3 Apply convolutional filters to an image and visualize the extracted features 2
+ 4 Build a CNN model to classify images 2
+ 5 Implementation of concept in real world problems 2
+ 6 Build and train LSTM and GRU models for time series forecasting. 2
+ 7 Add attention mechanisms to a Seq2Seq model and compare its performance with a 2
+ baseline model.
+ 8 Use BERT for a named entity recognition (NER) task. 2
+ 9 Visualize attention weights in a Transformer model using libraries like Hugging 2
+ Face.
+ 10 Implementation of concept in real world problems 2
+ 11 Identification of Demerits in Pretrained Networks and solving the same 2
+ 12 Application of LSTM, RNN, GRU in real world problem 2",Deep Learning
+22AI641,PEC-II,3,2022,6,38SS22A.pdf (Scheme 2022),"1 Introduction to Knowledge Representation Definition, importance of KR, characteristics of
+ knowledge, types of knowledge, KR issues Overview of AI knowledge-based systems, KR 8
+ and AI applications
+ 2 Introduction to Knowledge Representation Definition, importance of KR characteristics of
+ knowledge, types of knowledge, KR issues Overview of AI knowledge-based systems, KR 8
+ and AI applications
+ 3 Reasoning Mechanisms Forward and backward chaining, rule-based inference system
+ Resolution –propositional and FOL, Non-monotonic reasoning, Truth Maintenance System 8
+ (TMS)
+ 4 Formal Logic Representation Propositional logic – syntax and semantics, inference rules.
+ Predicate logic – terms, formulas, quantifiers, unification, Skolemization, resolution in FOL 8
+ 5 Ontologies and Semantic Web Introduction to ontologies, RDF and OWL basics, ontology
+ development. Applications of ontologies, Description Logic, Knowledge graphs, Semantic 8
+ web technologies",Knowledge Representation
+22AI642,PEC-II,3,2022,6,38SS22A.pdf (Scheme 2022),"1 Wireless Connectivity Technology Options: LTE - Introduction to LTE Architecture and
+ protocol, LTE - Advance, 5G : General introduction and IoT specific features 9
+ Communication, M2M and IoT World Forum standardized architecture.
+ 2 Python for IoT: Basics of Python A) Introduction to Rasberry Pl-Interfaces(serial, SPI,I2C),
+ interfacing sensors - Temperature, LED, switch Arduino B) Python integration with loT -
+ examples Data Acquiring , Organizing, Processing and Analytics,Data Generation, Data 9
+ Acquisition, Data Validation,Data Categorization for storage, Data Store
+ 3 IoT : Introduction and end to end architecture: LoRA&SigFox, WIFI, ZigBee, GSMR ,
+ Cellular IoT- 1, Cellular IoT- 2, Security : Security in IOT 8
+ 4 Cloud and IoT Platforms: Cloud and Virtualization: Kubernetics and Dockers Cloud,
+ Virtualization, Analytics: Analytics: Tool and Technologiesand IoT use case, Application 8
+ and Analytics layer, Key design consideration
+ 5 Sensors, Participatory Sensing, RFID‘s and Wireless Sensor Networks Introduction,
+ Sensor Technology, Actuators, Sensor Data Communication Protocols, Radio Frequency 8
+ Identification Technology, Wireless Sensor Networks Technology",IoT and 5G
+22AI643,PEC-II,3,2022,6,38SS22A.pdf (Scheme 2022),"1 INTRODUTION TO ROBOTS: automation and its types, History and evaluation of
+ robotics, Definition of robots, Robotic Manipulators, Types of robots, Generations of 9
+ robots, Laws of robotics, Classification of robots and its applications, Specifications of
+ robots
+ 2 ROBOT ANATOMY: Anatomy of robots, Drive systems, Actuators and power
+ Transmission system, Types of drives and its application, Hydraulic drives, Pneumatic 8
+ drives, Electric drives, hybrid drives, Robot activation and feedback components.
+ 3 SENSORS IN ROBOTICS: Tactile Sensors: Touch Sensors, Force sensor; Proximity and
+ Range sensors, Light sensors, Pressure sensors, 1,2,3 08 1,2,3 4 Ultrasonic sensors, 9
+ Infrared sensors, Position & Velocity Sensors: Pots, Encoders; Materials used for robot
+ design and its properties, End effectors, Types of end effectors.
+ 4 ROBOT CONTROLLERS AND PROGRAMMING: Classification of tools and grippers,
+ Types Tools and grippers actuations, Controller and its types, Need for controller in 8
+ robotics, Robot programming and the languages.
+ 5 ROBOT APPLICATIONS: Industrial applications of robots, Medical, Household,
+ Entertainment, space, Underwater, Defense, Environmental and economic issues in robot 8
+ applications, Advantages, and disadvantages of Robotization.",Robotic Technology
+22AI644,PEC-II,3,2022,6,38SS22A.pdf (Scheme 2022),"1 Introduction to High Performance Computing Motivation for HPC, Applications, Flynn‘s
+ taxonomy, Performance metrics, Speedup, Amdahl's Law, Parallel system architecture
+ overview
+ 2 Memory Models and Parallel Architectures Shared memory, distributed memory, NUMA,
+ multicore systems, multithreading, SIMD/MIMD/GPU architectures 8
+ 3 Parallel Programming with OpenMP Multithreading with OpenMP, parallel regions, work-
+ sharing constructs, synchronization, scheduling
+ 4 Message Passing with MPI Message passing paradigm, MPI programming model, point-to-
+ point and collective communication, parallel I/O 8
+ 5 Performance Optimization and Case Studies : Load balancing, scalability, parallel algorithm
+ design, case studies: matrix multiplication, sorting, graph algorithms on HPC platforms 8",High Performance Computing
+22AI645,PEC-II,3,2022,6,38SS22A.pdf (Scheme 2022),,Neuro Symbolic AI
+22AI651,OEC-I,3,2022,6,38SS22A.pdf (Scheme 2022),"Introduction and History: What is AI?, Foundation of AI, History of AI, State of the Art
+ 1 in AI. 9
+ Intelligent Agents: Agents and Environments, Good Behavior: Concept of Rationality,
+ Nature of Environments, Structure of Agents
+ Solving Problem by Searching: Problem Solving Agents: Well-defined problems and
+ solutions, Formulating problems, Example Problems: Toy problems, Real- world
+ problems.
+ 2 Searching for solutions: Infrastructure for search algorithms, Measuring problem- 8
+ solving performance, Uninformed Search Strategies- BFS, Uniform cost search DFS,
+ Depth limited search, Iterative DFS, Bidirectional Search, Informed Search Strategies-
+ Greedy best-first search, A* search.
+ Logical Agents: Knowledge Based Agents, The Wumpus World, Logic
+ 3 Propositional Logic: A Very Simple Logic, propositional Theorem Proving, Effective 8
+ Propositional Model Checking, Agents Based on Propositional Logic
+ 4 Knowledge Representation: Ontological Engineering, Categories and Objects, Events, 9
+ Mental Events and Mental Object
+ AI Applications: Introduction to AI Domains: Data Science, Computer Vision, Natural
+ 5 Language Processing. 8
+ AI Ethics: Moral Issues, Data Privacy, AI Bias, AI Access, Introduction to Robotics",Introduction to AI
+22AI652,OEC-I,3,2022,6,38SS22A.pdf (Scheme 2022),"1 Introduction: Professional Software Development - Software Engineering, Case Studies. 9
+ Software Processes: Software process models - Waterfall Model, Incremental Model,
+ and Spiral Model, Software Process Activities
+ Requirement Engineering; Requirements Specification, Requirement elicitation and
+ analysis, Requirements Validation, Requirements Management, Functional Specification, and
+ Non-Functional Requirements.
+ 2 Software Design and Modeling Concepts: What is OO orientation? What is OO 9
+ development, OO themes, Modeling as design technique, modeling, abstraction, The three
+ models, object and class concepts, Links and association concepts, and A sample class model.
+ System Models: Context models. Interaction models. Structural models. Behavioral models.
+ Model-driven engineering
+ 3 Agile Software Development: Agile methods, Plan-driven and agile development, Extreme 8
+ programming, Agile project management, Scaling agile methods. SCRUM Methodology,
+ SCRUM.
+ 4 Software Testing: Development testing, Test-driven development, Release testing, User 8
+ testing, Dataflow testing, and Path Testing, Case Study: Commission Problem Software
+ Evolution: Evolution processes, Program evolution dynamics, Software maintenance, Legacy
+ system management
+ 5 Project planning: Software pricing, Plan-driven development, Project scheduling, Agile 8
+ planning, Estimation techniques. Case Study on Project Planning and Management
+ Quality management: Software quality, Software standards, Reviews and inspections,
+ Software measurement and metrics.",Software Engineering Essentials
+22AI653,OEC-I,3,2022,6,38SS22A.pdf (Scheme 2022),"Overview of Cloud Computing: Definition and characteristics of cloud computing,
+ 1 Evolution of cloud, Cloud computing architecture, Service models: IaaS, PaaS, SaaS, 9
+ Deployment models: Public, Private, Hybrid, Community.
+ Virtualization and Resource Management: Virtual machines, Hypervisors, Types of
+ 2 8
+ virtualization, Resource allocation and scheduling, Cloud elasticity and scalability
+ Cloud Storage and Networking: Storage services: S3, Azure Blob, Google Cloud Storage;
+ 3 9
+ Content delivery networks (CDNs), Cloud networking fundamentals
+ Cloud Security and Governance: Security challenges, Authentication and access control,
+ 4 Data protection, Compliance, Cloud risk and governance issues 8
+ Cloud Platforms and Applications: Introduction to AWS, Microsoft Azure, Google Cloud
+ 5 Platform, Case studies, Application deployment in cloud environment, Emerging trends 8",Introduction to Cloud Computing
+22AI654,OEC-I,3,2022,6,38SS22A.pdf (Scheme 2022),"Introduction to Data Science :What is Data Science? Data Science vs Data Analytics vs BI,
+ 1 DS lifecycle, Tools used in Data Science, Applications of Data Science in industry 9
+ Data Wrangling and Preprocessing: Importing data (CSV, Excel), Handling missing data,
+ 2 8
+ Data cleaning, Normalization and scaling, Encoding categorical variables
+ Exploratory Data Analysis (EDA): Descriptive statistics, Correlation, Histograms,
+ 3 Boxplots, Pair plots, Using Pandas, Numpy, Matplotlib, Seaborn for visualization 9
+ Statistical Foundations: Probability basics, Hypothesis testing, t-test, ANOVA, Chi-square
+ 4 8
+ test, Linear regression model
+ Intro to Machine Learning with Python: Classification algorithms – kNN, Decision Trees;
+ 5 Evaluation metrics – accuracy, precision, recall, F1-score; Cross-validation 8",Introduction to Data Science
+22AI655,OEC-I,3,2022,6,38SS22A.pdf (Scheme 2022),,Artificial Neural Networks
+22AI66,PROJ,2,2022,6,38SS22A.pdf (Scheme 2022),,Mini Project-II
+22AIL671,AEC/SDC,1,2022,6,38SS22A.pdf (Scheme 2022),,UI/UX Design Lab
+22AIL672,AEC/SDC,1,2022,6,38SS22A.pdf (Scheme 2022),,Parallel programming with Open MP
+22AIL673,AEC/SDC,1,2022,6,38SS22A.pdf (Scheme 2022),"Session
+ 1 Game Design: Create a 3D environment with particle effects, Materials, and 2
+ Animation. Use keyboard key to change animation and particles
+ 2 Game Design: Create a 3D environment with different Lights and Change color and 2
+ Intensity of Light using Animation. Use keyboard key to change colors and intensity
+ 3 Basic Player Movement: Create a player character as a 3D model and enable 2
+ transformative actions such as moving left/right and forward/backward.
+ 4 Create AI in Unity Create an AI character as a 3D model and enable AI to follow 2
+ other character.
+ 5 AR for Web based application Create 3D-Model using Three.js and A-Frame 2
+ framework
+ 6 AR for Web based application Develop a 3D model using Three.js and the A-Frame 2
+ framework for interactive user experiences.
+ 7 AR for Web based application Develop an A-Frame-based 360° image gallery with 2
+ local images, interactive hotspots, and gyroscope functionality.
+ 8 AR for Web based application Create a location-based pop-up object using 2
+ geolocation data.
+ 9 AR for Web based application Design and implement Pattern-Based AR using 2
+ markers.
+ 10 AR with Image processing Design and implement Image Based AR without using 2
+ markers
+ 11 AR with Multiple Image processing Design and implement Multiple Image Based 2
+ AR without using markers
+ 12 Web 3D Model: Create application to display 3D model in GLTF /Glb Format in web- 2
+ based application",AR/VR Lab
+22AIL674,AEC/SDC,1,2022,6,38SS22A.pdf (Scheme 2022),,Ideation lab
+22BE68,MC,0,2022,6,38SS22A.pdf (Scheme 2022),"BIOMOLECULES AND THEIR APPLICATIONS Introduction to Biology:
+ Introduction of biological molecules (Carbohydrates, nucleic acids, proteins,
+ 1 Lipids).Carbohydrates (cellulose- based water filters, PHA and PLA as bioplastics),
+ Applications Nucleic acids (DNA for Rabies and RNA vaccines for Covid -19),
+ Proteins (Proteins as food – whey protein and meat analogs, Plant- based proteins),
+ lipids (biodiesel)
+ HUMAN ORGAN SYSTEMS AND BIO DESIGNS - 1: Brain as a CPU system (
+ Central Nervous System and Peripheral Nervous System, signal transmission, EEG.
+ 2 The eye as a Camera system (Basic outline of rods and cones, bionic eye).Heart as a 5
+ pump system (architecture, electrical signaling - ECG , Heart blockages, design of
+ stents, pace makers).
+ HUMAN ORGAN SYSTEMS AND BIO-DESIGNS - 2: Lungs as purification
+ systems (architecture, gas exchange mechanisms, spirometry, abnormal lung
+ 3 physiology - COPD, Ventilators, Heart-lung machine).Kidney as a filtration system 5
+ (architecture, mechanism of filtration, CKD, dialysis systems). Muscular and Skeletal
+ Systems as scaffolds (architecture, mechanisms, Robotic arms for prosthetics.
+ NATURE-BIOINSPIRED MATERIALS AND MECHANISMS: Echolocation
+ (ultrasonography, sonars), Photosynthesis (photovoltaic cells, bionic leaf). Bird flying
+ 4 (GPS and aircraft), Lotus leaf effect (Super hydrophobic and self-cleaning surfaces), 5
+ Plant burrs (Velcro), Sharkskin (Friction reducing swimsuits), Kingfisher beak (Bullet
+ train).
+ TRENDS IN BIOENGINEERING: Bioprinting techniques and materials, 3D printing
+ of ear, and skin. Electrical tongue and electrical nose in food science, DNA origami
+ 5 and Biocomputing, Bioimaging, and Artificial Intelligence for disease diagnosis. Self- 5
+ healing Bioconcrete (based on bacillus spores, calcium lactate nutrients and
+ biomineralization processes)",Biology for Engineers
+22HS71A,HSMS,3,2022,7,38SS22A.pdf (Scheme 2022),"Introduction to Engineering economics - Engineering Decision makers, Engineering and
+ Economics, Problem solving and Decision making: Intuition and Analysis, Tactics & 9
+ Strategy.
+ 1 Time value of Money – Interest and time value of money, Simple interest, Compound
+ interest: Nominal Interest rates and Effective Interest rates, Compound Interest Factors,
+ Cash- flow diagrams, Numerical Exercises.
+ Present Worth Comparison - Conditions for present worth comparisons, Basic Present
+ worth comparison patterns: Present worth equivalence, Net Present worth, Assets with
+ equal and unequal lives, Future worth comparison, Pay back comparison, Numerical 8
+ Exercises.
+ 2 Equivalent Annual Worth Comparisons - Utilization of equivalent Annual – worth
+ comparison method, Situations for Equivalent Annual Worth Comparisons, Consideration
+ of asset life, Use of a Sinking fund, Numerical Exercises.
+ Rate-of-Return Calculations – Rates of Return, Minimum Acceptable Rate of Return,
+ Internal Rate of Return, IRR Misconceptions.
+ Depreciation and Income Tax Considerations – Depreciation, Basic Methods of 8
+ Computing Depreciation Charges
+ Break-even Analysis – Basic Concepts, Linear Break-even Analysis, Nonlinear Break-
+ even Analysis
+ Nature and Functions of Management - Importance of Management, Definition of
+ Management, Process of Management, Roles of a Manager, Levels of Management,
+ Managerial Skills, Management and Administration, Management – A Science or an art?, 8
+ Management – A Profession
+ 4 Planning: Nature of Planning, Importance of Planning, Forms of Planning, Types of
+ Plans, Steps in Planning, Limitations of Planning.
+ Decision Making – Meaning, Types of Decisions, Steps in Rational Decision Making.
+ Organization – Meaning, Process and Principles of Organizing, Span of
+ Management, Departmentalization – Process and Purpose, Organization Structure
+ Staffing – Importance and need for proper staffing, Manpower Planning, Recruitment, 9
+ 5 Selection, Placement and induction.
+ Direction and Supervision – Requirements of Effective Direction, Motivation, Job
+ Satisfaction, Organizational Commitment, Communication – Importance, Principles of
+ Effective Communication. Leadership – Characteristics of Leadership, Functions of a
+ Leader.",Engineering Economics and Management
+22AI72,IPCC,4,2022,7,38SS22A.pdf (Scheme 2022),"Introduction to Generative AI: Transfer Learning, Language Modeling Basics (MLM and
+ Self Supervised Learning, NSP, RTD), Introduction to LLM, enerative Model Types:
+ Variational Autoencoders (VAEs),Generative Adversarial Networks (GANs),
+ 1 Autoregressive models.Diffusion Models, Energy Based Models, Normalizing 9
+ Flows,Fundamental Building Blocks of GenAI: Boltzmann Machines (BMs),Restricted
+ Boltzmann Machines (RBMs), Evaluation Metrics forGenerative Models, Inception
+ Score Fréchet, Inception Distance (FID),Precision-Recall Curves for Text Generation
+ Embeddings: Word2Vec, Glove, ELMo, BERT, Knowledge Base Embeddings (for
+ RAG) - knowledge bases (KBs), VectorDB: High-dimensional embedding spaces for
+ data representation, k- Nearest Neighbors (KNN) search for efficient retrieval,
+ 2 8
+ Applications: Product recommendations LangChain: A modular approach to building
+ large language models (LLMs) by chaining together smaller, specialized models.
+ Application: Text summarization, Machine translation
+ RAG: Leveraging pre-trained retrieval models to find relevant information from a
+ knowledge base to inform text generation,Application: Dialogue systems, question
+ 3 answering . 8
+ Prompt Engineering: Crafting effective prompts to guide the behaviour of foundation
+ models towards generating the desired outputs, Techniques: Few-shot learning, zero-shot
+ learning, fine- tuning,Application: Chatbots, creative writing assistants
+ Introduction to Multimodal Generative AI: Generating outputs that combine different
+ 4 modalities like text, images, audio, or video. Text-to-Image Generation (DALLE), Audio 9
+ Generation Model.
+ Generative Video Models,Application: Generative Design, Text-to-3D,SORA
+ Introduction to AgenticAI, Protocols, Agent Frameworks, Tools and APIs
+ LLMOps Fundamentals: OpenAI Playground, Hugging Face Transformers, Debugging
+ 5 and Monitoring LLMs: LIME, Prometheus, Grafana Responsible AI, Challenges and
+ Considerations in Multimodal Generative AI,Ethical onsiderations in Multimodal
+ Generation Hallucination 8
+ Laboratory Expt.
+ Content of the Experiment Hours
+ No
+ 1 Agent_CrewAI 2
+ 2 Agent_LangChain_OpenAI 2
+ 3 BERT_Embeddings 2
+ 4 Chunking 2
+ 5 ELMO_Embeddings 2
+ 6 Foundations 2
+ 7 Image_Generation 2
+ 8 Multi_hop_RAG 2
+ 9 Prompt_Engineering 2
+ 10 RAG_Exercises 2
+ 11 RAG_with_Opesource_LLM 2
+ 12 VectorDB 2",Generative AI
+22AI73,IPCC,4,2022,7,38SS22A.pdf (Scheme 2022),"Module-1: Introduction to Cyber security, Confidentiality, Integrity, and Availability.
+ 1 Foundations of Privacy - Information privacy, Measurement, Theories. Data Types, 9
+ States, PII, introduction to Data Privacy and its importance. Data breaches and case
+ studies.
+ Module-2: Phishing and Identity Theft: Introduction, Methods of Phishing, Phishing
+ 2 Techniques, Spear Phishing, Types of Phishing Scams, Phishing Toolkits and Spy 8
+ Phishing, Phishing Countermeasures, Identity Theft (ID Theft). Types of Malware, Data
+ exfiltration, Ransom ware case study - with multi level extortion.
+ Module-3: History of Cryptography, Cryptographic techniques, Cryptographic
+ 3 algorithms. Symmetric and Asymmetric Encryption, Applications of Encryption with 8
+ case studies. Hash functions, Obfuscation techniques and Digital signatures
+ Authentication and Authorization.
+ Module-4:Privacy-preserving mechanisms Privacy Models /: K-anonymity, l-diversity, t-
+ closeness, differential privacy, implementing Anonymization models anonymization.
+ 4 Using technology for preserving privacy. Statistical Database security, Inference 9
+ Control, Privacy-preserving Data mining, Hippocratic databases Social Network
+ Privacy, Location Privacy, Query Log Privacy and Biomedical Privacy.
+ 5 Module- 5:Security management, Governance Risk and compliance (GRC), GRC
+ framework, security standards. Contingency planning - Incidence response, Disaster
+ Recovery, BCP. Privacy Regulation: Data Protection, DPDP Act 2023, GDPR, PCI-
+ DSS, HIPAA. DPO responsibilities and Incidence reporting (case study with sample
+ report).
+Laboratory
+ Experiments Hours
+Session
+ 1 Basic of online Security tool 2
+ Basic of online Security tool 2
+ Exploring CIA Triad with Simulations: using a Python-based simulation or online tools
+ 3 to demonstrate how data can be protected (confidentiality), checked for tampering 2
+ (integrity), and ensured to be available under attack (availability).
+ Build python code for Dictionary Attack for plaintext and hash value.
+ a) Add brute-force simulation in this GUI?
+ b) Add password strength checker (like weak/medium/strong)?
+ 4 c) Export analyzed passwords by category? 2
+ d) Support longer passwords (4+ characters)?
+ e) Export analysis report as .txt or .csv?
+ f) Add real-time progress bar for brute-force?
+ Build a virus simulation tool — safe, educational, and non-malicious — to help you
+ 5 understand how malware might behave in a system, and how defenders can detect or 2
+ prevent it.
+ Build a Vulnerability Analyser Tool in Python that can scan source code files (any 2
+ 6 programming language) for common security vulnerabilities or bad coding patterns.
+ Phishing Website Detection using Python: Use a dataset of phishing and legitimate
+ websites. Train a simple ML model using scikit-learn to classify URLs based on features 2
+ like length, presence of @, https, etc.
+ a) Develop a real-time messaging application where two devices can communicate
+ securely. The application must use Transport Layer Security (TLS) for securing the
+ client-server communication and End-to-End Encryption (E2EE) to ensure that only the
+ sender and recipient can access the message content. The server should act solely as a
+ message relay and have no access to plaintext messages. 2
+ b) Draw a sequence diagram and Build a real-world messaging application where two
+ devices can communicate securely using end-to-end encryption (E2EE). The application
+ should ensure that only the sender and receiver can read the messages, and even the
+ server facilitating the communication cannot access the plaintext messages.
+ Hash Functions and Obfuscation:a)Implement common hash functions (e.g., SHA-256,
+ MD5) using Python's hashlib. Input: A string or file. Output: Its hash value. 2
+ 9 b) Explore obfuscation techniques.
+ Example: Create a simple obfuscation script that hides a Python function's logic.
+ Digital Signatures, Authentication, and Authorization. a) Implement digital signature
+ generation and verification using RSA. o Use cryptography or PyCrypto libraries. b)
+ Simulate authentication and authorization using a web application (e.g., Flask or
+ 10 2
+ Django).Implement login functionality and secure API calls with tokens (e.g., JWT).
+ Case Study: Topic: ""Use of digital signatures in e-commerce and banking."" Analysis:
+ Explore how digital signatures secure online transactions.
+ Identifying and Classifying PII Data: Given a dataset, students will write a script to
+ classify data into types (structured/unstructured), states (in-transit, at-rest, in-use), and
+ 11 highlight PII elements. b)Anonymization with k-Anonymity: Use a sample dataset with 2
+ PII (like healthcare data). Apply k- anonymity using Python or tools like ARX. Evaluate
+ re-identification risk before and after anonymization
+ Case Study on GDPR and DPDP Act 2023: create a comparative chart of GDPR and
+ 12 DPDP Act 2023 principles and explain roles like Data Protection Officer (DPO). Include 2
+ a mock incident report format.",Data Security and Privacy
+22AI741,PEC-III,3,2022,7,38SS22A.pdf (Scheme 2022),"AI in Practice: AI in manufacturing, automotive, aerospace and Industry 4.0
+ companies. AI assisted Programming, Key features, code suggestions and context
+ aware completion versus smart code completion, Compilers vs AI assisted
+ 1 8
+ Programming, Levels of Capability, Gen AI and LLMs, Evaluating LLMs, Evaluation
+ of AI assisted Programming tools. AI Ethics for Developers. Case study on AI in
+ education.
+ AI in Healthcare: Prescription for personal heath, Emerging Applications in healthcare
+ 2 using AI, AI in healthcare system, Medical 8Ethics, Ethics of AI and Big data Case 9
+ study on: AI in healthcare
+ AI in Finance: Machine learning for finance: Machine learning for forecasting,
+ Supervised Learning, Portfolio Optimization, Financial Data Beyond Time
+ 3 8
+ Series, Business Intelligence Applications, Ethics in handling financial data Case study
+ on AI in finance and business intelligence.
+ AI in Autonomous system: The super powers of autonomous AI, When should use
+ 4 Autonomous AI, Building Blocks of Machine Teaching, Teaching AI brain, Setting 8
+ Goals to AI, Teaching skills to AI, Giving information to AI to learn and decide. Case
+ study on industry 4.0.
+ Generative AI in Practice: Advertisement and marketing, Customer engagement, Retail
+ Reimagined, Personalized Learning, Video Game Designing and Testing, The
+ 5 legal sphere, Implementing Gen Ai: A key to success, Glimpses of the future. 9",Applied AI
+22AI742,PEC-III,3,2022,7,38SS22A.pdf (Scheme 2022),"Introduction: What is graph?, Machine Learning on graphs, Graph statics tics and
+ 1 kernel methods, neighborhood overlap detection, graph Laplacians and spectral 9
+ methods, towards learned representations
+ Neighborhood reconstruction methods: An encoder, decoder perspective, factorization
+ 2 based approaches, random walk embedding’s, limitation of shallow embedding’s 8
+ multirotational data and knowledge graph: reconstruction of
+ multirotational data, loss functions, multi relational decoders
+ The graph neural network model: Neural message passing, generalized neighborhood
+ 3 aggregation, generalized update methods, edge features and 8
+ multirotational GNNs, graph pooling, generalized message passing
+ 4 Graph neural network in practice, theoretical motivations: GNN and graph 8
+ convolutions, GNN and probabilistic graphical model, GNN and Graph isomorphism
+ Traditional graph generational approach: Overview, ER model, stochastic block
+ 5 model, preferential attachment, traditional applications Deep Generative Models: 9
+ Variational auto encoder approaches, adverbial approaches, autoregressive methods,
+ evaluating graph generation, ,molecule generation",Graph Representational Learning
+22AI743,PEC-III,3,2022,7,38SS22A.pdf (Scheme 2022),"Introduction to Federated Learning : Overview of Federated Learning, Definition, key
+ concepts, and benefits. Comparison with traditional centralized machine learning.
+ Federated Learning Frameworks, Popular frameworks (e.g., TensorFlow Federated,
+ 1 PySyft), Setting up a federated learning environment, Federated Learning Algorithms, 9
+ Federated Averaging (FedAvg), Federated Stochastic Gradient Descent (FedSGD),
+ Case Studies and Applications, Healthcare, finance, and IoT applications
+ Data Privacy and Security in Federated Learning: Privacy Concerns and Solutions,
+ Differential privacy, Homomorphic encryption, Secure Multiparty Computation,
+ Communication Efficiency, Reducing Communication overhead, Compression
+ 2 techniques, Asynchronous federated learning, Attacks and Robustness, Adversarial 8
+ attacks in Federated Learning, Defense mechanisms, Ethical Considerations, Data
+ governance and regulatory compliance, Fairness in federated learning
+ Introduction to Explainable AI (XAI): Overview of Explainable AI, Definition,
+ 3 importance, and objectives, XAI vs. traditional AI Techniques for Explainability, 9
+ Post-hoc explainability: LIME, SHAP, and Integrated Gradients Intrinsic
+ explainability: Decision trees, rule-based systems Model-Agnostic vs Model-Specific
+ Methods, Differences and use cases, Advantages and limitations, Case Studies and
+ Applications, Explainability in healthcare, finance, and legal systems.
+ Integrating Federated Learning and Explainable AI: Challenges in Combining
+ Federated Learning and XAI, Technical, ethical, and practical challenges, Techniques
+ for Explainable Federated Learning, Federated learning models with built-in
+ explainability, Post-hoc explainability methods applied to federated learning,
+ 4 Applications and Case Studies, Federated learning and XAI in personalized medicine, 8
+ Financial fraud detection with federated learning and XAI, Research Trends and
+ Future Directions, Current research and emerging trends, Open problems and future
+ research directions
+ Advanced Topics and Practical Implementation: Advanced Federated Learning
+ Techniques, Personalization in federated learning, Cross-silo vs. cross-device
+ federated learning, Advanced XAI Techniques, Causal inference and XAI,
+ 5 Counterfactual explanations Implementing Federated Learning with Explainable AI, 8
+ Hands-on projects using TensorFlow Federated and other frameworks, Practical
+ considerations and best practices Applications, Real- world scenarios combining
+ federated learning and XAI",Federated Learning
+22AI744,PEC-III,3,2022,7,38SS22A.pdf (Scheme 2022),"Introduction to Computer Vision: Applications and historical context.
+ Image Basics and Processing: Representation, color spaces, filtering, and morphological
+ 1 9
+ operations. Introduction to OpenCV: Basics of the OpenCV library for image processing
+ Feature Detection and Description :Feature Detection: Harris corner detection,
+ 2 SIFT, SURF, FAST. Feature Description: Overview of descriptors like BRIEF, ORB. 8
+ Matching Features: Techniques for descriptor matching.
+ Geometric Transforms and Image Features :Geometric Transforms &
+ 3 Homography ,Image Features: ORB Feature in OpenCV ,Feature Matching 8
+ : Different Feature Matching Algorithms in OpenCV, RANSAC
+ Object Detection, Localization and Tracking: Object Detection Techniques: Sliding window,
+ image pyramids. Traditional Approaches: Viola-Jones method. Modern Approaches:
+ 4 Overview of Faster R-CNN,YOLO. Object Tracking: Motion Estimation using Optical Flow 9
+ Different Object Tracking Algorithms
+ Advanced Topics in Computer Vision :Deep Learning Libraries: TensorFlow, PyTorch.
+5 Applications of CNNs: Image classification, object localization, and segmentation. Ethical 8
+ and Social Implications: Considerations in AI and computer vision.",Computer Vision
+22AI751,OEC-II,3,2022,7,38SS22A.pdf (Scheme 2022),"Artificial Intelligence Introduction, Types of AI, Introduction to Machine learning, types
+ of machine learning.
+ Common applications of AI Trailblazers : Using Artificial Intelligence to Power The
+ 1 9
+ Retail And Business-To-Business Services of The Future, Maximizing The Potential Of
+ Artificial Intelligence, Using Deep Learning To Drive Business Performance, Cognitive
+ Computing, Artificial Intelligence as a Part Of The Fabric Of Everyday Life,
+ Automating Retail With Artificial Intelligence.
+ Data Collection & Cleaning: Data Sources, Methods of Data Collection, Handling
+ Missing Values. Feature scaling and normalization, Feature selection techniques.
+ 2 Case Studies on Retail: Consumer Goods and Food and Beverage: Leverage AI to 8
+ enhance luxury sales, Maintain market leadership, Analyze customer data & automate
+ processes, Improve efficiency in food service, AI and robotics for home and workplace,
+ Fashion retail innovation, Recruitment, Inventory management.
+ Model Selection: How to choose the right model? Training, Test & Validation
+ processes.
+ 3 Case studies on Media, Entertainment and Telecom Companies: Creating memorable 9
+ interactions, improving user experiences in TV viewing, combat online bullying,
+ Address the skills crisis, Connecting Communities with AI solutions, Fake News and
+ Spambots, Improve service quality assessment, Video streaming.
+ Introduction to deep learning: Introduction to Neural Networks, Activation Functions,
+ Loss functions, Architecture of CNN & RNN, Applications of Neural Networks.
+ 4 Case studies on Services, Financial and Healthcare Companies: Fraud Detection, 8
+ Medical decisions & Research, Health analysis, Combat Counterfeit Industries, Simplify
+ mortgage processes, Online Transactions, Understand customers.
+ Introduction to IoT Integration in AI: Components of IoT, How IoT and AI
+ Complement Each Other, Microcontrollers and Development Boards (Arduino,
+ 5 8
+ Raspberry Pi). Introduction to generative AI.
+ Case studies on Manufacturing, Automotive, Aerospace and Industry 4.0 Companies:
+ Develop and drive next-generation vehicles, Innovate energy solutions, Agriculture,
+ Exploring space, Movement of people by luxury cars and passenger drones, Manage the
+ energy transition, Mass transportation, Build intelligent cars and trains.",AI in Practice
+22AI752,OEC-II,3,2022,7,38SS22A.pdf (Scheme 2022),"Basics of Software Testing: Humans, Errors and Testing, Software Quality,
+ Requirements Behavior and Correctness, Correctness versus Reliability, Testing and
+ Debugging, Test Metrics, Testing and Verification, Test-generation Strategies, Static
+ 1 Testing. A Perspective on Testing: Definitions, Test Cases, Insights from Venn Diagram, 9
+ Identifying Test Cases, Error and fault taxonomies, Levels of testing. Examples:
+ Generalized pseudocode, the Triangle problem, the NextDate function, the Commission
+ problem, the SATM system, the Currency converter, Saturn windshield wiper
+ Functional Testing: Boundary Value Testing - Boundary value analysis, Robustness
+ testing, Worst-case testing, Special Value Testing, Examples, Random Testing,
+ Guidelines.
+ 2 Equivalence Class Testing - Equivalence classes, Equivalence test cases for the triangle 8
+ problem, NextDate function, and the commission problem, Guidelines and observations,
+ Decision Table Based Testing - Decision tables, Test cases for the triangle problem,
+ NextDate function, and the commission problem, Guidelines and observations.
+ Structural Testing: Overview, Statement testing, Program testing, Condition testing, Path
+ 3 testing - DD paths, Test coverage metrics, Basis path testing, guidelines and 9
+ observations, Dataflow testing: Definition-Use testing, Slice-based testing, Guidelines
+ and observations.
+ Levels of Testing: Traditional view of testing levels, Alternative life-cycle models, The
+ 4 SATM system, Separating integration and system testing. Integration Testing: A closer 8
+ look at the SATM system, Decomposition-based, call graph based, Pathbased
+ integrations.
+ System Testing: Threads, Requirement Specification, Finding Threads, Structural
+ strategies for thread testing, SATM test threads System testing guidelines, ASF testing
+ 5 example. Interaction Testing: Context of interaction, A taxonomy of interactions, 8
+ Interaction, composition, and determinism, Client/Server Testing",Software Testing
+22AI753,OEC-II,3,2022,7,38SS22A.pdf (Scheme 2022),"Getting an overview of Big Data: Introduction to Big Data, Structuring Big Data,
+ Types of Data, Elements of Big Data, Big Data Analytics, and Advantages of Big
+ Data Analytics. Introducing Technologies for Handling Big Data: Distributed and 9
+ Parallel Computing for Big Data, Cloud Computing and Big Data, Features of Cloud
+ Computing, Cloud Deployment Models, Cloud Services for Big Data, Cloud
+ Providers in Big Data Market.
+ Getting an overview of Big Data: Introduction to Big Data, Structuring Big Data,
+ Types of Data, Elements of Big Data, Big Data Analytics, and Advantages of Big
+ Data Analytics. Introducing Technologies for Handling Big Data: Distributed and
+ 2 8
+ Parallel Computing for Big Data, Cloud Computing and Big Data, Features of Cloud
+ Computing, Cloud Deployment Models, Cloud Services for Big Data, Cloud
+ Providers in Big Data Market.
+ Understanding MapReduce Fundamentals and HBase: The MapReduce Framework
+ ,Exploring the features of MapReduce, Working of MapReduce, Techniques to
+ 3 optimize MapReduce Jobs, Hardware/Network Topology, Synchronization, File 8
+ system, Uses of MapReduce, Role of HBase in Big Data Processing- Characteristics
+ of HBase.
+ Predictive Analytics- Simple linear regression- Multiple linear
+ regression- Interpretation 5 of regression coefficients. Visualizations - Visual data
+ 4 analysis techniques- interaction techniques - Systems and applications. 9
+ NoSQL Data Management: Introduction to NoSQL, Characteristics of NoSQL,
+ History of NoSQL, Types of NoSQL Data Models- Key Value Data Model, Column
+ 5 Oriented DataModel, Document Data Model, Graph Databases, Schema-Less 8
+ Databases, Materialized Views, CAP Theorem.",Introduction to Big Data
+22AI754,OEC-II,3,2022,7,38SS22A.pdf (Scheme 2022),"Introduction: Definition and importance of data visualization, Historical context and
+ evolution of data visualization, Clarity, accuracy, and efficiency in visualizing data,
+ 1 Comparison of Different Data Visualization Tools, R Tools VS Python Tool, 9
+ Understanding Data Visualization in Spreadsheets.
+ Data Visualization Tool Python: Setting Up the Python Environment, Introduction to
+ Jupiter Notebooks, Understanding and Installing necessary libraries: Matplotlib, Seaborn,
+ 2 Plotly, Pandas, Creating Basic Plots: Line plots, Scatter plots, Bar plots, Histograms, Box 8
+ plot Pair plot
+ Introduction to Seaborn: Categorical Data Visualization: Box plots and violin plots,
+ Swarm plots and strip plots. Matrix Plots: Heatmaps, Pair plots and joint plots.
+ 3 Combining Pandas with Matplotlib and Seaborn: Creating plots from Data Frames, 8
+ customizing plots using Pandas. GIS data Visualization.
+ Analyze the Data through Visualizations: Types of data: qualitative vs. quantitative, Data
+ collection methods, Data cleaning and preprocessing, Descriptive statistics (mean,
+ 4 median, mode, variance, standard deviation), handling missing values, Normalization and 9
+ standardization, Exploratory Data Analysis (EDA): Visualizing distributions and
+ relationships, Identifying patterns and anomalies.
+ Machine Learning for Data Visualization: ML Model: Regression (Scatter Plot, Residual
+ Plot, Quantile-Quantile Plot, Leverage Plot) and Classification for Data visualization.
+ 5 Visualizing model performance, Visualizing model evaluation metrics (Confusion Matrix, 8
+ ROC Curve and AUC, Precision-Recall Curve, Learning Curve)",Introduction to Data Visualization
+22AI76,PROJ,4,2022,7,38SS22A.pdf (Scheme 2022),,Major Project Phase-I
+22AI77,AEC,1,2022,7,38SS22A.pdf (Scheme 2022),,MOOCs
+22AI81,PROJ,8,2022,8,38SS22A.pdf (Scheme 2022),,Major Project Phase-II
+22AI82,INT,6,2022,8,38SS22A.pdf (Scheme 2022),,Internship (Industry/Research) [12-14 weeks]
+22AI83,Seminar,2,2022,8,38SS22A.pdf (Scheme 2022),,Technical Seminar
+22NS84,MC,0,2022,8,38SS22A.pdf (Scheme 2022),,National Service Scheme (NSS)
+22PE84,MC,0,2022,8,38SS22A.pdf (Scheme 2022),,Physical Education (PE) (Sports and Athletics)
+22YO84,MC,0,2022,8,38SS22A.pdf (Scheme 2022),,Yoga
+22CA84,MC,0,2022,8,38SS22A.pdf (Scheme 2022),,Cultural Activity
+22ATP1,MC,0,2022,8,38SS22A.pdf (Scheme 2022),,"Activity Points (regular, 100 points)"
+22ATP2,MC,0,2022,8,38SS22A.pdf (Scheme 2022),,"Activity Points (lateral entry, 75 points)"
+22PE58,MC,0,2022,5,38SS22A.pdf (Scheme 2022),"Orientation
+ 1. A. Fitness
+ B. Food & Nutrition
+ General Fitness & Components of Fitness
+ 2. A. Agility – Shuttle Run
+ B. Flexibility – Sit and Reach
+ C. Cardiovascular Endurance – Harvard step Test
+ Specific games (Any one to be selected by the student)
+ 3. A. Badminton (Fore hand low / high service, back hand service, smash, drop)
+ B. Basketball (Dribbling, passing, shooting etc.)
+ C. Athletics (Field events – Throws)",Physical Education (PE) – 5th sem syllabus entry
+22NS58,MC,0,2022,5,38SS22A.pdf (Scheme 2022),"1. Developing Sustainable Water management system for rural areas and implementation
+ approaches.
+ Contribution to any national level initiative of Government of India. Foreg. Digital India, Skill India,
+ 2. Swachh Bharat, Atmanirbhar Bharath, Make in India, Mudra scheme, Skill development
+ programs etc.
+ 3. Spreading public awareness under rural outreach programs. (minimum 5 programs).
+ Suggested Learning Resources: Books :
+ NSS Course Manual, Published by NSS Cell, VTU Belagavi.
+ 1. Government of Karnataka, NSS cell, activities reports and its manual.
+ Government of India, NSS cell, Activities reports and its manual.",National Service Scheme (NSS) – 5th sem syllabus entry
+22YO58,MC,0,2022,5,38SS22A.pdf (Scheme 2022),"Patanjali‘sAshtanga Yoga its need and importance. Ashtanga Yoga 1. Asana 2. Pranayama
+ 3. Pratyahara Asana its meaning by name, technique, precautionary measures and benefits of each
+ 1.
+ asana Different types of Asanas
+ Sitting 1. Ardha Ushtrasana 2. Vakrasana 3. Yogamudra in Padmasana
+ 2. Standing 1. UrdhvaHastothanasana 2. Hastapadasana 3. ParivrittaTrikonasana 4. Utkatasana
+ Prone line 1. Padangushtha Dhanurasana 2. Poorna Bhujangasana / RajakapotasanaSupine
+ 3.
+ line 1. Sarvangasana 2. Chakraasana 3. Navasana/Noukasana 4. Pavanamuktasana",Yoga – 5th sem syllabus entry
+22PE69,MC,0,2022,6,38SS22A.pdf (Scheme 2022),"Orientation
+ 1. 1. Postural deformities.
+ 2. Stress management
+ Specific Games (Any one to be selected by the student)
+ 2. 1. Throw ball
+ 2. Table Tennis
+ 3. Athletics (Field Events- Jumps) – Any event as per availability of Ground.
+ 3. Aerobics",Physical Education (PE) – 6th sem syllabus entry
+22NS69,MC,0,2022,6,38SS22A.pdf (Scheme 2022),"1. Plantation and adoption of plants. Know your plants.
+ 2. Organize national integration and social harmony events / workshops / seminars. (Min. 02 programs).
+ 3. Government school rejuvenation and helping them to achieve good infrastructure.
+ Suggested Learning Resources: Books :
+ NSS Course Manual, Published by NSS Cell, VTU Belagavi.
+ Government of Karnataka, NSS cell, activities reports and its manual. Government of
+ 1.
+ India, NSS cell, Activities reports and its manual.",National Service Scheme (NSS) – 6th sem syllabus entry
+22YO69,MC,0,2022,6,38SS22A.pdf (Scheme 2022),"Ashtanga Yoga 1. Dharana 2. Dhyana (Meditation) 3. Samadhi Asana by name, technique,
+ 1. precautionary measures and benefits of each asana Different types of Asanas a. Sitting 1.
+ Bakasana 2. Hanumanasana 3. Ekapada Rajakapotasana 4. Yogamudra in Vajrasana
+ 2. Standing 1. Vatayanasana 2. Garudasana
+ Balancing 1. Veerabhadrasana 2. Sheershasana
+ 3.
+ Supine line 1. Sarvangasana 2. Setubandha Sarvangasana 3. Shavasanaa",Yoga – 6th sem syllabus entry
+2020-2024|S3|20HS31CCIP,(code as recorded; not in provided curriculum),,,3,2020BATCH-NBA4.xlsx / III SEM,,
+2020-2024|S3|20MA3IMMAT,(code as recorded; not in provided curriculum),,,3,2020BATCH-NBA4.xlsx / III SEM,,
+2020-2024|S6|ELECTIVE,(code as recorded; not in provided curriculum),,,6,2020BATCH-NBA4.xlsx / VI SEM,,
+2020-2024|S6|20AI6DCMPR,(code as recorded; not in provided curriculum),,,6,2020BATCH-NBA4.xlsx / VI SEM,,
+2020-2024|S7|Institution Elective,(code as recorded; not in provided curriculum),,,7,2020BATCH-NBA4.xlsx / VII SEM,,
+2020-2024|S8|20ATP1 /2,(code as recorded; not in provided curriculum),,,8,2020BATCH-NBA4.xlsx / VIII SEM,,
+2022-2026|S1|22MATS11,(code as recorded; not in provided curriculum),,,1,2022BATCH-NBA4.xlsx / I SEM,,
+2022-2026|S1|22PHYS12,(code as recorded; not in provided curriculum),,,1,2022BATCH-NBA4.xlsx / I SEM,,
+2022-2026|S1|22POP13,(code as recorded; not in provided curriculum),,,1,2022BATCH-NBA4.xlsx / I SEM,,
+2022-2026|S1|22ESC143,(code as recorded; not in provided curriculum),,,1,2022BATCH-NBA4.xlsx / I SEM,,
+2022-2026|S1|22ETC15H,(code as recorded; not in provided curriculum),,,1,2022BATCH-NBA4.xlsx / I SEM,,
+2022-2026|S1|22ENG16,(code as recorded; not in provided curriculum),,,1,2022BATCH-NBA4.xlsx / I SEM,,
+2022-2026|S1|22ICO17,(code as recorded; not in provided curriculum),,,1,2022BATCH-NBA4.xlsx / I SEM,,
+2022-2026|S1|22SFH18,(code as recorded; not in provided curriculum),,,1,2022BATCH-NBA4.xlsx / I SEM,,
+2022-2026|S2|22MATS21,(code as recorded; not in provided curriculum),,,2,2022BATCH-NBA4.xlsx / II SEM,,
+2022-2026|S2|22CHES22,(code as recorded; not in provided curriculum),,,2,2022BATCH-NBA4.xlsx / II SEM,,
+2022-2026|S2|22CED23,(code as recorded; not in provided curriculum),,,2,2022BATCH-NBA4.xlsx / II SEM,,
+2022-2026|S2|22ESC242,(code as recorded; not in provided curriculum),,,2,2022BATCH-NBA4.xlsx / II SEM,,
+2022-2026|S2|22PLC25D /B,(code as recorded; not in provided curriculum),,,2,2022BATCH-NBA4.xlsx / II SEM,,
+2022-2026|S2|22PWS26,(code as recorded; not in provided curriculum),,,2,2022BATCH-NBA4.xlsx / II SEM,,
+2022-2026|S2|22KSK27 / KBK 27,(code as recorded; not in provided curriculum),,,2,2022BATCH-NBA4.xlsx / II SEM,,
+2022-2026|S2|22IDT28,(code as recorded; not in provided curriculum),,,2,2022BATCH-NBA4.xlsx / II SEM,,
+2022-2026|S5|22PE58 / YO58 / NS58,(code as recorded; not in provided curriculum),,,5,2022BATCH-NBA4.xlsx / V SEM,,
+2022-2026|S6|22AI643 / 642,(code as recorded; not in provided curriculum),,,6,2022BATCH-NBA4.xlsx / VI SEM,,
+2022-2026|S6|ELECTIVE,(code as recorded; not in provided curriculum),,,6,2022BATCH-NBA4.xlsx / VI SEM,,
+2022-2026|S6|22PE69 / NS69 /YO69,(code as recorded; not in provided curriculum),,,6,2022BATCH-NBA4.xlsx / VI SEM,,
+22CA39,(syllabus only),,2022,,38SS22A.pdf,"Preamble: Contents of the curriculum intend to promote music as language to develop an
+ analytical, Creative, and intuitive Understanding. For this the student must experience music
+ 1.
+ through study and direct participation in improvisation and composition. Origin of the Indian
+ Music: Evolution of the Indian music system, Understanding of Shruthi, Nada, Swara, Laya, Raga
+ Tala, Mela.
+ Compositions: Introduction to the types of composition in Carnatic Music- Geethe, Jathi, Swara,
+ 2. Swarajathi, Varna, Krithi, and Thillana, Notation System. Composers: Biography and contributions
+ of Purandaradasa, Thyagaraja, Mysoro Vasudlevacharya.
+ Music Instruments: Classification and construction of string instruments, wind instruments,
+ percussion instruments, Idiophones (Ghana Vaadya), Examples of each class of Instruments.
+ 3. Abhyasa Gana: Singing the swara exercises (Sarale Varase Only), Botation writing for Sarale
+ Varase and Suladi Saptha Tala ( Only in Mayamalavagowla Raga), Singing 4 Geethe in M
+ aalahari, and one jathi Swara, One Krithi in a Mela raga",
+22CA491,(syllabus only),,2022,,38SS22A.pdf,"Introduction to Dance, Learning various warm-up techniques to get the body ready for dance,
+ Resource- based Teaching/Learning of Dance Composition and New Technologies. Fundamentals
+ 1.
+ of the various dancing styles, including western, eastern, and classical. Evaluating students levels of
+ interest and classifying them into various interactional types. Advancing more into the styles of
+ interest.
+ Knowledge of music, including rhythm, beats, and other elements. Expert sessions in the respective
+ 2. dance
+ forms. Activities such as cypher, showcase to gauge learning
+ Components of performance through demonstration.
+ 3. Introduction to choreographies and routines. Learning to choreograph, The Creative Process in
+ Dance Composition, Choreograph and perform either solo or in groups.",
+22YO491,(syllabus only),,2022,,38SS22A.pdf,"Patanjali’s Ashtanga Yoga, its need and importance. Yama :Ahimsa, satya, asteya, brahmacarya,
+ 1. aparigraha Niyama :shoucha, santosh, tapa, svaadhyaya, Eshvarapranidhan Suryanamaskar12 count-
+ 4 rounds of practice
+ Asana, Need, importance of Asana. Different types of asana. Asana its meaning by name, technique,
+ 2. precautionary measures and benefits of each asana Different types of Asanas a. Sitting 1. Sukhasana
+ 2. Paschimottanasana
+ Standing 1. Ardhakati Chakrasana
+ 2. Parshva Chakrasana Prone line
+ 3. 3. Dhanurasana Supine line
+ 4. Halasana
+ 5. Karna Peedasana Meaning, importance and benefits of Kapalabhati",
+22CA58,(syllabus only),,2022,,38SS22A.pdf,"To build a variety of shapes and forms, use points, lines, and curves.
+ 1. Utilizing forms and shapes to generate a variety of structures and objects. Recognizing distinctions in
+ objects when viewed from various perspectives and grasping basic notions of perspective.
+ Along with learning the fundamentals of color theory and application, students will also learn the
+ 2. importance of color in art.
+ Applied the concepts of unity, harmony, balance, rhythm, emphasis and proportion, abstraction and
+ stylization to create a composition.
+ Find out which materials to utilize for which kinds of textures and artwork. Use of the above concepts to
+ create art through the medium of collage, mosaic, painting, mural, batik, tie and dye. Real world application
+ 3. of the above concepts in the form of book cover design and illustration, cartoon, poster, advertisements,
+ magazine, computer graphics and animation. Familiarity with India's diverse range of artistic mediums and
+ expressive methods.",
+22CA69,(syllabus only),,2022,,38SS22A.pdf,"Introduction to photography. Understanding the basic terminologies of DSLR. Elements of photography.
+ 1.
+ Introduction to script writing, storyboarding.
+ 2. Understanding the visualization and designing a set. Basics of film acting
+ Video editing using software. Introduction to cinematography. Understanding about lighting and camera
+ 3.
+ angles. Shooting a short film",
+20AI3DLDBL,(syllabus only),,2020,,Sem38.pdf,,
+19AI6IEIAI,(syllabus only),,2020,,Sem38.pdf,"Module-1: Introduction and History: What is AI? , Foundation of AI,
+ 1 History of AI, State of the Art in AI 8 C01
+ Intelligent Agents: Agents and Environments, Good Behavior: Concept
+ of Rationality, Nature of Environments, Structure of Agents
+ Module-2: Solving Problem by Searching: Problem Solving Agents:
+ 2 Well-defined problems and solutions, Formulating problems, 8 CO2
+ Example Problems: Toy problems, Real-world problems,
+ Searching for solutions: Infrastructure for search algorithms, Measuring
+ problem-solving performance
+ Module-3: Logical Agents: Knowledge Based Agents, The Wumpus
+ World, Logic,
+ 3 8 CO3
+ Propositional Logic: A Very Simple Logic, propositional Theorem
+ Proving, Effective Propositional Model Checking, Agents Based on
+ Propositional Logic
+ Module-4: Knowledge Representation: Ontological Engineering,
+4 8 CO4
+ Categories and Objects, Events, Mental Events and Mental Object
+ Module-5: AI Applications: Introduction to AI Domains: Data Science,
+ Computer Vision, Natural Language Processing, AI Ethics: Moral Issues,
+5 8 CO5
+ Data Privacy, AI Bias, AI Access, Introduction to Robotics
+ NOTE: 1. Questions for CIE and SEE not to be set
+ from Self Study Component.
+ 2. Assignment Questions should be only from Self Study Component.
+ Module 1: Research Areas of Artificial
+ IntelligenceModule 2: Examples of PEAS
+ Module 3: Basic Search Strategies Module
+ 4: Reasoning System for
+ CategoriesModule 5: Application of
+ Recommended",

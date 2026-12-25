@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+pymongo
+motor
+neo4j
+httpx
+python-dotenv
+PyJWT
+pwdlib[argon2]
+pypdf
+python-docx
+numpy
+pandas
+scikit-learn

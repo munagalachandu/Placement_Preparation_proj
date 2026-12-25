@@ -1,0 +1,377 @@
+id,code,extraction,statement
+2022|22MAT31A|CO1,CO1,auto (regex) – verify,"Understand the concept of Vector Spaces and its applications, Eigenvalues and Eigen vectors, the basic knowledge on data collection and various statistical elementary tools, Probability distributions and Testing of Hypothesis."
+2022|22MAT31A|CO2,CO2,auto (regex) – verify,"Analyze the data using Correlation and Regression, dimension of a vector space, the long-term behavior of dynamical systems using eigenvalue decompositions, Statistical methods and Probability theory and the relevant real-life problems from testing of hypothesis."
+2022|22MAT31A|CO3,CO3,auto (regex) – verify,"Apply the basic properties of subspaces and vector spaces, diagonalization to compute matrix powers, theoretical discrete and Continuous probability distributions, Statistical methods and different testing tools in Engineering problems."
+2022|22MAT31A|CO4,CO4,auto (regex) – verify,"Evaluate the dependence relations between linearly dependent vectors, Eigen space for a matrix, random variables and probability distributions, Statistical modelling in computer applications, problems that are faced in testing of a hypothesis with reference to the errors in decision making in Engineering field."
+2022|22MAT31A|CO5,CO5,auto (regex) – verify,"Solve Differential equation and Discrete Dynamical system using the concept of Eigenvalues and Eigenvectors, provide an axiomatic description of an abstract vector space, Statistical Modelling, Probability and Testing of Hypothesis in the relevant application problems."
+2022|22AI32|CO1,CO1,auto (regex) – verify,"Apply the principles of intelligent agents, environment modelling, and problem formulation to design AI-based problem-solving systems"
+2022|22AI32|CO2,CO2,auto (regex) – verify,Apply appropriate search strategies and logical reasoning methods to solve structured AI problems efficiently.
+2022|22AI32|CO3,CO3,auto (regex) – verify,"Analyze various AI techniques such as search, logic, and knowledge representation with respect to their computational characteristics and problem suitability"
+2022|22AI32|CO4,CO4,auto (regex) – verify,"Analyze intelligent systems in terms of their knowledge representation structures, ethical implications, and alignment with responsible and sustainable AI practices."
+2022|22AI33|CO1,CO1,auto (regex) – verify,"Apply core DBMS concepts, relational models, and NoSQL paradigms in designing and managing structured and unstructured databases."
+2022|22AI33|CO2,CO2,auto (regex) – verify,"Analyze ER models, normalization forms, and query optimization techniques to enhance database efficiency and consistency."
+2022|22AI33|CO3,CO3,auto (regex) – verify,"Analyze concurrency control, transaction processing, and recovery mechanisms for ensuring database integrity in multi-user environments."
+2022|22AI33|CO4,CO4,auto (regex) – verify,"Evaluate the trade-offs between traditional RDBMS and modern NoSQL systems based on scalability, availability, and use in ML/AI contexts."
+2022|22AI33|CO5,CO5,auto (regex) – verify,Evaluate the implemented SQL/NoSQL operations through lab experiments for real-world scenarios.
+2022|22AI34|CO1,CO1,auto (regex) – verify,Apply Linear data structures to solve engineering problems effectively.
+2022|22AI34|CO2,CO2,auto (regex) – verify,Apply Non Linear data structures to solve engineering problems effectively.
+2022|22AI34|CO3,CO3,auto (regex) – verify,Analyze Linear data structures to solve engineering problems effectively.
+2022|22AI34|CO4,CO4,auto (regex) – verify,Analyze Non Linear data structures to solve engineering problems effectively.
+2022|22AI34|CO5,CO5,auto (regex) – verify,Apply different data structures to design and implement real-time applications using modern tools and techniques.‖
+2022|22AI361|CO1,CO1,auto (regex) – verify,Explain Boolean algebra rules and apply them to simplify digital logic expressions.
+2022|22AI361|CO2,CO2,auto (regex) – verify,"Design and implement combinational circuits such as adders, multiplexers, and comparators using logic gates."
+2022|22AI361|CO3,CO3,auto (regex) – verify,Construct and simulate sequential circuits using flip-flops and design synchronous counters.
+2022|22AI361|CO4,CO4,auto (regex) – verify,Analyze and compare finite state machines and programmable logic devices for optimal digital system design.
+2022|22AI362|CO1,CO1,auto (regex) – verify,Use the core concepts of the Basic Processing Unit and Parallel Computer Architecture to perform computational tasks.
+2022|22AI362|CO2,CO2,auto (regex) – verify,Apply the concepts of basic functional units to demonstrate the working of Computational system.
+2022|22AI362|CO3,CO3,auto (regex) – verify,Analyze architectural challenges to determine appropriate problem-solving techniques.
+2022|22AI362|CO4,CO4,auto (regex) – verify,Differentiate processor architectures to determine methods for improving efficiency in computer design.
+2022|22AI363|CO1,CO1,auto (regex) – verify,"Understand the fundamental concepts of graph theory including types, properties, and applications. 2 Apply spanning tree algorithms and shortest path algorithms to real-world problems. 3 Solve combinatorial problems using counting principles and permutations/combinations. 4 Analyse and solve recurrence relations and apply generating functions."
+2022|22AI364|CO1,CO1,auto (regex) – verify,Formulate and solve linear programming problems using graphical and simplex methods.
+2022|22AI364|CO2,CO2,auto (regex) – verify,Apply duality theory and sensitivity analysis for LP problems.
+2022|22AI364|CO3,CO3,auto (regex) – verify,Solve transportation and assignment problems using classical optimization techniques.
+2022|22AI364|CO4,CO4,auto (regex) – verify,Analyze and solve unconstrained and constrained nonlinear optimization problems.
+2022|22AI364|CO5,CO5,auto (regex) – verify,Apply dynamic programming and integer programming techniques for discrete optimization problems.
+2022|22SCR37|CO1,CO1,auto (regex) – verify,"Explore the need, and experience plantation."
+2022|22SCR37|CO2,CO2,auto (regex) – verify,"Appreciate the heritage, and connect its importance in today's world. ."
+2022|22SCR37|CO3,CO3,auto (regex) – verify,"Acquire information on organic farming, and techniques of water conservation."
+2022|22SCR37|CO4,CO4,auto (regex) – verify,Plan and organize an awareness about traditional foods and its health benefits
+2022|22CA39|CO1,CO1,auto (regex) – verify,Understand the Indian system of music and relate it to other genres
+2022|22CA39|CO2,CO2,auto (regex) – verify,Develop competence required for participation in musical field.
+2022|22CA39|CO3,CO3,auto (regex) – verify,"Identify various patterns in a composition Module Module Contents Preamble: Contents of the curriculum intend to promote music as language to develop an analytical, Creative, and intuitive Understanding. For this the student must experience music 1. through study and direct participation in improvisation and composition. Origin of the Indian Music: Evolution of the Indian music system, Understanding of Shruthi, Nada, Swara, Laya, Raga Tala, Mela. Compositions: Introduction to the types of composition in Carnatic Music- Geethe, Jathi, Swara, 2. Swarajathi, Varna, Krithi, and Thillana, Notation System. Composers: Biography and contributions of Purandaradasa, Thyagaraja, Mysoro Vasudlevacharya. Music Instruments: Classification and construction of string instruments, wind instruments, percussion instruments, Idiophones (Ghana Vaadya), Examples of each class of Instruments. 3. Abhyasa Gana: Singing the swara exercises (Sarale Varase Only), Botation writing for Sarale Varase and Suladi Saptha Tala ( Only in Mayamalavagowla Raga), Singing 4 Geethe in M aalahari, and one jathi Swara, One Krithi in a Mela raga TEXT BOOKS"
+2022|22MAT41A|CO1,CO1,auto (regex) – verify,"Understand basic concepts of Set Theory & Number Theory, Fundamental logics, functions, Relations and Graph Theory."
+2022|22MAT41A|CO2,CO2,auto (regex) – verify,"Analyze the logic for validity of the given arguments, sets and perform operations and algebra on sets, properties of Functions, Relations and Graph Theory."
+2022|22MAT41A|CO3,CO3,auto (regex) – verify,"Apply the concepts of Relations, Hasse Diagram and Poset, Mathematical Logics, Functions and Number Theory, Graph theory in Engineering Problems."
+2022|22MAT41A|CO4,CO4,auto (regex) – verify,"Evaluate functions like Stirling numbers using fundamental principles, logical propositions via truth tables, combinations and permutations on sets, relations and digraphs, trees in Engineering field."
+2022|22MAT41A|CO5,CO5,auto (regex) – verify,"Solve the engineering problems using mathematical logic, recurrence relations, even and odd integers, rational and irrational numbers and divisibility using Number Theory, connection between bijective functions and real life problems using graphs and trees."
+2022|22AI42|CO1,CO1,auto (regex) – verify,Understand the principles and modules of Operating Systems
+2022|22AI42|CO2,CO2,auto (regex) – verify,Apply suitable algorithms for Process Scheduling and Process Synchronization
+2022|22AI42|CO3,CO3,auto (regex) – verify,Apply suitable techniques for efficient Memory management and Storage management
+2022|22AI42|CO4,CO4,auto (regex) – verify,Realize the different concepts of OS in platform of usage through case studies
+2022|22AI43|CO1,CO1,auto (regex) – verify,"Implement Brute Force techniques to solve Numerical, String, and Graph problems using Recursive and Non-Recursive algorithms."
+2022|22AI43|CO2,CO2,auto (regex) – verify,"Evaluate algorithmic techniques for solving P Class, NP Class, and NP -Hard Class problems to obtain optimal solutions for real-time applications."
+2022|22AI43|CO3,CO3,auto (regex) – verify,Examine the time complexity of P Class problems.
+2022|22AI43|CO4,CO4,auto (regex) – verify,Assess the time complexity of NP and NP-Hard Class problems.
+2022|22AI43|CO5,CO5,auto (regex) – verify,Demonstrate and evaluate the efficiency of algorithmic design techniques in solving real-time problems using open-source tools.
+2022|22AI44|CO1,CO1,auto (regex) – verify,Analyze data using statistical and inferential methods to validate hypotheses in machine learning contexts
+2022|22AI44|CO2,CO2,auto (regex) – verify,Apply regression and classification techniques along with performance metrics
+2022|22AI44|CO3,CO3,auto (regex) – verify,Evaluate the effectiveness of feature engineering and preprocessing techniques to improving model accuracy and reducing bias.
+2022|22AI44|CO4,CO4,auto (regex) – verify,Analyze clustering algorithms and dimensionality reduction methods to uncover data patterns and assess the effectiveness of unsupervised learning models
+2022|22AI44|CO5,CO5,auto (regex) – verify,Apply and integrate machine learning techniques on datasets to solve real-world problems in lab settings.
+2022|22AI461|CO1,CO1,auto (regex) – verify,"Illustrate the fundamentals of Software Engineering, Software process models, and Requirements Engineering."
+2022|22AI461|CO2,CO2,auto (regex) – verify,"Use Agile software development principles and methods to plan, develop, and manage software projects effectively in a dynamic and collaborative environment."
+2022|22AI461|CO3,CO3,auto (regex) – verify,"Examine and evaluate software testing methods to ensure software quality, reliability, and compliance with functional and non-functional requirements."
+2022|22AI461|CO4,CO4,auto (regex) – verify,"Analyse the Project Planning process, Software Quality standards, and business strategies."
+2022|22AI462|CO1,CO1,auto (regex) – verify,"Explain software quality fundamentals, assurance vs control, and attributes."
+2022|22AI462|CO2,CO2,auto (regex) – verify,Apply software quality models and derive appropriate metrics.
+2022|22AI462|CO3,CO3,auto (regex) – verify,Analyze software process standards and apply them to project contexts.
+2022|22AI462|CO4,CO4,auto (regex) – verify,"Implement software audits, risk analysis, and process improvement techniques."
+2022|22AI462|CO5,CO5,auto (regex) – verify,"Evaluate software quality plans using tools like Pareto, Fishbone, and QFD."
+2022|22AI463|CO1,CO1,auto (regex) – verify,"Explain software quality fundamentals, assurance vs control, and attributes."
+2022|22AI463|CO2,CO2,auto (regex) – verify,Apply software quality models and derive appropriate metrics.
+2022|22AI463|CO3,CO3,auto (regex) – verify,Analyze software process standards and apply them to project contexts.
+2022|22AI463|CO4,CO4,auto (regex) – verify,"Implement software audits, risk analysis, and process improvement techniques."
+2022|22AI463|CO5,CO5,auto (regex) – verify,"Evaluate software quality plans using tools like Pareto, Fishbone, and QFD."
+2022|22AI464|CO1,CO1,auto (regex) – verify,Explain the fundamental concepts of object-oriented software engineering.
+2022|22AI464|CO2,CO2,auto (regex) – verify,Apply object-oriented modeling using UML for software requirement analysis.
+2022|22AI464|CO3,CO3,auto (regex) – verify,Analyze and design software systems using OOAD principles and techniques.
+2022|22AI464|CO4,CO4,auto (regex) – verify,Implement design patterns in the development of maintainable and reusable systems.
+2022|22AI464|CO5,CO5,auto (regex) – verify,Evaluate software solutions using object-oriented metrics and testing strategies.
+2022|22CA491|CO1,CO1,auto (regex) – verify,Compose a simple dance routine based on a given musical piece.
+2022|22CA491|CO3,CO3,auto (regex) – verify,Apply musicality principles to the performance of learned choreography
+2022|22CA491|CO4,CO4,auto (regex) – verify,Compose a performance strategy to engage a live audience.
+2022|22YO491|CO1,CO1,auto (regex) – verify,Integrate the principles of Patanjali's Ashtanga Yoga into a daily yoga practice.
+2022|22YO491|CO2,CO2,auto (regex) – verify,Ability to explain and demonstrate Kapalabhati safely and effectively.
+2022|22YO491|CO3,CO3,auto (regex) – verify,"Teach different types of Pranayama by its name, precautions, procedure and uses."
+2022|22AI52|CO1,CO1,auto (regex) – verify,"Apply advanced machine learning techniques, including time series forecasting, ensemble models , Recommendation algorithms, and reinforcement learning, to solve real-world data- driven problems."
+2022|22AI52|CO2,CO2,auto (regex) – verify,"Analyze and compare different machine learning approaches, such as ensemble methods, optimization. Models, and recommendation systems, to determine their suitability for specific application contexts."
+2022|22AI52|CO3,CO3,auto (regex) – verify,"Analyze complex data patterns and model behavior by exploring statistical properties, Performance Metrics and generalization errors of predictive models."
+2022|22AI52|CO4,CO4,auto (regex) – verify,"Evaluate the trade-offs and effectiveness of various optimization strategies, ensemble learning algorithms, and reinforcement learning techniques in terms of performance, scalability and Ethical Implications."
+2022|22AI52|CO5,CO5,auto (regex) – verify,"Design, implement and evaluate hands-on ML experiments involving forecasting, ensemble models, recommendation systems, optimization, and reinforcement learning using appropriate tools and Datasets."
+2022|22AI53|CO1,CO1,auto (regex) – verify,"Apply fundamental concepts of NLP including statistical language models, morphological analysis, and grammar structures to process real-world language data."
+2022|22AI53|CO2,CO2,auto (regex) – verify,"Analyze various levels of linguistic structure including syntax, semantics, and discourse to identify relationships, coherence, ambiguity, and contextual relevance in natural language."
+2022|22AI53|CO3,CO3,auto (regex) – verify,"Analyze the challenges and approaches in machine translation and language generation using rule-based and neural network-based systems, especially in the context of Indian and multilingual languages."
+2022|22AI53|CO4,CO4,auto (regex) – verify,"Design, train, and deploy the Transformer-based architectures and large language models for language understanding, generation, and dialogue systems."
+2022|22AI53|CO5,CO5,auto (regex) – verify,"Implement practical NLP systems including LLM-based Chabot, information retrieval systems, and multilingual dialogue agents using open-source tools and frameworks."
+2022|22AI551|CO1,CO1,auto (regex) – verify,"Demonstrate the utilization of vector space concept, orthonormal bases (e.g. via Gram–Schmidt) and use them to compute projections and cosine‑similarities for tasks such as clustering and document embedding in NLP."
+2022|22AI551|CO2,CO2,auto (regex) – verify,"Identify the kernel and image of linear transformations using the rank–nullity theorem to assess matrix invertibility and dimension, and explore symmetric and orthogonal matrix properties in TF– IDF and embedding contexts."
+2022|22AI551|CO3,CO3,auto (regex) – verify,"Derive and implement normal‑equation and ridge‑regression solutions for linear systems, incorporating L₂ regularization to address multi collinearity."
+2022|22AI551|CO4,CO4,auto (regex) – verify,"Perform spectral and singular-value decompositions using PCA via Eigen-decomposition to enable dimensionality reduction, noise filtering, Optimization in learning and can apply in recommender‑system, optimize back propagation technique."
+2022|22AI552|CO1,CO1,auto (regex) – verify,"Apply fundamental networking principles and layered architectures (OSI and TCP/IP) to explain data transmission processes across networks. 2 Apply protocols and algorithms for addressing, routing, switching, and error control in computer networks. 3 Analyze network behavior, performance issues, and congestion control mechanisms using protocol trace analysis and real-world scenarios. 4 Evaluate networking solutions for efficiency, scalability, and reliability across various network architectures and service models. Topics Hours"
+2022|22AI553|CO1,CO1,auto (regex) – verify,"Apply fuzzy set theory, fuzzy relations, fuzzy logic and inference with defuzzification, together with associative memory networks (auto-correlators, hetero-correlators and BAM), to model uncertainty and solve decision-making and pattern recognition problems such as character recognition."
+2022|22AI553|CO2,CO2,auto (regex) – verify,"Apply genetic algorithms and swarm intelligence techniques (PSO, ACO and BCO) to solve single- and multi-objective optimization problems such as task scheduling and multi-robot path planning."
+2022|22AI553|CO3,CO3,auto (regex) – verify,"Analyse fuzzy and associative memory based solutions by comparing crisp and fuzzy representations, examining the effect of membership functions, fuzzy operators, inference rules and defuzzification methods on decisions, and evaluating BAM encoding and recall performance in pattern recognition."
+2022|22AI553|CO4,CO4,auto (regex) – verify,"Analyse the performance and convergence of genetic algorithms and swarm intelligence techniques under different encoding schemes, genetic operators and swarm parameters, and compare them with traditional optimization methods and hybrid GA-based backpropagation networks."
+2022|22AI554|CO1,CO1,auto (regex) – verify,Formulate and solve linear programming problems using graphical and simplex methods.
+2022|22AI554|CO2,CO2,auto (regex) – verify,Apply duality theory and sensitivity analysis for LP problems.
+2022|22AI554|CO3,CO3,auto (regex) – verify,Solve transportation and assignment problems using classical optimization techniques.
+2022|22AI554|CO4,CO4,auto (regex) – verify,Analyze and solve unconstrained and constrained nonlinear optimization problems.
+2022|22AI554|CO5,CO5,auto (regex) – verify,Apply dynamic programming and integer programming techniques for discrete optimization problems.
+2022|22RM56|CO1,CO1,auto (regex) – verify,"Outline the importance of conducting research, and Intellectual property rights"
+2022|22RM56|CO2,CO2,auto (regex) – verify,Analyze different types of research problem and criteria for good research.
+2022|22RM56|CO3,CO3,auto (regex) – verify,Examine features and importance of research design including collection and sampling of data.
+2022|22RM56|CO4,CO4,auto (regex) – verify,Develop Intellectual property rights documents and technical reports.
+2022|22ES57|CO1,CO1,auto (regex) – verify,Understand the components of environment
+2022|22ES57|CO2,CO2,auto (regex) – verify,Identify the various sources of energy.
+2022|22ES57|CO3,CO3,auto (regex) – verify,Discuss the various types environmental pollution
+2022|22ES57|CO4,CO4,auto (regex) – verify,Interpret the waste management
+2022|22ES57|CO5,CO5,auto (regex) – verify,Analysis the various types of special waste management
+2022|22ES57|CO6,CO6,auto (regex) – verify,Summarize the global Environment issues.
+2022|22NS58|CO1,CO1,auto (regex) – verify,Evaluate the existing system and to propose practical solutions for the same for sustainable development.
+2022|22NS58|CO2,CO2,auto (regex) – verify,Active Participation in National Development Initiatives. Implement government or self-driven projects effectively in the field.
+2022|22NS58|CO3,CO3,auto (regex) – verify,Develop capacity to meet emergencies and natural disasters & practice national integration and social harmony in general.
+2022|22CA58|CO1,CO1,auto (regex) – verify,"Identify and list the different lines, shapes, and colors that can be used to represent expressions Analyze the effectiveness of developed forms and color schemes in drawings and paintings, refining the"
+2022|22CA58|CO2,CO2,auto (regex) – verify,ability to portray them effectively on paper
+2022|22CA58|CO3,CO3,auto (regex) – verify,Develop the ability to use different technique to express art.
+2022|22YO58|CO1,CO1,auto (regex) – verify,"Understand and teach different Asanas by name, its importance, methods and benefits."
+2022|22YO58|CO2,CO2,auto (regex) – verify,Instruct Kapalabhati and its need and importance
+2022|22YO58|CO3,CO3,auto (regex) – verify,"Identify different types of Pranayama by its name, precautions, procedure and uses"
+2022|22PE58|CO1,CO1,auto (regex) – verify,Analyse their Physical Fitness
+2022|22PE58|CO2,CO2,auto (regex) – verify,Employ Nutritional Practices in their life
+2022|22PE58|CO3,CO3,auto (regex) – verify,Practice the Selected Game with Skills
+2022|22AI61|CO1,CO1,auto (regex) – verify,Understand Machine Learning Life Cycles and the tools ecosystem.
+2022|22AI61|CO2,CO2,auto (regex) – verify,Apply Code Version Controls in preparing Production environment
+2022|22AI61|CO3,CO3,auto (regex) – verify,"Analyze the given problem scenario to establish CI / CD pipeline, containerization, Orchestration to create a production ready application"
+2022|22AI61|CO4,CO4,auto (regex) – verify,"Experiment tracking, Model training, test and service strategies including Post Deployment Monitoring"
+2022|22AI641|CO1,CO1,auto (regex) – verify,Explain various types of knowledge representation schemes and their applications in AI.
+2022|22AI641|CO2,CO2,auto (regex) – verify,Apply formal logic techniques such as propositional and predicate logic to model knowledge.
+2022|22AI641|CO3,CO3,auto (regex) – verify,"Analyze reasoning strategies including chaining, resolution, and non-monotonic reasoning."
+2022|22AI641|CO4,CO4,auto (regex) – verify,Demonstrate ontology modelling and use of description logic for Semantic Web applications.
+2022|22AI642|CO1,CO1,auto (regex) – verify,Analyze the advances in Cellular technology and the functions of each layer in IoT architecture
+2022|22AI642|CO2,CO2,auto (regex) – verify,Analyze the application of protocols and programming of IoT devices
+2022|22AI642|CO3,CO3,auto (regex) – verify,Apply the concepts of data analytics to understand how data acquired through IoT devices are captured and realized
+2022|22AI642|CO4,CO4,auto (regex) – verify,Comprehend the working of sensors and actuators to understand how data is stored and computed in the cloud environment
+2022|22AI643|CO1,CO1,auto (regex) – verify,Elucidate the fundamentals of robotics and its components.
+2022|22AI643|CO2,CO2,auto (regex) – verify,Identify the precise instruction that will enable a robot to function.
+2022|22AI643|CO3,CO3,auto (regex) – verify,Analyze the robotic technology used in the different domains.
+2022|22AI643|CO4,CO4,auto (regex) – verify,Design Robotic system that demonstrates a real time capability considering data integration and sensor fusion technologies.
+2022|22AI644|CO1,CO1,auto (regex) – verify,"Explain the architecture of parallel systems, memory hierarchy, and performance measures."
+2022|22AI644|CO2,CO2,auto (regex) – verify,Apply parallel computing principles using OpenMP and MPI frameworks.
+2022|22AI644|CO3,CO3,auto (regex) – verify,Analyze performance metrics and parallel algorithms on multicore/GPU systems.
+2022|22AI644|CO4,CO4,auto (regex) – verify,Design and evaluate scalable parallel solutions for real-world problems.
+2022|22AI651|CO1,CO1,auto (regex) – verify,Interpret the concept of AI for real world scenarios including Intelligent Agents.
+2022|22AI651|CO2,CO2,auto (regex) – verify,Apply problem solving algorithms to real time use-cases.
+2022|22AI651|CO3,CO3,auto (regex) – verify,Analyze the ontological engineering in organizing knowledge representation within AI systems.
+2022|22AI651|CO4,CO4,auto (regex) – verify,Analyze the significance of Ethics in AI.
+2022|22AI652|CO1,CO1,auto (regex) – verify,"Illustrate the fundamentals of Software Engineering, Software process models, and Requirements Engineering."
+2022|22AI652|CO2,CO2,auto (regex) – verify,"Use Agile software development principles and methods to plan, develop, and manage software projects effectively in a dynamic and collaborative environment."
+2022|22AI652|CO3,CO3,auto (regex) – verify,"Examine and evaluate software testing methods to ensure software quality, reliability, and compliance with functional and non-functional requirements."
+2022|22AI652|CO4,CO4,auto (regex) – verify,Analyze project planning processes and assess software quality across software projects.
+2022|22AI653|CO1,CO1,auto (regex) – verify,"Explain the core concepts, architecture, and service models of cloud computing."
+2022|22AI653|CO2,CO2,auto (regex) – verify,Analyze virtualization technologies and their role in cloud resource management.
+2022|22AI653|CO3,CO3,auto (regex) – verify,Demonstrate the ability to use storage and networking features in the cloud.
+2022|22AI653|CO4,CO4,auto (regex) – verify,Evaluate cloud security challenges and mechanisms to mitigate them.
+2022|22AI653|CO5,CO5,auto (regex) – verify,Explore and compare various cloud platforms and services for application deployment.
+2022|22AI654|CO1,CO1,auto (regex) – verify,"Describe the data science lifecycle, roles, and real-world applications."
+2022|22AI654|CO2,CO2,auto (regex) – verify,"Perform data cleaning, transformation, and visualization using tools."
+2022|22AI654|CO3,CO3,auto (regex) – verify,Apply statistical methods for data understanding and inference.
+2022|22AI654|CO4,CO4,auto (regex) – verify,Implement basic machine learning models such as regression and classification.
+2022|22AI654|CO5,CO5,auto (regex) – verify,Analyze data-driven problems and select appropriate tools for solutions.
+2022|22BE68|CO1,CO1,auto (regex) – verify,Elucidate the basic biological concepts via relevant industrial applications and case studies.
+2022|22BE68|CO2,CO2,auto (regex) – verify,"Evaluate the principles of design and development, for exploring novel bioengineering projects."
+2022|22BE68|CO3,CO3,auto (regex) – verify,Corroborate the concepts of biomimetics for specific requirements.
+2022|22BE68|CO4,CO4,auto (regex) – verify,Think critically about exploring innovative biobased solutions for socially relevant problems.
+2022|22NS69|CO1,CO1,auto (regex) – verify,Active Participation in National Development Initiatives. Implement government or self-driven projects
+2022|22NS69|CO2,CO2,auto (regex) – verify,effectively in the field. Develop capacity to meet emergencies and natural disasters & practice national integration and social
+2022|22NS69|CO3,CO3,auto (regex) – verify,harmony in general.
+2022|22CA69|CO1,CO1,auto (regex) – verify,Develop original photographic and videographic projects.
+2022|22CA69|CO2,CO2,auto (regex) – verify,Justify the importance of photography skills in contemporary society.
+2022|22CA69|CO3,CO3,auto (regex) – verify,Design a visually appealing and engaging presentation layout.
+2022|22YO69|CO1,CO1,auto (regex) – verify,Knowledge of how to modify and adapt the supine line poses for different levels and abilities
+2022|22YO69|CO2,CO2,auto (regex) – verify,Knowledge of the historical and philosophical context of Patanjali's Yoga Sutras
+2022|22YO69|CO3,CO3,auto (regex) – verify,"Coach different types of Kriyas , method to follow and usefulness."
+2022|22PE69|CO1,CO1,auto (regex) – verify,Employ correct posture in their routine and spread awareness
+2022|22PE69|CO2,CO2,auto (regex) – verify,Manage Stress skillfully in their daily life
+2022|22PE69|CO3,CO3,auto (regex) – verify,Maintain Fitness by having the healthy practices in daily life
+2022|22HS71A|CO1,CO1,auto (regex) – verify,Identify the importance and role of engineering economy in investment decisions with cash flow diagrams and interest calculations.
+2022|22HS71A|CO2,CO2,auto (regex) – verify,"Apply present, annual & future worth comparisons for evaluation of effective investment decisions and analyze the role of depreciation in asset management."
+2022|22HS71A|CO3,CO3,auto (regex) – verify,Apply the principles of management for planning of business activities with efficient decision making capabilities.
+2022|22HS71A|CO4,CO4,auto (regex) – verify,"Able to apply management skills including staffing, directing, communication and leadership abilities to manage projects in various organizational settings."
+2022|22AI72|CO1,CO1,auto (regex) – verify,"Apply generative AI principles, including model architectures, training methods, and embedding strategies, to solve problems involving structured and unstructured data."
+2022|22AI72|CO2,CO2,auto (regex) – verify,"Analyze the behavior, structure, and functionality of various generative AI models and their components to understand their capabilities and limitations."
+2022|22AI72|CO3,CO3,auto (regex) – verify,"Analyze the techniques used to improve generation quality, including retrieval augmentation, prompt engineering, and evaluation frameworks across use cases."
+2022|22AI72|CO4,CO4,auto (regex) – verify,"Evaluate generative AI systems using both technical metrics and ethical considerations to assess performance, bias, and alignment with responsible AI practices."
+2022|22AI72|CO5,CO5,auto (regex) – verify,"Evaluate and implement generative AI solutions through hands-on experimentation using contemporary tools, demonstrating functionality, reliability, and usability."
+2022|22AI73|CO1,CO1,auto (regex) – verify,"Use cyber security and data privacy principles to identify and mitigate threats like phishing, identity theft, malware, and data breaches using real-world scenarios."
+2022|22AI73|CO2,CO2,auto (regex) – verify,"Analyze cyber security and data privacy mechanisms to differentiate and evaluate threats such as phishing, identity theft, malware, and data breaches and determine appropriate mitigation measures using case studies."
+2022|22AI73|CO3,CO3,auto (regex) – verify,Demonstrate the use of cryptographic and privacy-preserving mechanisms to secure data and resolve practical security issues in diverse cyber security scenarios.
+2022|22AI73|CO4,CO4,auto (regex) – verify,"Examine security governance frameworks, risk-management practices, and privacy regulations to evaluate organizational resilience and compliance through case-based analysis."
+2022|22AI73|CO5,CO5,auto (regex) – verify,Design and implement comprehensive data security and privacy mechanisms in practical applications and suggest improvements.
+2022|22AI741|CO1,CO1,auto (regex) – verify,"Apply AI concepts and machine learning approaches to solve real-world problems across various domains like healthcare, retail, and media."
+2022|22AI741|CO2,CO2,auto (regex) – verify,"Analyze the importance of data preparation techniques including data collection, cleaning, feature selection, and scaling to improve AI model performance."
+2022|22AI741|CO3,CO3,auto (regex) – verify,"Evaluate and compare different machine learning models, deep learning architectures, and performance metrics for their suitability in varied industrial applications."
+2022|22AI741|CO4,CO4,auto (regex) – verify,"Critically assess the integration of AI with IoT and its impact across sectors like manufacturing, transportation, and agriculture to drive intelligent automation."
+2022|22AI742|CO1,CO1,auto (regex) – verify,Apply graph theory and ML techniques in graph structured data
+2022|22AI742|CO2,CO2,auto (regex) – verify,Apply concepts in generation and evaluation of graphs
+2022|22AI742|CO3,CO3,auto (regex) – verify,Analyze how generative models are used in graphs
+2022|22AI742|CO4,CO4,auto (regex) – verify,Analyze GNN models
+2022|22AI743|CO1,CO1,auto (regex) – verify,Understand the concepts of Federated Learning and Explainable AI
+2022|22AI743|CO2,CO2,auto (regex) – verify,Apply Privacy-Preserving Techniques to real-world scenarios
+2022|22AI743|CO3,CO3,auto (regex) – verify,Capability to Evaluate Explainability Methods
+2022|22AI743|CO4,CO4,auto (regex) – verify,Competence in Building Explainable Federated Learning Systems
+2022|22AI744|CO1,CO1,auto (regex) – verify,"Illustrate image processing techniques such as filtering, morphological operations, color space conversions, and compression using libraries like OpenCV to preprocess and enhance digital images for various real-world applications"
+2022|22AI744|CO2,CO2,auto (regex) – verify,"Implement feature detection and description methods including Harris corner detection, SIFT, SURF, FAST, ORB, and compare feature matching algorithms to extract meaningful information from images."
+2022|22AI744|CO3,CO3,auto (regex) – verify,"Construct and evaluate geometric transformations, homography estimation, and RANSAC to achieve accurate image alignment and feature matching in practical scenarios."
+2022|22AI744|CO4,CO4,auto (regex) – verify,"Develop object detection and tracking solutions using traditional (Viola-Jones, sliding window) and modern approaches (Faster R-CNN, YOLO, optical flow), and demonstrate motion estimation and tracking using various algorithms."
+2022|22AI751|CO1,CO1,auto (regex) – verify,Apply the foundational concepts of Artificial Intelligence and Machine Learning to select suitable techniques for solving real-world business and societal problems.
+2022|22AI751|CO2,CO2,auto (regex) – verify,Analyze data preprocessing techniques to prepare and optimize datasets for effective AI model development.
+2022|22AI751|CO3,CO3,auto (regex) – verify,Select suitable AI model based on the case study and evaluate performance using validation strategies and performance metrics.
+2022|22AI751|CO4,CO4,auto (regex) – verify,"Demonstrate the impact of AI, Deep Learning, and IoT-integrated solutions in addressing challenges across various industries using case studies."
+2022|22AI752|CO1,CO1,auto (regex) – verify,Apply the concepts of software testing to assess the most appropriate testing method.
+2022|22AI752|CO2,CO2,auto (regex) – verify,Analyze the importance of testing in software development.
+2022|22AI752|CO3,CO3,auto (regex) – verify,Evaluate the suitable testing model to derive test cases for any given software
+2022|22AI752|CO4,CO4,auto (regex) – verify,Develop appropriate document for the software artefact.
+2022|22AI753|CO1,CO1,auto (regex) – verify,"Gain a foundational understanding of Big Data concepts, including its types, characteristics, and the key components."
+2022|22AI753|CO2,CO2,auto (regex) – verify,Apply knowledge of Big Data technologies by using tools such as Hadoop and its ecosystem components to handle and process large datasets.
+2022|22AI753|CO3,CO3,auto (regex) – verify,Analyze the architecture and functionality of HDFS and Map Reduce to determine their suitability for various Big Data applications.
+2022|22AI753|CO4,CO4,auto (regex) – verify,Analyze and interpret linear and multiple linear regression methods to derive insights from Big Data.
+2022|22AI754|CO1,CO1,auto (regex) – verify,"Understand the definition, importance, and historical evolution of data visualization, and compare various data visualization tools including R and Python tools as well as their implementation in spreadsheets."
+2022|22AI754|CO2,CO2,auto (regex) – verify,"Set up the Python environment for data visualization and utilize libraries such as Matplotlib, Seaborn, and Plotly to create basic plots like line plots, scatter plots, bar plots, histograms, and box plots."
+2022|22AI754|CO3,CO3,auto (regex) – verify,"Apply Seaborn for categorical data visualization through box plots, violin plots, swarm plots, strip plots, and matrix plots like heatmaps and pair plots. Integrate Pandas with Matplotlib and Seaborn for creating and customizing plots from data frames, including GIS data visualization."
+2022|22AI754|CO4,CO4,auto (regex) – verify,"Analyze different types of data (qualitative vs. quantitative), employ data collection methods, data cleaning, and preprocessing techniques, and use descriptive statistics. Conduct exploratory data analysis (EDA) to visualize distributions and relationships, and identify patterns and anomalies in data."
+2020|20AI3DCDSA|CO1,CO1,auto (regex) – verify,Apply the concept of data structures to solve problems.
+2020|20AI3DCDSA|CO2,CO2,auto (regex) – verify,Develop applications using stacks and queues.
+2020|20AI3DCDSA|CO3,CO3,auto (regex) – verify,Analyze and implement operations on linked lists and demonstrate their applications. Demonstrate the implementation of various types of Binary Search Trees and their
+2020|20AI3DCDSA|CO4,CO4,auto (regex) – verify,traversals order.
+2020|20AI3DCDSA|CO5,CO5,auto (regex) – verify,"Perform various operations on tree, AVL tree & RB tree."
+2020|20AI3DCPYP|CO1,CO1,auto (regex) – verify,Apply knowledge of Python constructs for developing programs/applications.
+2020|20AI3DCPYP|CO2,CO2,auto (regex) – verify,Understand the object oriented concepts underlying the python
+2020|20AI3DCPYP|CO3,CO3,auto (regex) – verify,Create simple python programs to demonstrate file handling
+2020|20AI3DCPYP|CO4,CO4,auto (regex) – verify,Analyze the given Python program to identify bugs and to write correct code.
+2020|20AI3DCPYP|CO5,CO5,auto (regex) – verify,Design Python programs/ applications for a given requirement.
+2020|20AI3DCPYP|CO6,CO6,auto (regex) – verify,Create SQLite database using python
+2020|20AI3DCOPS|CO1,CO1,auto (regex) – verify,"Describe types, features and design considerations of operating systems"
+2020|20AI3DCOPS|CO2,CO2,auto (regex) – verify,Analyze and Apply the various process scheduling algorithms.
+2020|20AI3DCOPS|CO3,CO3,auto (regex) – verify,Illustrate the concepts of synchronization.
+2020|20AI3DCOPS|CO4,CO4,auto (regex) – verify,Analyze Deadlocks and various strategies to overcome.
+2020|20AI3DCOPS|CO5,CO5,auto (regex) – verify,Comprehend memory management strategies and analyze various page replacement algorithms.
+2020|20AI3DCOPS|CO6,CO6,auto (regex) – verify,Describe the design considerations of file system and compare various disk scheduling algorithms.
+2020|20AI3DCSWE|CO1,CO1,auto (regex) – verify,Apply relevant Software Engineering principles in software development and project management.
+2020|20AI3DCSWE|CO2,CO2,auto (regex) – verify,Gather and analyze software requirements for a given application.
+2020|20AI3DCSWE|CO3,CO3,auto (regex) – verify,Create a suitable design to meet the requirements of an application.
+2020|20AI3DCSWE|CO4,CO4,auto (regex) – verify,Analyze how Design Thinking is applied in Software Engineering.
+2020|20AI3DCSWE|CO5,CO5,auto (regex) – verify,"Work on a project plan, track and manage the project using open source tools."
+2020|20AI3DCSWE|CO6,CO6,auto (regex) – verify,Apply appropriate software testing strategies.
+2020|20AI3DCWBT|CO1,CO1,auto (regex) – verify,Design visually appealing websites using HTML
+2020|20AI3DCWBT|CO2,CO2,auto (regex) – verify,Incorporate the latest CSS styling features in the website
+2020|20AI3DCWBT|CO3,CO3,auto (regex) – verify,Design solutions for programming questions using JavaScrip
+2020|20AI3DCWBT|CO4,CO4,auto (regex) – verify,Create dynamic WebPages by manipulating the Document Object Model
+2020|20AI3DCWBT|CO5,CO5,auto (regex) – verify,Able to deploy a React application
+2020|20AI3DCWBT|CO6,CO6,auto (regex) – verify,Create websites on their own using the knowledge gained.
+2020|20AI3DLDSL|CO1,CO1,auto (regex) – verify,"Apply appropriate data structures as applied to specified problem definition Perform operations like searching, insertion, and deletion, traversing"
+2020|20AI3DLDSL|CO2,CO2,auto (regex) – verify,mechanism etc. on various data structures.
+2020|20AI3DLDSL|CO3,CO3,auto (regex) – verify,Implement Linear and Non-Linear data structures.
+2020|20AI3DLDSL|CO4,CO4,auto (regex) – verify,Implement various dynamic node insert and delete operations on Linked Lists
+2020|20AI3DLDSL|CO5,CO5,auto (regex) – verify,Demonstrate the data structure using Non-Linear data structure.
+2020|20AI3DLDSL|CO6,CO6,auto (regex) – verify,Demonstrate of tree operation using dynamic node addition and deletion.
+2020|20AI3DLDBL|CO1,CO1,auto (regex) – verify,"Develop high order functions, file handling modules in Python language."
+2020|20AI3DLDBL|CO2,CO2,auto (regex) – verify,Model the real world entities as classes and objects using python object oriented programming concepts.
+2020|20AI3DLDBL|CO3,CO3,auto (regex) – verify,Develop File Processing applications based on python programming libraries.
+2020|20AI3DLDBL|CO4,CO4,auto (regex) – verify,"Design web pages using mark-up languages like XHTML,HTML5 and CSS."
+2020|20AI3DLDBL|CO5,CO5,auto (regex) – verify,Design dynamic web pages using client-side scripting language like JavaScript
+2020|20AI4DCFMC|CO1,CO1,auto (regex) – verify,Understand the concept of Vector Spaces and its applications Solve Differential equation and Discrete Dynamical system using the concept of
+2020|20AI4DCFMC|CO2,CO2,auto (regex) – verify,Eigen value and Eigen Vector
+2020|20AI4DCFMC|CO3,CO3,auto (regex) – verify,Understand the concept of Statistical Modelling.
+2020|20AI4DCFMC|CO4,CO4,auto (regex) – verify,Analyze data using Correlation and Regression.
+2020|20AI4DCFMC|CO5,CO5,auto (regex) – verify,Understand the basic concepts of random variables and probability distributions.
+2020|20AI4DCDAA|CO1,CO1,auto (regex) – verify,mathematical relations. Select and apply appropriate design techniques to solve real world problems
+2020|20AI4DCDAA|CO2,CO2,auto (regex) – verify,Estimate the computational complexity of different algorithms.
+2020|20AI4DCDAA|CO3,CO3,auto (regex) – verify,Devise an algorithm using appropriate design strategies for problem solving
+2020|20AI4DCDAA|CO4,CO4,auto (regex) – verify,Ability to conduct practical experiments to solve problems using an appropriate
+2020|20AI4DCDAA|CO5,CO5,auto (regex) – verify,designing method and find time efficiency.
+2020|20AI4DCMLA|CO1,CO1,auto (regex) – verify,Comprehend the working of Statistical Learning models.
+2020|20AI4DCMLA|CO2,CO2,auto (regex) – verify,Compare and apply linear regression models to solve real life problems.
+2020|20AI4DCMLA|CO3,CO3,auto (regex) – verify,Analyze and apply classification algorithms efficiently. Analyze and apply resampling methods.
+2020|20AI4DCMLA|CO4,CO4,auto (regex) – verify,CO5 Understand Linear Model Selection and Regularization. Evaluate and select suitable regression techniques for problem solving.
+2020|20AI4DCMLA|CO6,CO6,auto (regex) – verify,Module Contents of the Module Hours CO’s
+2020|20AI4DCCOJ|CO1,CO1,auto (regex) – verify,Make use of fundaments of object-oriented programing structure and understand the basics of Java.
+2020|20AI4DCCOJ|CO2,CO2,auto (regex) – verify,"Inspect the class, constructor, inheritance and polymorphism concepts of Java with real time applications."
+2020|20AI4DCCOJ|CO3,CO3,auto (regex) – verify,Analyze the different packages available in Java and implement them on the applications.
+2020|20AI4DCCOJ|CO4,CO4,auto (regex) – verify,Discover String Library through Java Programming.
+2020|20AI4DCCOJ|CO5,CO5,auto (regex) – verify,"Determine the process of creation of chatbots using Java AIML. Unit Contents of the Unit Hours Cos Fundamentals of Java, Programming in Java, Tools available 8"
+2020|20AI4DCCON|CO1,CO1,auto (regex) – verify,networking fundamentals. Examine the protocols listed for the data link layer and implement the same in a
+2020|20AI4DCCON|CO2,CO2,auto (regex) – verify,simple network. Discover the networking layer protocol and use them for creating a connected
+2020|20AI4DCCON|CO3,CO3,auto (regex) – verify,devices environment.
+2020|20AI4DCCON|CO4,CO4,auto (regex) – verify,Analyse the concepts of transport and application layers with few protocols. Explain IoT and Arduino programing with respect to few case studies related to
+2020|20AI4DCCON|CO5,CO5,auto (regex) – verify,important domains.
+2020|20AI4DCDBM|CO2,CO2,auto (regex) – verify,"2. Concepts, Unary Relational Operations: SELECT and PROJECT; 8 & Relational Algebra Operations from Set Theory; Binary Relational"
+2020|20AI4DCDBM|CO4,CO4,auto (regex) – verify,Operations: JOIN and DIVISION. SQL: SQL Data Definition and Data Types; Specifying basic
+2020|20AI4DCDBM|CO3,CO3,auto (regex) – verify,"3. constraints in SQL; Basic queries in SQL; More complex SQL 8 & Queries. Insert, Delete and Update statements in SQL, Views in"
+2020|20AI4DCDBM|CO1,CO1,auto (regex) – verify,Understand the implementation procedures for the machine learning algorithms.
+2020|20AI4DLDBL|CO1,CO1,auto (regex) – verify,Implement solutions using database management systems.
+2020|20AI4DLDBL|CO2,CO2,auto (regex) – verify,Design and implement a database schema for a given problem description.
+2020|20AI4DLDBL|CO3,CO3,auto (regex) – verify,"Create,insert, update a database using SQL DDL commands."
+2020|20AI4DLDBL|CO4,CO4,auto (regex) – verify,"Develop the project using MongoDB,python flask,POSTMAN tool and GIT"
+2020|20AI4DLDBL|CO5,CO5,auto (regex) – verify,"Contribute to the team as a member, lead the team. PART A"
+2020|20AI4DLDBL|CO6,CO6,auto (regex) – verify,d) List all persons who are not owned a single pet e) Write a trigger to check the constraint that the person can buy maximum three pet dogs f) Write a procedure to list all dogs and owner details purchased on the specific date.
+2020|19HS5ICMEP|CO1,CO1,auto (regex) – verify,Apply the principles of management in business activities.
+2020|19HS5ICMEP|CO2,CO2,auto (regex) – verify,Use the managerial and entrepreneurial qualities & skills under real world condition.
+2020|19HS5ICMEP|CO3,CO3,auto (regex) – verify,Analyze the functions of Management & Entrepreneurship and apply those in practical situations.
+2020|19HS5ICMEP|CO4,CO4,auto (regex) – verify,Identify various schemes provided by government of India to support business enterprise.
+2020|19HS5ICMEP|CO5,CO5,auto (regex) – verify,Develop leadership skills to build a small scale industry.
+2020|19HS5ICMEP|CO6,CO6,auto (regex) – verify,"Develop entrepreneurial personality, able to prepare project report and initiate SSI. Unit Course Content Hours COs 1 MANAGEMENT: Introduction – Meaning – nature and characteristics of 06 CO1 Management, Scope and Functional areas of management – Management as CO2 a science, art and profession – Management & Administration – Roles of Management, Levels of Management. PLANNING: Nature, importance and purpose of planning process – Objectives – Types of plans. 2 ORGANIZING AND STAFFING: Nature and purpose of organization – 10 CO1 Principles of organization – types of organization – Departmentation – CO2 Committees-Centralization Vs Decentralization of authority and responsibility – Span of control – MBO and MBE (Meaning Only) Nature and importance of staffing. (Case studies discussion) 3 DIRECTING & CONTROLLING: Meaning and nature of directing – 06 CO3 Leadership styles, Motivation (Definition),characteristics, motivational CO4 theories (Maslow‘s theory, theory ‗X‘ and ‗Y‘), Meaning and steps in controlling – Essentials of a sound control system – Methods of establishing control (in brief). 4 ENTREPRENEUR: Meaning of Entrepreneur; Evolution of the Concept, 08 CO3 Functions of an Entrepreneur, Types of Entrepreneur, and Entrepreneur – an CO4 emerging Class. Stages in entrepreneurial process; Role of entrepreneurs in Economic Development; Entrepreneurship – its Barriers, EDP and its objectives (Case studies discussion, role play / group discussion) 5 SMALL SCALE INDUSTRY: Definition; Characteristics; Objectives; 10 CO5 Scope; role of SSI in Economic Development. Advantages of SSI, Steps CO6 to start an SSI, Impact of Liberalization, Privatization, Globalization on S.S.I, Effect of WTO/GATT. Overview of detailed project report/profile. Startup India: Benefits, Policies. Action plan- simplification and Handholding, Funding Support and incentives, Industry-Academia Partnership and Incubation. Salient features of Karnataka Startup Policy 2015-2020, Strategies encouraging entrepreneurship through NAIN. Venture capitalist, SSI funding schemes by banks and financial institutions, Government of India Initiatives on Thrust Areas, (Related case studies, supporting videos)"
+2020|20AI5DCCOC|CO1,CO1,auto (regex) – verify,"Explain the fundamentals of Cloud Storage, Cloud Architecture and Cloud Computing Explain Cloud Computing technologies with respect to platforms, services, network,"
+2020|20AI5DCCOC|CO2,CO2,auto (regex) – verify,security and applications
+2020|20AI5DCCOC|CO3,CO3,auto (regex) – verify,"Build Cloud platforms using Google, Amazon and Microsoft services"
+2020|20AI5DCCOC|CO4,CO4,auto (regex) – verify,"Examine Cloud services and applications using Web mail, Media and Streaming Experiment Cloud based solutions for individuals and enterprises using Google and"
+2020|20AI5DCCOC|CO5,CO5,auto (regex) – verify,Microsoft cloud offerings
+2020|20AI5DEPDC|CO1,CO1,auto (regex) – verify,"the contemporary notion that involves mobility for data, hardware devices and software agents Understand, appreciate and apply parallel and distributed algorithms in"
+2020|20AI5DEPDC|CO2,CO2,auto (regex) – verify,problem Solving. Evaluate the impact of network topology on parallel/distributed algorithm
+2020|20AI5DEPDC|CO3,CO3,auto (regex) – verify,formulations and traffic their performance. Gain hand-on experience with the agent-based and Internet-based parallel and
+2020|20AI5DEPDC|CO4,CO4,auto (regex) – verify,distributed programming techniques. Master skills to measure the performance of parallel and distributed programs.
+2020|20AI5DEPDC|CO5,CO5,auto (regex) – verify,Unit Contents of the Unit Hours COs
+2020|20AI5DEIRO|CO1,CO1,auto (regex) – verify,"Explain the concepts of industrial robots, classification, specifications and coordinatesystems. Also summarize the need and application of robots in different sectors."
+2020|20AI5DEIRO|CO2,CO2,auto (regex) – verify,Illustrate the different types of robot drive systems as well as robot end effectors.
+2020|20AI5DEIRO|CO3,CO3,auto (regex) – verify,Apply the different sensors techniques in robotics to improve the ability of robots.
+2020|20AI5DEIRO|CO4,CO4,auto (regex) – verify,Develop robotic programs for different tasks
+2020|20AI5DEIRO|CO5,CO5,auto (regex) – verify,Examine the implementation of robots in various industrial sectors and interpolate the economic analysis of robots
+2020|20AI5DEMIA|CO1,CO1,auto (regex) – verify,Understand the fundamentals of medical imaging system
+2020|20AI5DEMIA|CO2,CO2,auto (regex) – verify,"Learn to extract, model, and analyse information from medical data To develop applications to help diagnosis, treatment and monitoring of diseases"
+2020|20AI5DEMIA|CO3,CO3,auto (regex) – verify,through machine intelligence algorithms
+2020|20AI5DEMIA|CO4,CO4,auto (regex) – verify,Understand the working of deep learning models for medical imaging
+2020|20AI5DEBLC|CO1,CO1,auto (regex) – verify,Understand emerging abstract models for Blockchain Technology. Identify major research challenges and technical gaps existing between theory and practice in
+2020|20AI5DEBLC|CO2,CO2,auto (regex) – verify,crypto currency domain. It provides conceptual understanding of the function of Blockchain as a method of securing
+2020|20AI5DEBLC|CO3,CO3,auto (regex) – verify,"distributed ledgers, how consensus on their contents is achieved, and the new applications that they enable."
+2020|20AI5DEBLC|CO4,CO4,auto (regex) – verify,Apply hyperledger Fabric and Etherum platform to implement the Block chain Application.
+2020|20AI5DEBLC|CO5,CO5,auto (regex) – verify,"Applications of blockchain in different areas including industrial applications. Unit Contents of the Unit Hours COs INTRODUCTION TO BLOCKCHAIN Blockchain- A history of Blockchain-how the computation environment evolved, What is a Blockchain, Problems with centralized system, Centralized vs decentralized vs distributed, Blockchain as Public Ledgers, Bitcoin and Blockchain, Technology behind bitcoin—The Blockchain, Blockchain 2.0 and Smart Contracts, Block in a"
+2020|20AI5DEDAM|CO1,CO1,auto (regex) – verify,tasks and primitives to integrate a data mining system.
+2020|20AI5DEDAM|CO2,CO2,auto (regex) – verify,Apply preprocessing methods for any given raw data
+2020|20AI5DEDAM|CO3,CO3,auto (regex) – verify,Extract interesting patterns from large amounts of data.
+2020|20AI5DEDAM|CO4,CO4,auto (regex) – verify,Discover the role played by data mining in various fields
+2020|20AI5DEDAM|CO5,CO5,auto (regex) – verify,Choose and employ suitable data mining algorithms to build analytical applications
+2020|20AI5DEGRA|CO1,CO1,auto (regex) – verify,"homogeneous coordinates, matrix operations and transformation matrices object translation, projection and rendering methods."
+2020|20AI5DEGRA|CO2,CO2,auto (regex) – verify,Describe and apply data structures for 3D graphics applications from the computer graphics theories they learn.
+2020|20AI5DEGRA|CO3,CO3,auto (regex) – verify,"To recognize the meaning of computer graphics terminologies, differentiate methods."
+2020|20AI5DEGRA|CO4,CO4,auto (regex) – verify,To analyses and design interactive functions to simulate scenes using animation methods.
+2020|20AI5DEGRA|CO5,CO5,auto (regex) – verify,Analyze the datasets using R programming capabilities.
+2020|20AI5DLCBL|CO4,CO4,auto (regex) – verify,tasks.
+2020|20AI5DLAML|CO2,CO2,auto (regex) – verify,Design and Implement various Ensemble Models and recommendation on different datasets
+2020|20AI5DLAML|CO3,CO3,auto (regex) – verify,Design and Implement the basic concepts of neural network model and design the same
+2020|20AI5DLAML|CO4,CO4,auto (regex) – verify,Design and Implement Convolution neural networks to Real Life Problems.
+2020|20AI5DLAML|CO5,CO5,auto (regex) – verify,Design and Implement Recurrent Neural Networks to Real Life Problems
+2020|20AI5DLAML|CO6,CO6,auto (regex) – verify,"Evaluate the performance of learning models SL Contents of Experiments Hours COs no 1. Simulate the observations using ARIMA model in 2 CO1,CO6 time series analysis for the given dataset 2. Apply: Random Forest classifier on: i) Given Dataset,Draw Linearly separable decision boundary for the generated dataset. ii)Randomly generated dataset using package library[MAKEMOON], 2 CO2,CO6 Draw Non-linearly separable decision boundary for the generated dataset. 3. Apply: SVM classifier on: i) Iris Dataset, Draw Linearly separable decision boundary for the generated dataset. ii) Randomly generated 2 CO2,CO6 dataset using package library [MAKEMOON], Draw Non-linearly separable decision boundary for the generated dataset. 4. Implementation of simple recommendation system on the given dataset 2 CO2,CO6 5. Demonstrate a) Usage of Sigmoid activation function in artificial neural 2 CO3,CO6 network b) Identification of face using opencv library. 6. Using Keras and Tensor flow framework Load the Pima_indians_diabetes dataset ii) Design a two-layer neural network with one hidden layer and one output layer a. Use Relu activation function for the hidden layer b. Use 2 CO3,CO6 sigmoid activation function for the output layer iii) Train the designed network for Pima_indians_diabetes iv) Evaluate the network v) Generate Predictions for 10samples 7. Using Keras and tensor flow network Load the mnist image dataset ii) Design a two-layer neural network with one hidden layer and one 2 CO4,CO6 output layer a. Use CNN with Leaky Relu activation function for the hidden layer b. Use sigmoid activation function for the output layer iii) Train the designed network for mnist dataset iv) Visualize the results of a) Training vs validation"
+2020|19HS6ICEEM|CO1,CO1,auto (regex) – verify,Identify the importance and role of engineering economy in investment decisions.
+2020|19HS6ICEEM|CO2,CO2,auto (regex) – verify,Understand the techniques of cash flows and interest calculations
+2020|19HS6ICEEM|CO3,CO3,auto (regex) – verify,"Use present, annual & future worth comparisons for evaluation of investment decisions"
+2020|19HS6ICEEM|CO4,CO4,auto (regex) – verify,Analyze and determine the various rates of reruns for different investments.
+2020|19HS6ICEEM|CO5,CO5,auto (regex) – verify,Plan a depreciation schedule for an asset and make break even decisions Recommend decisions on replacement of equipment and assess the cost of product by considering
+2020|19HS6ICEEM|CO6,CO6,auto (regex) – verify,the various elements of cost.
+2020|20AI6DCCYS|CO1,CO1,auto (regex) – verify,"vulnerabilities, and attacks. Analyze and apply risk management principles and best practices in the context of"
+2020|20AI6DCCYS|CO2,CO2,auto (regex) – verify,"cyber security, including risk assessment, mitigation, and monitoring. Apply legal and ethical principles to cyber security issues, including privacy, dataprotection,"
+2020|20AI6DCCYS|CO3,CO3,auto (regex) – verify,and intellectual property rights. Analyze the digital forensics science and the different stages of the digital forensics life
+2020|20AI6DCCYS|CO4,CO4,auto (regex) – verify,"cycle, including evidence acquisition, analysis, and reporting. Evaluate the recent amendments to the Indian IT Act and their implications for cyber"
+2020|20AI6DCCYS|CO5,CO5,auto (regex) – verify,security and digital privacy.
+2020|20AI6DCMLP|CO2,CO2,auto (regex) – verify,Leverage the power of MLOps to productionalise Machine Learning models at scale
+2020|20AI6DCMLP|CO3,CO3,auto (regex) – verify,Gain the best practices for putting Machine Learning models in production
+2020|20AI6DCMLP|CO4,CO4,auto (regex) – verify,Get some insights on how to choose your perfect MLOps stack
+2020|20AI6DCMLP|CO5,CO5,auto (regex) – verify,Understand the significance of Git and Git Operations
+2020|20AI6DENLP|CO2,CO2,auto (regex) – verify,Understand the evaluation of grammar/ syntax of the language
+2020|20AI6DLCSL|CO1,CO1,auto (regex) – verify,Analyze and apply the security features on web browsers
+2020|20AI6DLCSL|CO2,CO2,auto (regex) – verify,Analyze the apply security vulnerabilities of E -Applications
+2020|20AI6DLCSL|CO3,CO3,auto (regex) – verify,Analyze and apply different Cyber Security tools
+2020|20AI6DLCSL|CO4,CO4,auto (regex) – verify,Analyze the apply Security issues in windows
+2020|19AI6IEIAI|CO1,CO1,auto (regex) – verify,Challenges.
+2020|19AI6IEIAI|CO2,CO2,auto (regex) – verify,"Analyze and Apply the basics of Intelligent Agents, Examine the importance of formulating problems for solving Real world Applications"
+2020|19AI6IEIAI|CO3,CO3,auto (regex) – verify,Understand and Discuss the basics Logical agents
+2020|19AI6IEIAI|CO4,CO4,auto (regex) – verify,Discuss the concept of Knowledge representation
+2020|19AI6IEIAI|CO5,CO5,auto (regex) – verify,"Understand and Apply the basic ideas of sub domains of Artificial Intelligence. Unit Course content Hours COs Module-1: Introduction and History: What is AI? , Foundation of AI,"

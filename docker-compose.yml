@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["8000:8000"]
+    env_file: ./backend/.env
+    volumes: ["./backend/data:/app/data"]
+  frontend:
+    image: node:22
+    working_dir: /app
+    volumes: ["./frontend:/app"]
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    ports: ["5173:5173"]
+    depends_on: [backend]
+  neo4j:
+    image: neo4j:5
+    environment:
+      NEO4J_AUTH: neo4j/password
+    ports: ["7474:7474","7687:7687"]
+
+# MongoDB is LOCAL on the Windows host and is accessed at mongodb://localhost:27017.
+# If you run only the backend/frontend directly, MongoDB must be running as a Windows service.

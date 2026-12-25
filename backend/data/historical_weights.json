@@ -1,0 +1,23 @@
+{
+  "dataset_students": 136,
+  "placed_students": 111,
+  "academic_signal": {
+    "mean_sgpa": {
+      "auc": 0.6374774774774774,
+      "n": 136,
+      "interpretation": "association with historical placement outcome; not causal"
+    },
+    "final_cgpa": {
+      "auc": 0.6398198198198198,
+      "n": 136,
+      "interpretation": "association with historical placement outcome; not causal"
+    },
+    "mean_total_marks": {
+      "auc": 0.6551351351351352,
+      "n": 136,
+      "interpretation": "association with historical placement outcome; not causal"
+    }
+  },
+  "method": "ROC-AUC of academic aggregate vs historical placement outcome",
+  "warning": "Do not interpret AUC as a causal weight. Validate chronologically and account for sample size."
+}

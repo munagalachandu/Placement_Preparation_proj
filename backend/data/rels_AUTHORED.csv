@@ -1,0 +1,38 @@
+end,start,identity_check
+PUB01,1DS22AI052,MATCH (author name present)
+PUB01,1DS22AI048,MATCH (author name present)
+PUB01,1DS22AI008,MATCH (author name present)
+PUB01,1DS22AI040,MATCH (author name present)
+PUB02,1DS22AI052,MATCH (author name present)
+PUB02,1DS22AI048,MATCH (author name present)
+PUB02,1DS22AI008,MATCH (author name present)
+PUB02,1DS22AI040,MATCH (author name present)
+PUB03,1DS22AI014,MATCH (author name present)
+PUB03,1DS22AI033,MATCH (author name present)
+PUB03,1DS22AI036,MATCH (author name present)
+PUB03,1DS22AI042,MATCH (author name present)
+PUB04,1DS22AI021,MATCH (author name present)
+PUB04,1DS22AI002,CONFLICT
+PUB04,1DS22AI030,MATCH (author name present)
+PUB05,1DS22AI051,MATCH (author name present)
+PUB05,1DS23AI400,PARTIAL
+PUB05,1DS22AI049,MATCH (author name present)
+PUB06,1DS20AI029,MATCH (author name present)
+PUB06,1DS20AI048,MATCH (author name present)
+PUB06,1DS20AI043,MATCH (author name present)
+PUB06,1DS20AI035,MATCH (author name present)
+PUB07,1DS20AI036,PARTIAL
+PUB08,1DS20AI036,PARTIAL
+PUB08,1DS20AI018,MATCH (author name present)
+PUB08,1DS20AI031,MATCH (author name present)
+PUB09,1DS20AI053,MATCH (author name present)
+PUB09,1DS20AI012,MATCH (author name present)
+PUB09,1DS20AI013,MATCH (author name present)
+PUB09,1DS20AI023,MATCH (author name present)
+PUB10,1DS20AI015,MATCH (author name present)
+PUB10,1DS20AI042,MATCH (author name present)
+PUB10,1DS20AI057,MATCH (author name present)
+PUB10,1DS21AI401,PARTIAL
+PUB11,1DS20AI036,MATCH (author name present)
+PUB11,1DS20AI018,MATCH (author name present)
+PUB11,1DS20AI031,MATCH (author name present)
