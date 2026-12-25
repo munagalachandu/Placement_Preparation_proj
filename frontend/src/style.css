@@ -30,7 +30,15 @@
 
 /* skill graph (profile) */
 .skill-graph-wrap{margin-top:14px;background:#0d1320;border:1px solid #252e43;border-radius:13px;overflow:hidden}
-.skill-graph{height:340px;width:100%}
+.skill-graph{height:440px;width:100%}
 .skill-graph-detail{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:14px 16px;border-top:1px solid #252e43;background:#101522}
 .skill-graph-detail h3{margin:5px 0;font-family:'Space Grotesk'}
 .skill-graph-detail p{margin:0}
+
+.skill-graph-legend{display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding:10px 14px;border-bottom:1px solid #252e43;font-size:10px;color:#9da8bd}
+.skill-graph-legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.skill-graph-legend .lg-student{background:#6255e6}.skill-graph-legend .lg-skill{background:#2a3350;border:1px solid #465274}.skill-graph-legend .lg-evidence{background:#123c36;border:1px solid #2b7a6a;border-radius:3px}
+.graph-source-list{display:grid;gap:6px;margin-top:7px;min-width:220px}
+.graph-source{display:flex;justify-content:space-between;gap:12px;text-align:left;background:#0d1320;border:1px solid #252e43;color:#d6dcf0;border-radius:8px;padding:7px 10px;font-size:10px}
+.graph-source span{color:#8d98ad}.graph-source.active{border-color:#4de1c1}
+.graph-evidence-note{margin-top:8px!important;max-width:420px}

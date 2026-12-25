@@ -115,8 +115,38 @@ async def dashboard(user=Depends(current_user)):
     return {'scores':scores,'roadmaps':roadmaps,'integrations':integrations}
 @app.get('/api/profile/graph')
 async def profile_graph(user=Depends(current_user)):
-    p=await mongo.profiles().find_one({'user_id':user['id']}) or {};scores=await get_scores(user['id']);nodes=[{'id':'root','label':'Student','name':p.get('name',user['name'])}];edges=[]
-    for i,(s,v) in enumerate(scores.items()):nodes.append({'id':f'skill-{i}','label':'Skill','name':s,'rating':v['rating'],'confidence':v['confidence']});edges.append({'source':'root','target':f'skill-{i}','label':'HAS_EVIDENCE'})
+    # Detailed competency graph: Student -> Skill -> Evidence (source).
+    # Evidence comes from the evidence collection, topped up with
+    # profile-derived resume/project/internship evidence (same rules as
+    # get_scores) so every scored skill shows where it came from.
+    from app.services.scoring import canonical_skill
+    p=await mongo.profiles().find_one({'user_id':user['id']}) or {}
+    scores=await get_scores(user['id'])
+    ev=[]
+    async for x in mongo.evidence().find({'user_id':user['id']}):ev.append(x)
+    seen={(canonical_skill(x.get('skill','')).lower(),str(x.get('source_type','')).lower(),str(x.get('source_id','')).lower()) for x in ev}
+    def add(skill,source_type,source_id,value,verified,description=''):
+        key=(canonical_skill(skill).lower(),source_type,str(source_id).lower())
+        if key not in seen:
+            seen.add(key);ev.append({'skill':canonical_skill(skill),'source_type':source_type,'source_id':source_id,'value':value,'verified':verified,'description':description})
+    for s in p.get('skills',[]):add(s,'resume','Resume',3,False,'Listed on resume / profile')
+    for proj in p.get('projects',[]):
+        for s in proj.get('skills',[]) or []:add(s,'project',proj.get('name') or proj.get('title') or 'Project',4,False,proj.get('description',''))
+    for x in p.get('internships',[]):
+        for s in x.get('skills',[]) or []:add(s,'internship',x.get('company') or x.get('role') or 'Internship',4,True,x.get('description',''))
+    nodes=[{'id':'root','label':'Student','kind':'student','name':p.get('name',user['name'])}];edges=[]
+    skill_ids={}
+    for i,(s,v) in enumerate(scores.items()):
+        sid=f'skill-{i}';skill_ids[s.lower()]=sid
+        nodes.append({'id':sid,'label':'Skill','kind':'skill','name':s,'rating':v['rating'],'confidence':v['confidence'],'proof_count':v['proof_count'],'sources':v['sources']})
+        edges.append({'source':'root','target':sid,'label':'HAS_SKILL'})
+    j=0
+    for x in ev:
+        skill=canonical_skill(x.get('skill',''));sid=skill_ids.get(skill.lower())
+        if not sid:continue
+        eid=f'evidence-{j}';j+=1
+        nodes.append({'id':eid,'label':'Evidence','kind':'evidence','name':str(x.get('source_id') or x.get('source_type') or 'Evidence'),'skill':skill,'source_type':str(x.get('source_type','')).lower(),'description':x.get('description',''),'value':x.get('value',3),'verified':bool(x.get('verified'))})
+        edges.append({'source':sid,'target':eid,'label':'SUPPORTED_BY'})
     return {'nodes':nodes,'edges':edges}
 
 @app.post('/api/resume/parse')
