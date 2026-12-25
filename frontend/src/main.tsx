@@ -54,7 +54,7 @@ function Metric({label,value,note}:any){return <div className="metric-card"><spa
 function Skill({name,v}:any){return <div className="skill-card"><div className="skill-top"><span className="skill-icon">{name.slice(0,1)}</span><div><b>{name}</b><small>{v.sources?.join(' · ')||'profile evidence'}</small></div><strong>{Number(v.rating).toFixed(1)}</strong></div><div className="bar"><i style={{width:`${Number(v.rating)*20}%`}}/></div><div className="skill-bottom"><span>{Math.round(Number(v.confidence)*100)}% confidence</span><span>{v.proof_count} proof{v.proof_count===1?'':'s'}</span></div></div>}
 
 function SkillGraph({profile,scores,api}:any){
- const ref=useRef<HTMLDivElement>(null); const cyRef=useRef<any>(null);
+ const ref=useRef<HTMLDivElement>(null);
  const [graph,setGraph]=useState<any>(null);
  const [selected,setSelected]=useState<string>('');
  const [evidence,setEvidence]=useState<any>(null);
@@ -77,14 +77,14 @@ function SkillGraph({profile,scores,api}:any){
   ];
   const cy=cytoscape({container:ref.current,
    elements:[
-    ...nodes.map((n:any)=>({data:{...n,label:n.name,size:n.kind==='student'?84:n.kind==='skill'?50+Number(n.rating||3)*8:46,color:n.kind==='student'?'#6255e6':n.kind==='evidence'?'#123c36':(Number(n.rating||3)>=4?'#3f5efb':Number(n.rating||3)>=3?'#2a3350':'#4a3040')}})),
+    ...nodes.map((n:any)=>({data:{...n,label:n.name,size:n.kind==='student'?80:n.kind==='skill'?46+Number(n.rating||3)*7:44}})),
     ...edges.map((e:any,i:number)=>({data:{id:'edge-'+i,...e}})),
    ],
-   layout:{name:'concentric',animate:false,padding:40,concentric:(n:any)=>n.data('kind')==='student'?3:n.data('kind')==='skill'?2:1,levelWidth:()=>1,minNodeSpacing:55} as any,
+   layout:{name:'cose',animate:false,padding:35,nodeRepulsion:9000,idealEdgeLength:95} as any,
    style:[
-    {selector:'node',style:{label:'data(label)','background-color':'data(color)',color:'#eaf0ff','font-size':10,'text-wrap':'wrap','text-max-width':'85px','text-valign':'center','text-halign':'center',width:'data(size)',height:'data(size)','border-width':1.5,'border-color':'#5b6b8c','shadow-blur':14,'shadow-color':'#000','shadow-opacity':.35,'shadow-offset-y':4} as any},
+    {selector:'node',style:{label:'data(label)','background-color':'#2a3350',color:'#eaf0ff','font-size':10,'text-wrap':'wrap','text-max-width':'85px','text-valign':'center','text-halign':'center',width:'data(size)',height:'data(size)','border-width':1,'border-color':'#465274'} as any},
     {selector:'node[kind="student"]',style:{'background-color':'#6255e6','font-weight':700,'font-size':12} as any},
-    {selector:'node[kind="evidence"]',style:{'background-color':'#123c36','border-color':'#35a58c',shape:'round-rectangle','font-size':9,width:58,height:38} as any},
+    {selector:'node[kind="evidence"]',style:{'background-color':'#123c36','border-color':'#2b7a6a',shape:'round-rectangle','font-size':9} as any},
     {selector:'node:selected',style:{'background-color':'#4de1c1',color:'#08131a','border-color':'#4de1c1'} as any},
     {selector:'edge',style:{width:1.4,'line-color':'#39445d','curve-style':'bezier','target-arrow-shape':'triangle','target-arrow-color':'#39445d'} as any},
     {selector:'.dim',style:{opacity:.18} as any},
@@ -96,14 +96,13 @@ function SkillGraph({profile,scores,api}:any){
   cy.on('tap','node[kind="skill"]',(e:any)=>{setSelected(e.target.data('name'));setEvidence(null);focus(e.target);});
   cy.on('tap','node[kind="evidence"]',(e:any)=>{setSelected(e.target.data('skill'));setEvidence(e.target.data());focus(e.target);});
   cy.on('tap',(e:any)=>{if(e.target===cy)focus(null);});
-  cyRef.current=cy; cy.fit(undefined,35);
   const first=cy.nodes('[kind="skill"]').filter((n:any)=>n.data('name')===active);
   if(first.length){first.select();focus(first[0]);}
-  return ()=>{cyRef.current=null;cy.destroy()};
+  return ()=>cy.destroy();
  },[graph,skills.join('|')]);
  if(!skills.length)return null;
  return <div className="skill-graph-wrap">
-  <div className="skill-graph-legend"><span><i className="lg-student"/>You</span><span><i className="lg-skill"/>Skill (size = rating)</span><span><i className="lg-evidence"/>Evidence / source</span><span className="muted">Click a skill or evidence node</span><span className="graph-controls"><button className="ghost" onClick={()=>cyRef.current?.fit(undefined,35)}>Fit</button><button className="ghost" onClick={()=>{cyRef.current?.elements().removeClass('dim');cyRef.current?.fit(undefined,35)}}>Reset</button></span></div>
+  <div className="skill-graph-legend"><span><i className="lg-student"/>You</span><span><i className="lg-skill"/>Skill (size = rating)</span><span><i className="lg-evidence"/>Evidence / source</span><span className="muted">Click a skill or evidence node</span></div>
   <div ref={ref} className="skill-graph"/>
   {active&&<div className="skill-graph-detail">
    <div><span className="eyebrow">SELECTED SKILL</span><h3>{active}</h3>
