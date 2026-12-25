@@ -27,3 +27,10 @@
 @media(max-width:1200px){.compact-skill-grid{grid-template-columns:repeat(3,1fr)}.assessment-gap-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:900px){.compact-skill-grid{grid-template-columns:repeat(2,1fr)}.experience-columns,.history-cards{grid-template-columns:1fr}.search-report{grid-template-columns:repeat(3,1fr)}.search-report .report-top{grid-column:1/-1}.assessment-gap-grid{grid-template-columns:repeat(2,1fr)}.detail-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.compact-skill-grid{grid-template-columns:1fr 1fr}.experience-actions{flex-wrap:wrap}.search-report{grid-template-columns:1fr 1fr}.assessment-gap-grid{grid-template-columns:1fr 1fr}.plan-summary{padding:11px}.plan-title span{display:none}.discovery-badge{display:none}}
+
+/* skill graph (profile) */
+.skill-graph-wrap{margin-top:14px;background:#0d1320;border:1px solid #252e43;border-radius:13px;overflow:hidden}
+.skill-graph{height:340px;width:100%}
+.skill-graph-detail{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:14px 16px;border-top:1px solid #252e43;background:#101522}
+.skill-graph-detail h3{margin:5px 0;font-family:'Space Grotesk'}
+.skill-graph-detail p{margin:0}

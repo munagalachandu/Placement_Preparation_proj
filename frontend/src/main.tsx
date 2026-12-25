@@ -1,4 +1,5 @@
-import React,{useEffect,useMemo,useState} from 'react';
+import React,{useEffect,useMemo,useRef,useState} from 'react';
+import cytoscape from 'cytoscape';
 import {createRoot} from 'react-dom/client';
 import './style.css';
 
@@ -52,6 +53,44 @@ function Dashboard({dash,profile,go,openHistory}:any){const entries=Object.entri
 function Metric({label,value,note}:any){return <div className="metric-card"><span>{label}</span><strong>{value}</strong><small>{note}</small></div>}
 function Skill({name,v}:any){return <div className="skill-card"><div className="skill-top"><span className="skill-icon">{name.slice(0,1)}</span><div><b>{name}</b><small>{v.sources?.join(' · ')||'profile evidence'}</small></div><strong>{Number(v.rating).toFixed(1)}</strong></div><div className="bar"><i style={{width:`${Number(v.rating)*20}%`}}/></div><div className="skill-bottom"><span>{Math.round(Number(v.confidence)*100)}% confidence</span><span>{v.proof_count} proof{v.proof_count===1?'':'s'}</span></div></div>}
 
+function SkillGraph({profile,scores}:any){
+ const ref=useRef<HTMLDivElement>(null);
+ const skills:string[]=profile.skills||[];
+ const [selected,setSelected]=useState<string>('');
+ const active=skills.includes(selected)?selected:(skills[0]||'');
+ const sources=active?(scores[active]?.sources||sourceTags(active,profile)):[];
+ const score=active?scores[active]:null;
+ useEffect(()=>{
+  if(!ref.current||!skills.length)return;
+  const cy=cytoscape({container:ref.current,
+   elements:[
+    {data:{id:'you',label:profile.name||'You',kind:'you'}},
+    ...skills.map((skill:string)=>({data:{id:'skill:'+skill,label:skill,kind:'skill',skill}})),
+    ...skills.map((skill:string)=>({data:{id:'edge:'+skill,source:'you',target:'skill:'+skill}})),
+   ],
+   layout:{name:'concentric',concentric:(n:any)=>n.data('kind')==='you'?2:1,levelWidth:()=>1,padding:30} as any,
+   style:[
+    {selector:'node',style:{label:'data(label)','background-color':'#2a3350',color:'#eaf0ff','font-size':11,'text-wrap':'wrap','text-max-width':'90px','text-valign':'center','text-halign':'center',width:64,height:64,'border-width':1,'border-color':'#465274'} as any},
+    {selector:'node[kind="you"]',style:{'background-color':'#6255e6',width:78,height:78,'font-weight':700} as any},
+    {selector:'node:selected',style:{'background-color':'#4de1c1',color:'#08131a','border-color':'#4de1c1'} as any},
+    {selector:'edge',style:{width:1.5,'line-color':'#39445d','curve-style':'bezier'} as any},
+   ]});
+  cy.on('tap','node[kind="skill"]',(e:any)=>setSelected(e.target.data('skill')));
+  if(active)cy.getElementById('skill:'+active).select();
+  return ()=>cy.destroy();
+ },[skills.join('|'),profile.name]);
+ if(!skills.length)return null;
+ return <div className="skill-graph-wrap">
+  <div ref={ref} className="skill-graph"/>
+  {active&&<div className="skill-graph-detail">
+   <div><span className="eyebrow">SELECTED SKILL</span><h3>{active}</h3>
+   <p className="muted small">{score?`${Number(score.rating).toFixed(1)}/5 rating · ${Math.round(Number(score.confidence)*100)}% confidence · ${score.proof_count} proof${score.proof_count===1?'':'s'}`:'Evidence from your profile'}</p></div>
+   <div><span className="eyebrow">SOURCES</span>
+   <div className="evidence-tags">{sources.length?sources.map((x:string)=><span key={x}>{prettySource(x)}</span>):<span>Profile evidence</span>}</div></div>
+  </div>}
+ </div>;
+}
+
 function Profile({profile,setProfile,save,api,reload,busy,scores,back}:any){
  const [resume,setResume]=useState<File|null>(null);const [msg,setMsg]=useState('');const [editing,setEditing]=useState<string|null>(null);const [showAdd,setShowAdd]=useState<'project'|'internship'|null>(null);
  const update=(k:string,v:any)=>setProfile({...profile,[k]:v});
@@ -68,7 +107,7 @@ function Profile({profile,setProfile,save,api,reload,busy,scores,back}:any){
     <div className="panel-head"><div><span className="eyebrow">CORE PROFILE</span><h2>Persistent identity</h2></div><button className="primary" onClick={save} disabled={busy}>{busy?'Updating knowledge…':'Save changes'}</button></div>
     <div className="form-grid"><Field label="Full name"><input value={profile.name||''} onChange={e=>update('name',e.target.value)}/></Field><Field label="Phone"><input value={profile.phone||''} onChange={e=>update('phone',e.target.value)}/></Field><Field label="College"><input value={profile.college||''} onChange={e=>update('college',e.target.value)}/></Field><Field label="Graduation year"><input type="number" value={profile.graduation_year||2027} onChange={e=>update('graduation_year',Number(e.target.value))}/></Field><Field label="CGPA"><input type="number" step="0.01" value={profile.cgpa??''} onChange={e=>update('cgpa',e.target.value===''?null:Number(e.target.value))}/></Field><Field label="Branch"><input value={profile.branch||''} onChange={e=>update('branch',e.target.value)}/></Field></div>
     <Field label="Profile summary"><textarea value={profile.summary||''} onChange={e=>update('summary',e.target.value)}/></Field>
-    <section className="skills-section"><div className="section-head compact"><div><span className="eyebrow">COMPETENCY</span><h2>Evidence-backed skills</h2></div></div><p className="muted small">Compact evidence chips. Each skill remains connected to its sources; × removes it from the active profile.</p><div className="compact-skill-grid">{(profile.skills||[]).map((skill:string)=><div className="compact-skill" key={skill}><div className="compact-skill-name"><span className="skill-icon">{skill.slice(0,1)}</span><b>{skill}</b></div><div className="evidence-tags">{(scores[skill]?.sources||sourceTags(skill,profile)).map((x:string)=><span key={x}>{prettySource(x)}</span>)}</div><div className="compact-skill-bottom"><span>{scores[skill]?`${Math.round(Number(scores[skill].confidence)*100)}% confidence`:'evidence'}</span><button className="remove-skill" title="Remove skill" onClick={()=>removeSkill(skill)}>×</button></div></div>)}</div>{!(profile.skills||[]).length&&<Empty title="No skills yet" text="Upload your resume or sync GitHub / LeetCode."/>}</section>
+    <section className="skills-section"><div className="section-head compact"><div><span className="eyebrow">COMPETENCY</span><h2>Evidence-backed skills</h2></div></div><p className="muted small">Click a skill node to see its sources. × on a chip below removes it from the active profile.</p><SkillGraph profile={profile} scores={scores}/><div className="compact-skill-grid">{(profile.skills||[]).map((skill:string)=><div className="compact-skill" key={skill}><div className="compact-skill-name"><span className="skill-icon">{skill.slice(0,1)}</span><b>{skill}</b></div><div className="evidence-tags">{(scores[skill]?.sources||sourceTags(skill,profile)).map((x:string)=><span key={x}>{prettySource(x)}</span>)}</div><div className="compact-skill-bottom"><span>{scores[skill]?`${Math.round(Number(scores[skill].confidence)*100)}% confidence`:'evidence'}</span><button className="remove-skill" title="Remove skill" onClick={()=>removeSkill(skill)}>×</button></div></div>)}</div>{!(profile.skills||[]).length&&<Empty title="No skills yet" text="Upload your resume or sync GitHub / LeetCode."/>}</section>
    </section>
    <aside className="panel side-panel evidence-panel"><span className="eyebrow">EVIDENCE INGESTION</span><h2>Bring in proof.</h2><p className="muted">Build the profile from evidence rather than only self-declared skills.</p><label className="drop"><input type="file" accept=".pdf,.docx,.txt" onChange={e=>setResume(e.target.files?.[0]||null)}/><div className="upload-icon">↑</div><b>{resume?resume.name:'Upload your resume'}</b><span>PDF · DOCX · TXT</span></label><button className="primary wide" onClick={upload} disabled={!resume}>Parse & enrich profile</button>
     <div className="integration-card"><div className="integration"><div><b>GitHub</b><small>Repository + language evidence</small></div><button className="ghost" onClick={()=>sync('github')}>Sync</button></div><input placeholder="GitHub URL" value={profile.github||''} onChange={e=>update('github',e.target.value)}/></div>
