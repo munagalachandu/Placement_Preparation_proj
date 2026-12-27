@@ -56,6 +56,18 @@ async def get_scores(uid):
             if key not in existing:ev.append({'skill':canonical_skill(s),'source_type':'internship','value':4,'verified':True})
     return calculate_scores(ev, excluded)
 
+
+async def profile_context(uid):
+    profile=await mongo.profiles().find_one({'user_id':uid}) or {}
+    parts=[]
+    if profile.get('skills'):parts.append('Skills: '+', '.join(map(str,profile['skills'][:40])))
+    for proj in profile.get('projects',[])[:8]:
+        parts.append(f"Project {proj.get('name','')}: {str(proj.get('description',''))[:200]} skills={proj.get('skills',[])}")
+    for exp in profile.get('internships',[])[:5]:
+        parts.append(f"Experience {exp.get('role','')} at {exp.get('company','')}: {str(exp.get('description',''))[:200]} skills={exp.get('skills',[])}")
+    if profile.get('summary'):parts.append('Summary: '+str(profile['summary'])[:500])
+    return '\n'.join(parts)
+
 @app.get('/api/health')
 async def health():
     ok=False
@@ -253,7 +265,7 @@ async def roadmap_analyze(req:TargetRequest,user=Depends(current_user)):
     scores=await get_scores(user['id']);return await analyze_target(req.model_dump(),scores)
 @app.post('/api/roadmap/generate')
 async def roadmap_generate(req:TargetRequest,user=Depends(current_user)):
-    scores=await get_scores(user['id']);data=await generate_roadmap(req.model_dump(),scores,req.preferences);now=datetime.now(timezone.utc);doc={'user_id':user['id'],'company':req.company,'role':req.role,'location':req.location,'stipend_or_ctc':req.stipend_or_ctc,'jd_text':req.jd_text,'preferences':req.preferences,'assessment_answers':req.assessment_answers,'analysis':data,'version':1,'created_at':now};rid=await mongo.roadmaps().insert_one(doc);return {'roadmap_id':str(rid.inserted_id),**data}
+    scores=await get_scores(user['id']);data=await generate_roadmap(req.model_dump(),scores,req.preferences,profile_context=await profile_context(user['id']));now=datetime.now(timezone.utc);doc={'user_id':user['id'],'company':req.company,'role':req.role,'location':req.location,'stipend_or_ctc':req.stipend_or_ctc,'jd_text':req.jd_text,'preferences':req.preferences,'assessment_answers':req.assessment_answers,'analysis':data,'version':1,'created_at':now};rid=await mongo.roadmaps().insert_one(doc);return {'roadmap_id':str(rid.inserted_id),**data}
 @app.post('/api/roadmap/assessment')
 async def submit_assessment(req:AssessmentSubmit,user=Depends(current_user)):
     try:r=await mongo.roadmaps().find_one({'_id':ObjectId(req.roadmap_id),'user_id':user['id']})
@@ -265,7 +277,7 @@ async def regenerate(req:RegenerateRequest,user=Depends(current_user)):
     try:r=await mongo.roadmaps().find_one({'_id':ObjectId(req.roadmap_id),'user_id':user['id']})
     except Exception:r=None
     if not r:raise HTTPException(404,'Roadmap not found')
-    scores=await get_scores(user['id']);target={'company':r.get('company',''),'role':r.get('role',''),'location':r.get('location',''),'stipend_or_ctc':r.get('stipend_or_ctc',''),'jd_text':r.get('jd_text',''),'assessment_answers':r.get('assessment_answers',[])};data=await generate_roadmap(target,scores,req.preferences);version=int(r.get('version',1))+1;new=dict(r);new.pop('_id',None);new.update({'version':version,'parent_roadmap_id':req.roadmap_id,'preferences':req.preferences,'analysis':data,'created_at':datetime.now(timezone.utc)});rid=await mongo.roadmaps().insert_one(new);return {'roadmap_id':str(rid.inserted_id),'version':version,**data}
+    scores=await get_scores(user['id']);target={'company':r.get('company',''),'role':r.get('role',''),'location':r.get('location',''),'stipend_or_ctc':r.get('stipend_or_ctc',''),'jd_text':r.get('jd_text',''),'assessment_answers':r.get('assessment_answers',[])};data=await generate_roadmap(target,scores,req.preferences,profile_context=await profile_context(user['id']));version=int(r.get('version',1))+1;new=dict(r);new.pop('_id',None);new.update({'version':version,'parent_roadmap_id':req.roadmap_id,'preferences':req.preferences,'analysis':data,'created_at':datetime.now(timezone.utc)});rid=await mongo.roadmaps().insert_one(new);return {'roadmap_id':str(rid.inserted_id),'version':version,**data}
 @app.get('/api/roadmaps')
 async def roadmaps(user=Depends(current_user)):
     out=[]

@@ -19,7 +19,7 @@ async def analyze_target(target,scores):
         'retrieved_context':retrieved
     }
 
-async def generate_roadmap(target,scores,preferences):
+async def generate_roadmap(target,scores,preferences,profile_context=None):
     adjusted=dict(scores)
     for a in target.get('assessment_answers',[]):
         s=a.get('skill');r=a.get('rating')
@@ -33,7 +33,8 @@ async def generate_roadmap(target,scores,preferences):
     analysis=await analyze_target(target,adjusted)
     roadmap=await make_roadmap(
         target.get('company',''),target.get('role',''),analysis['gaps'],
-        preferences,analysis.get('retrieved_context')
+        preferences,analysis.get('retrieved_context'),
+        profile_context=profile_context,jd_text=target.get('jd_text','')
     )
     analysis['plan']=roadmap['plan']
     analysis['schedule']=roadmap['schedule']

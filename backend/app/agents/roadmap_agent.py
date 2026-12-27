@@ -1,6 +1,7 @@
 from datetime import date, datetime
 
 from app.services.llm import llm
+from app.services.skill_topics import topics_for
 
 _DIFFICULTY_SCALE = {'beginner': 0.7, 'moderate': 1.0, 'challenging': 1.3, 'intensive': 1.6}
 _PRIORITY_RANK = {'high': 0, 'unknown': 1, 'medium': 2, 'low': 3}
@@ -108,7 +109,26 @@ def _tasks(skill, role, preferences):
     return tasks[:6]
 
 
-async def make_roadmap(company, role, gaps, preferences, retrieved=None):
+def _valid_topics(topics):
+    """Return normalised LLM topics, or None if the shape is wrong."""
+    if not isinstance(topics, list) or not topics:
+        return None
+    out = []
+    for group in topics:
+        if not isinstance(group, dict):
+            return None
+        level = str(group.get('level') or '').strip().lower()
+        items = group.get('topics')
+        if level not in ('foundation', 'core', 'advanced') or not isinstance(items, list):
+            return None
+        items = [str(t).strip() for t in items if str(t).strip()][:6]
+        if not items:
+            return None
+        out.append({'level': level, 'topics': items})
+    return out or None
+
+
+async def make_roadmap(company, role, gaps, preferences, retrieved=None, profile_context=None, jd_text=''):
     preferences = preferences or {}
     selected, schedule = _apply_preferences(gaps, preferences)
     fallback = []
@@ -119,6 +139,7 @@ async def make_roadmap(company, role, gaps, preferences, retrieved=None):
             'reason': f'{skill} has {g["priority"]} priority with {g["gap"]} points of estimated gap and {round(g["required_importance"] * 100)}% JD importance.',
             'estimated_hours': g['estimated_hours'],
             'tasks': _tasks(skill, role, preferences),
+            'topics': topics_for(skill),
             'details': {
                 'outcome': f'Raise confidence in {skill} toward the selected target competency.',
                 'practice': 'Use a small hands-on task rather than passive reading; keep the solution in a Git repository.',
@@ -127,15 +148,24 @@ async def make_roadmap(company, role, gaps, preferences, retrieved=None):
             },
         })
     context = '\n'.join(x.get('text', '')[:700] for x in (retrieved or [])[:8])
-    # The LLM may only rewrite task wording within the deterministic plan:
-    # same skills, same order, same hours. Anything else is rejected.
-    prompt = f'''Rewrite the tasks in this placement preparation plan for {company} — {role} to be specific to each skill and role.
+    # The LLM personalises topics and task wording within the deterministic
+    # plan: same skills, same order, same hours. Topics are generated from
+    # the JD and the student's profile/resume context (what they already
+    # know, their projects), so they start at the right level instead of
+    # repeating basics they have evidence for. The curated topic lists in
+    # the fallback plan are used only when no LLM is configured or its
+    # output fails validation.
+    prompt = f"""Personalise this placement preparation plan for {company} — {role}.
 Keep exactly the same skills, order and estimated_hours. Do not add or remove skills.
+For each skill, generate "topics": 3 groups (foundation, core, advanced), 3-5 short topic names each, ordered basics to advanced.
+Use the job description to choose topics the role actually needs, and the student profile to skip topics they already have evidence for and start from their current level.
 Preferences: {preferences}
-Plan: {fallback}
+Student profile (skills, projects, experience from resume/profile): {profile_context or 'not available'}
+Job description: {str(jd_text)[:3000]}
+Plan with fallback topics: {fallback}
 Retrieved company/interview context: {context}
-Return ONLY the JSON array with order, skill, reason, estimated_hours, tasks (4-6 concrete tasks), details {{outcome, practice, interview_focus, evidence_to_add}}, resources (0-4).
-Do not invent company-specific facts unless supported by the retrieved context.'''
+Return ONLY the JSON array with order, skill, reason, estimated_hours, topics [{{level, topics[]}}], tasks (4-6 concrete tasks), details {{outcome, practice, interview_focus, evidence_to_add}}, resources (0-4).
+Do not invent company-specific facts unless supported by the retrieved context."""
     result = await llm.json(prompt, fallback)
     plan = fallback
     if isinstance(result, list) and len(result) == len(fallback):
@@ -143,6 +173,6 @@ Do not invent company-specific facts unless supported by the retrieved context.'
             plan = []
             for r, f in zip(result, fallback):
                 merged = {**f, **r, 'order': f['order'], 'skill': f['skill'],
-                          'estimated_hours': f['estimated_hours']}
+                          'estimated_hours': f['estimated_hours'], 'topics': _valid_topics(r.get('topics')) or f['topics']}
                 plan.append(merged)
     return {'plan': plan, 'schedule': schedule}
