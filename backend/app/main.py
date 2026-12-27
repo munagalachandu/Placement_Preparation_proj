@@ -271,6 +271,13 @@ async def roadmaps(user=Depends(current_user)):
     out=[]
     async for r in mongo.roadmaps().find({'user_id':user['id']}).sort('created_at',-1):out.append(clean(r))
     return out
+@app.delete('/api/roadmaps/{roadmap_id}')
+async def delete_roadmap(roadmap_id:str,user=Depends(current_user)):
+    try:oid=ObjectId(roadmap_id)
+    except Exception:raise HTTPException(404,'Roadmap not found')
+    result=await mongo.roadmaps().delete_one({'_id':oid,'user_id':user['id']})
+    if not result.deleted_count:raise HTTPException(404,'Roadmap not found')
+    return {'message':'Roadmap deleted','roadmap_id':roadmap_id}
 @app.get('/api/roadmaps/{roadmap_id}')
 async def roadmap(roadmap_id:str,user=Depends(current_user)):
     try:r=await mongo.roadmaps().find_one({'_id':ObjectId(roadmap_id),'user_id':user['id']})

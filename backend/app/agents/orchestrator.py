@@ -31,9 +31,11 @@ async def generate_roadmap(target,scores,preferences):
                 'confidence':max(float(cur.get('confidence',0)),.65)
             }
     analysis=await analyze_target(target,adjusted)
-    analysis['plan']=await make_roadmap(
+    roadmap=await make_roadmap(
         target.get('company',''),target.get('role',''),analysis['gaps'],
         preferences,analysis.get('retrieved_context')
     )
+    analysis['plan']=roadmap['plan']
+    analysis['schedule']=roadmap['schedule']
     analysis['preferences']=preferences
     return analysis
