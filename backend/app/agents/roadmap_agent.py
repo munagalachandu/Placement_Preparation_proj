@@ -58,15 +58,23 @@ def _apply_preferences(gaps, preferences):
     days = _days_available(preferences)
     budget = round(days * daily_hours) if days is not None else None
     trimmed = []
-    if budget is not None:
-        kept, total = [], 0
-        for item in adjusted:
-            if kept and total + item['estimated_hours'] > budget:
-                trimmed.append(item['skill'])
-                continue
-            kept.append(item)
-            total += item['estimated_hours']
-        adjusted = kept
+    if budget is not None and adjusted:
+        total = sum(g['estimated_hours'] for g in adjusted)
+        if total > budget:
+            # Keep every selected skill; compress hours proportionally to
+            # fit the available time instead of dropping skills. Higher
+            # priority/gap skills keep proportionally more hours.
+            for item in adjusted:
+                item['estimated_hours'] = max(1, round(item['estimated_hours'] * budget / total))
+            # Fix rounding drift against the budget, adjusting the
+            # lowest-priority skills first.
+            while sum(g['estimated_hours'] for g in adjusted) > budget:
+                for item in reversed(adjusted):
+                    if item['estimated_hours'] > 1:
+                        item['estimated_hours'] -= 1
+                        break
+                else:
+                    break
     total_hours = sum(g['estimated_hours'] for g in adjusted)
     schedule = {
         'total_hours': total_hours,
