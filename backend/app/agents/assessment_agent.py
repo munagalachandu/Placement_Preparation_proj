@@ -68,10 +68,14 @@ async def make_questions(gaps, company='', role='', jd_text=''):
     if not candidates:
         return []
 
-    prompt = f'''Create one adaptive skill-assessment question for each skill below.
-The questions must be different from one another and must use the company, role and JD context.
-Do not reuse a generic sentence such as "How independently can you use X".
-The answer choices must also be skill-specific: they should describe concrete abilities, tasks, decisions or scenarios for that skill, not the same generic five-level wording.
+    prompt = f'''Create one self-assessment question for each skill below. This measures the student's current proficiency; it is NOT a knowledge test.
+Each question asks what the student can do today with that skill, in the company/role/JD context. The questions must be different from one another.
+Options must be exactly 4 proficiency levels in increasing order, written in first person and specific to the skill:
+level 1: basic awareness, needs step-by-step guidance;
+level 2: can do basic tasks with documentation/help;
+level 3: can do practical tasks independently;
+level 4: can design, debug, optimise and explain trade-offs.
+Never write quiz-style options where one answer is correct and the others are wrong. A student who does not know the topic must still be able to answer honestly.
 Return ONLY JSON: [{{"skill":"...","topic":"...","importance":0.9,"prompt":"...","options":["...","...","...","..."]}}].
 Company: {company}
 Role: {role}
@@ -86,11 +90,14 @@ Skills needing assessment: {candidates}'''
         return fallback
     # Keep only safe, usable question objects and fall back per skill if needed.
     by_skill = {x['skill'].lower(): x for x in fallback}
+    candidate_skills = {g['skill'].lower() for g in candidates}
     out=[]
     for item in result:
-        if not isinstance(item, dict) or not item.get('skill') or not item.get('prompt') or not isinstance(item.get('options'), list) or len(item['options']) < 3:
+        if not isinstance(item, dict) or not item.get('skill') or not item.get('prompt') or not isinstance(item.get('options'), list) or len(item['options']) != 4:
             continue
-        item['options'] = [str(x) for x in item['options'][:5]]
+        if str(item['skill']).lower() not in candidate_skills:
+            continue
+        item['options'] = [str(x) for x in item['options']]
         out.append(item)
     existing = {x['skill'].lower() for x in out}
     for f in fallback:

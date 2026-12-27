@@ -1,8 +1,26 @@
+import re
+
 from app.services.llm import llm
-COMMON=['Python','Java','JavaScript','TypeScript','SQL','MySQL','MongoDB','React','Node.js','FastAPI','Machine Learning','Deep Learning','NLP','TensorFlow','PyTorch','AWS','Docker','Kubernetes','Git','Data Structures','Algorithms','REST APIs','Linux','C++','Problem Solving','System Design','Testing']
-async def extract_requirements(jd_text,company,role):
-    low=(jd_text or '').lower(); fallback=[{'skill':s,'importance':1.0} for s in COMMON if s.lower() in low]
-    if not fallback:fallback=[{'skill':'Python','importance':.8},{'skill':'Data Structures','importance':.8},{'skill':'Problem Solving','importance':.7}]
-    prompt=f'''Extract all important technical and role skills from this job description. Normalize synonyms (e.g. JS -> JavaScript). Return only JSON array [{{"skill":"Python","importance":0.9}}]. Company={company}; Role={role}. JD:\n{jd_text[:16000]}'''
-    result=await llm.json(prompt,fallback)
-    return result if isinstance(result,list) and result else fallback
+from app.services.skill_taxonomy import TAXONOMY, validate_requirements
+
+# Keyword fallback uses the taxonomy itself, matched on word boundaries so
+# e.g. Java is not detected inside JavaScript and SQL not inside MySQL.
+_FALLBACK = [(name, re.compile(r'(?<![A-Za-z0-9+#])' + re.escape(name) + r'(?![A-Za-z0-9+#])', re.I))
+             for name in TAXONOMY]
+
+
+async def extract_requirements(jd_text, company, role):
+    text = jd_text or ''
+    fallback = [{'skill': name, 'category': TAXONOMY[name][0], 'importance': 1.0}
+                for name, pattern in _FALLBACK if pattern.search(text)]
+    if not fallback:
+        fallback = [{'skill': 'Python', 'category': 'language', 'importance': .8},
+                    {'skill': 'Data Structures', 'category': 'core_cs', 'importance': .8}]
+    prompt = f'''Extract only concrete technical skills from this job description: programming languages, frameworks/libraries, tools/platforms, databases, core computer science areas, and technical domains (e.g. Machine Learning, Computer Vision).
+Do NOT return soft skills or vague process phrases (e.g. ownership, communication, teamwork, leadership, full life cycle development) - they cannot be evidenced and are not tracked.
+Classify each skill into exactly one category: language, framework, tool_platform, database, core_cs, domain.
+Normalize synonyms (e.g. JS -> JavaScript, Golang -> Go).
+Return only JSON array [{{"skill":"Python","category":"language","importance":0.9}}]. Company={company}; Role={role}. JD:\n{text[:16000]}'''
+    result = await llm.json(prompt, fallback)
+    validated = validate_requirements(result if isinstance(result, list) else [])
+    return validated or validate_requirements(fallback)
