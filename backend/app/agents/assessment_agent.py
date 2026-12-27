@@ -186,6 +186,38 @@ def _jd_context(skill, jd_text):
     return mention[:220], work[:220]
 
 
+# Natural, varied question wording per skill (no shared template).
+PROMPTS = {
+ 'Go': "PhonePe's tools team builds cloud infrastructure components. If you had to build a backend service or infrastructure tool in Go, how far could you take it on your own?",
+ 'Perl': 'Some infrastructure automation still runs on Perl scripts. How comfortable are you reading, writing and maintaining Perl?',
+ 'Linux': 'This role runs on Linux servers. How well can you work on Linux for development, deployment and debugging?',
+ 'DevOps': 'The team owns solutions end to end, from deployment to monitoring and upkeep. How much of that DevOps work could you handle yourself?',
+ 'Mesos': 'The JD mentions Mesos as good to have for running distributed workloads. What is your actual level with Mesos?',
+ 'KVM/QEMU': 'Virtualisation with KVM/QEMU is listed as good to have here. How much have you actually worked with virtual machines?',
+ 'Python': 'Python is one of the core languages for this role. How strong is your Python when building backend services or automation?',
+ 'Java': 'Java is one of the core languages for this role. How strong is your Java for building backend services?',
+ 'React': 'NodeJS/React is good to have for internal tools here. How well can you build frontend interfaces with React?',
+ 'Node.js': 'NodeJS is good to have for internal tools here. How well can you build backend services with Node.js?',
+ 'MySQL': 'Basic database understanding, e.g. MySQL, is expected. How well can you work with MySQL in a real application?',
+ 'Elasticsearch': 'Elasticsearch is mentioned for large-scale data. How much have you used it for search or analytics?',
+ 'HBase': 'HBase is mentioned for very large datasets. What is your actual level with HBase?',
+ 'NoSQL': 'Knowledge of NoSQL databases is good to have here. How well do you understand choosing and using NoSQL?',
+ 'Aerospike': 'Aerospike is mentioned as a NoSQL option. How much have you worked with it?',
+ 'Computer Networks': 'Networking fundamentals are expected for this infrastructure role. How well can you debug network issues?',
+ 'OOP': 'Object-oriented design and clean module/class interfaces are expected. How strong is your OOP design?',
+ 'Design Patterns': 'Design patterns are mentioned for building large applications. How well can you apply them in real code?',
+ 'Docker': 'How well can you containerise and run applications with Docker?',
+ 'Kubernetes': 'How much have you deployed or operated services on Kubernetes?',
+ 'AWS': 'How well can you deploy and operate services on AWS?',
+ 'Machine Learning': 'How well can you build and evaluate machine learning models?',
+ 'Data Structures': 'How strong are you at choosing data structures and solving coding problems?',
+ 'Algorithms': 'How strong are you at designing algorithms and analysing complexity?',
+ 'System Design': 'How well can you design scalable backend systems?',
+ 'SQL': 'How well can you query relational databases with SQL?',
+ 'REST APIs': 'How well can you design and build REST APIs?',
+ 'Git': 'How comfortable are you working in a team with Git?',
+}
+
 # Concrete proficiency levels per skill category. The scenario in the prompt
 # comes from the JD; these describe what the student can do in it.
 _LEVELS = {
@@ -233,13 +265,12 @@ def _fallback_question(skill, company, role, jd_text):
     where = f'the {role} role at {company}' if role and company else 'this role'
     scenario, options = SCENARIOS.get(skill, (None, None))
     if scenario:
-        prompt = (f'For {where}, this skill is about {scenario}. '
-                  f'Which best describes what you can do today?')
+        prompt = PROMPTS.get(skill) or f'How would you rate your current level in {scenario}?'
         topic = scenario[0].upper() + scenario[1:]
         return prompt, options, topic
     _, category = canonical_skill(skill)
     levels = _LEVELS.get(category or 'domain', _LEVELS['domain'])
-    prompt = f'For {where}, which best describes what you can do with {skill} today?'
+    prompt = f'How would you rate your current level with {skill}?'
     return prompt, [level.format(s=skill) for level in levels], f'{skill} in this role'
 
 async def make_questions(gaps, company='', role='', jd_text=''):
