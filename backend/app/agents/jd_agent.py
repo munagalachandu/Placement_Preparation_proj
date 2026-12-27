@@ -5,8 +5,12 @@ from app.services.skill_taxonomy import TAXONOMY, validate_requirements
 
 # Keyword fallback uses the taxonomy itself, matched on word boundaries so
 # e.g. Java is not detected inside JavaScript and SQL not inside MySQL.
-_FALLBACK = [(name, re.compile(r'(?<![A-Za-z0-9+#])' + re.escape(name) + r'(?![A-Za-z0-9+#])', re.I))
-             for name in TAXONOMY]
+def _pattern(names):
+    alts = '|'.join(re.escape(n) for n in sorted(names, key=len, reverse=True))
+    return re.compile(r'(?<![A-Za-z0-9+#-])(?:' + alts + r')(?![A-Za-z0-9+#-])', re.I)
+
+
+_FALLBACK = [(name, _pattern([name] + TAXONOMY[name][1])) for name in TAXONOMY]
 
 
 async def extract_requirements(jd_text, company, role):

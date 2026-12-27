@@ -27,7 +27,7 @@ TAXONOMY = {
     # frameworks / libraries
     'React': ('framework', ['react.js', 'reactjs']),
     'Angular': ('framework', []), 'Vue.js': ('framework', ['vue']),
-    'Node.js': ('framework', ['nodejs', 'node']),
+    'Node.js': ('framework', ['nodejs', 'node', 'node js']),
     'Express': ('framework', ['express.js']),
     'Next.js': ('framework', ['nextjs']),
     'FastAPI': ('framework', []), 'Flask': ('framework', []),
@@ -53,6 +53,9 @@ TAXONOMY = {
     'GraphQL': ('tool_platform', []), 'Power BI': ('tool_platform', ['powerbi']),
     'Excel': ('tool_platform', []), 'Figma': ('tool_platform', []),
     'Firebase': ('tool_platform', []), 'Supabase': ('tool_platform', []),
+    'Mesos': ('tool_platform', []), 'KVM/QEMU': ('tool_platform', ['kvm', 'qemu']),
+    'Elasticsearch': ('tool_platform', []), 'HBase': ('database', []),
+    'NoSQL': ('database', []), 'Aerospike': ('database', []),
     # databases
     'MySQL': ('database', []), 'PostgreSQL': ('database', ['postgres']),
     'MongoDB': ('database', ['mongo']), 'SQLite': ('database', []),
@@ -64,7 +67,8 @@ TAXONOMY = {
     'Operating Systems': ('core_cs', ['os']),
     'Computer Networks': ('core_cs', ['networking', 'networks']),
     'DBMS': ('core_cs', ['database management systems']),
-    'OOP': ('core_cs', ['object oriented programming', 'oops']),
+    'OOP': ('core_cs', ['object oriented programming', 'oops', 'object-oriented design', 'object oriented design']),
+    'Design Patterns': ('core_cs', []),
     'Testing': ('core_cs', ['unit testing', 'software testing']),
     'Compiler Design': ('core_cs', []),
     # domain
