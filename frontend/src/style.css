@@ -57,3 +57,5 @@
 .topic-level{flex:0 0 78px;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:#8b97aa;padding-top:5px}
 .topic-chips{display:flex;flex-wrap:wrap;gap:6px}
 .topic-chip{background:#1c2740;border:1px solid #2b3a5c;color:#c6d4ee;font-size:12px;padding:4px 10px;border-radius:20px}
+.topic-chip{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.topic-chip.known{background:#1e3328;border-color:#2f5c40;color:#8fe3b0;text-decoration:line-through}

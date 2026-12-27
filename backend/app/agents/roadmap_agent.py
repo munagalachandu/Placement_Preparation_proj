@@ -109,6 +109,21 @@ def _tasks(skill, role, preferences):
     return tasks[:6]
 
 
+def _with_revision(topics, known):
+    # Known topics are not skipped: they come back as a short revision
+    # group so the student brushes up before interviews.
+    if not known:
+        return topics
+    known_set = {t.lower() for t in known}
+    cleaned = []
+    for group in topics:
+        remaining = [t for t in group['topics'] if t.lower() not in known_set]
+        if remaining:
+            cleaned.append({'level': group['level'], 'topics': remaining})
+    cleaned.append({'level': 'revision', 'topics': list(known)})
+    return cleaned
+
+
 def _valid_topics(topics):
     """Return normalised LLM topics, or None if the shape is wrong."""
     if not isinstance(topics, list) or not topics:
@@ -119,7 +134,7 @@ def _valid_topics(topics):
             return None
         level = str(group.get('level') or '').strip().lower()
         items = group.get('topics')
-        if level not in ('foundation', 'core', 'advanced') or not isinstance(items, list):
+        if level not in ('foundation', 'core', 'advanced', 'revision') or not isinstance(items, list):
             return None
         items = [str(t).strip() for t in items if str(t).strip()][:6]
         if not items:
@@ -128,7 +143,7 @@ def _valid_topics(topics):
     return out or None
 
 
-async def make_roadmap(company, role, gaps, preferences, retrieved=None, profile_context=None, jd_text=''):
+async def make_roadmap(company, role, gaps, preferences, retrieved=None, profile_context=None, jd_text='', known_topics=None):
     preferences = preferences or {}
     selected, schedule = _apply_preferences(gaps, preferences)
     fallback = []
@@ -139,7 +154,7 @@ async def make_roadmap(company, role, gaps, preferences, retrieved=None, profile
             'reason': f'{skill} has {g["priority"]} priority with {g["gap"]} points of estimated gap and {round(g["required_importance"] * 100)}% JD importance.',
             'estimated_hours': g['estimated_hours'],
             'tasks': _tasks(skill, role, preferences),
-            'topics': topics_for(skill),
+            'topics': _with_revision(topics_for(skill), (known_topics or {}).get(skill, [])),
             'details': {
                 'outcome': f'Raise confidence in {skill} toward the selected target competency.',
                 'practice': 'Use a small hands-on task rather than passive reading; keep the solution in a Git repository.',
@@ -158,7 +173,7 @@ async def make_roadmap(company, role, gaps, preferences, retrieved=None, profile
     prompt = f"""Personalise this placement preparation plan for {company} — {role}.
 Keep exactly the same skills, order and estimated_hours. Do not add or remove skills.
 For each skill, generate "topics": 3 groups (foundation, core, advanced), 3-5 short topic names each, ordered basics to advanced.
-Use the job description to choose topics the role actually needs, and the student profile to skip topics they already have evidence for and start from their current level.
+Use the job description to choose topics the role actually needs, and the student profile to start from their current level. Topics they already know go in a 'revision' group for brush-up, not as new learning.
 Preferences: {preferences}
 Student profile (skills, projects, experience from resume/profile): {profile_context or 'not available'}
 Job description: {str(jd_text)[:3000]}
@@ -173,6 +188,6 @@ Do not invent company-specific facts unless supported by the retrieved context."
             plan = []
             for r, f in zip(result, fallback):
                 merged = {**f, **r, 'order': f['order'], 'skill': f['skill'],
-                          'estimated_hours': f['estimated_hours'], 'topics': _valid_topics(r.get('topics')) or f['topics']}
+                          'estimated_hours': f['estimated_hours'], 'topics': _with_revision(_valid_topics(r.get('topics')) or f['topics'], (known_topics or {}).get(f['skill'], []))}
                 plan.append(merged)
     return {'plan': plan, 'schedule': schedule}

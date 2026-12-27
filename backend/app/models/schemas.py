@@ -21,6 +21,7 @@ class ProfileRequest(BaseModel):
     summary:str=''
     skills:List[str]=Field(default_factory=list)
     excluded_skills:List[str]=Field(default_factory=list)
+    known_topics:Dict[str,List[str]]=Field(default_factory=dict)
     projects:List[Dict[str,Any]]=Field(default_factory=list)
     internships:List[Dict[str,Any]]=Field(default_factory=list)
     certifications:List[Dict[str,Any]]=Field(default_factory=list)

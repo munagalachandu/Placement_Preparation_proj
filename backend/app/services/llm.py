@@ -10,6 +10,24 @@ if not logger.handlers:
     logger.propagate = False
 
 
+def _extract_json(text):
+    """Parse JSON from an LLM response, tolerating fences and prose around it."""
+    cleaned = text.strip().removeprefix('```json').removeprefix('```').removesuffix('```').strip()
+    try:
+        return json.loads(cleaned)
+    except Exception:
+        pass
+    # Find the outermost [...] or {...} span and try that.
+    for opener, closer in (('[', ']'), ('{', '}')):
+        start, end = cleaned.find(opener), cleaned.rfind(closer)
+        if start != -1 and end > start:
+            try:
+                return json.loads(cleaned[start:end + 1])
+            except Exception:
+                continue
+    return None
+
+
 class LLMRouter:
     def __init__(self):
         self.providers = [x.strip().lower() for x in settings.llm_providers.split(',') if x.strip()]
@@ -36,7 +54,7 @@ class LLMRouter:
                              json={'model': model,
                                    'messages': [{'role': 'system', 'content': system},
                                                 {'role': 'user', 'content': prompt}],
-                                   'temperature': .2, 'max_tokens': 3500})
+                                   'temperature': .2, 'max_tokens': 8000})
             r.raise_for_status()
             return r.json()['choices'][0]['message']['content']
 
@@ -52,7 +70,11 @@ class LLMRouter:
             try:
                 logger.info('[%s] Calling LLM provider %s (model %s)...', process, p, self.config(p)[2])
                 text = await self._call(p, prompt, system)
-                logger.info('[%s] LLM provider %s responded (%d chars)', process, p, len(text or ''))
+                if not (text or '').strip():
+                    logger.warning('[%s] LLM provider %s returned empty content '
+                                   '(reasoning models can do this when max_tokens is consumed by reasoning), trying next provider', process, p)
+                    continue
+                logger.info('[%s] LLM provider %s responded (%d chars)', process, p, len(text))
                 return text
             except Exception as exc:
                 logger.warning('[%s] LLM provider %s failed (%s), trying next provider', process, p, exc)
@@ -65,14 +87,13 @@ class LLMRouter:
         if not text:
             logger.info('[%s] Result source: FALLBACK (template/deterministic)', process)
             return fallback
-        text = text.strip().removeprefix('```json').removeprefix('```').removesuffix('```').strip()
-        try:
-            parsed = json.loads(text)
+        parsed = _extract_json(text)
+        if parsed is not None:
             logger.info('[%s] Result source: LLM (valid JSON)', process)
             return parsed
-        except Exception:
-            logger.warning('[%s] LLM returned invalid JSON -> using fallback. Result source: FALLBACK', process)
-            return fallback
+        logger.warning('[%s] LLM returned invalid JSON -> using fallback. Result source: FALLBACK. '
+                       'Response started with: %r', process, text.strip()[:200])
+        return fallback
 
     def status(self):
         return {'order': self.providers,
