@@ -3,6 +3,153 @@ import re
 from app.services.llm import llm
 from app.services.skill_taxonomy import TAXONOMY, canonical_skill
 
+# Skill-specific scenarios: (scenario, [4 proficiency options])
+# Used when no LLM provider is configured, so questions stay concrete and
+# different per skill instead of one template with the name swapped.
+SCENARIOS = {
+ 'Go': ("building a backend service or infrastructure tool in Go",
+   ["I would need guidance to write and run a basic Go program.",
+    "I can write simple Go programs using structs, functions and error handling with documentation.",
+    "I can build a Go service with goroutines/channels, unit tests and proper error handling independently.",
+    "I can design concurrent Go systems, profile performance and explain trade-offs."]),
+ 'Perl': ("maintaining or automating work with Perl scripts",
+   ["I would need guidance to read or modify a Perl script.",
+    "I can write simple Perl scripts for text/file processing with documentation.",
+    "I can maintain Perl automation, use modules/CPAN and debug scripts independently.",
+    "I can refactor legacy Perl into maintainable modules and optimise it."]),
+ 'Python': ("building backend services or automation in Python",
+   ["I would need guidance to write and debug basic Python code.",
+    "I can write Python scripts and simple APIs using documentation.",
+    "I can build tested Python services/automation with proper structure independently.",
+    "I can design scalable Python systems, optimise performance and explain trade-offs."]),
+ 'Java': ("building backend services in Java",
+   ["I would need guidance to write and compile basic Java code.",
+    "I can write Java classes using OOP, collections and exceptions with documentation.",
+    "I can build tested Java services with proper design patterns independently.",
+    "I can design scalable Java systems, tune JVM performance and explain trade-offs."]),
+ 'Linux': ("working on Linux servers for development and deployment",
+   ["I would need guidance for basic Linux commands and file operations.",
+    "I can use common Linux commands, permissions and package managers with documentation.",
+    "I can debug services, logs, networking and processes on Linux independently.",
+    "I can administer and tune Linux systems for reliability and performance."]),
+ 'DevOps': ("deploying and operating services with CI/CD, monitoring and infrastructure automation",
+   ["I would need guidance to deploy an application or set up a pipeline.",
+    "I can follow existing CI/CD and deployment steps with documentation.",
+    "I can set up CI/CD, containers, monitoring and troubleshoot deployments independently.",
+    "I can design the deployment/infrastructure strategy, reliability and cost trade-offs."]),
+ 'Mesos': ("running distributed workloads on Apache Mesos",
+   ["I have only heard of Mesos and would need a walkthrough.",
+    "I understand Mesos concepts like masters, agents and frameworks at a basic level.",
+    "I can deploy and debug workloads on Mesos independently.",
+    "I can design resource scheduling and failure handling on Mesos at scale."]),
+ 'KVM/QEMU': ("running and managing virtual machines with KVM/QEMU",
+   ["I have only heard of KVM/QEMU and would need a walkthrough.",
+    "I understand basic virtualisation concepts and can start a VM with guidance.",
+    "I can create, configure and troubleshoot KVM/QEMU virtual machines independently.",
+    "I can tune VM performance, networking and storage for production workloads."]),
+ 'Elasticsearch': ("searching and analysing large volumes of data with Elasticsearch",
+   ["I would need guidance to run a basic Elasticsearch query.",
+    "I can index documents and write simple search queries with documentation.",
+    "I can design mappings, aggregations and debug cluster/query issues independently.",
+    "I can tune sharding, relevance and cluster performance at scale."]),
+ 'HBase': ("storing and querying very large datasets in HBase",
+   ["I have only heard of HBase and would need a walkthrough.",
+    "I understand HBase tables, row keys and column families at a basic level.",
+    "I can design row keys and query HBase independently for real workloads.",
+    "I can tune region splitting, compaction and performance at scale."]),
+ 'NoSQL': ("choosing and using NoSQL databases for large-scale data",
+   ["I would need guidance on when to use NoSQL over SQL.",
+    "I understand basic NoSQL types and can do simple CRUD with documentation.",
+    "I can model data and query a NoSQL database independently for a real use case.",
+    "I can compare NoSQL systems and design for consistency, partitioning and scale."]),
+ 'Aerospike': ("using Aerospike as a high-performance NoSQL database",
+   ["I have only heard of Aerospike and would need a walkthrough.",
+    "I understand its basic data model and can do simple operations with guidance.",
+    "I can model data and query Aerospike independently.",
+    "I can tune Aerospike clusters for latency and throughput at scale."]),
+ 'MySQL': ("working with MySQL databases in production applications",
+   ["I would need guidance to write basic SQL queries.",
+    "I can write SELECT, joins and simple schema changes with documentation.",
+    "I can design schemas/indexes, write complex queries and debug slow queries independently.",
+    "I can tune MySQL at scale, reason about execution plans and replication."]),
+ 'React': ("building frontend interfaces with React",
+   ["I would need a walkthrough to set up and run a React app.",
+    "I can build components with props/state by following examples.",
+    "I can build a complete React feature with routing, API integration and state management independently.",
+    "I can design frontend architecture, optimise rendering performance and justify choices."]),
+ 'Node.js': ("building backend services with Node.js",
+   ["I would need guidance to run a basic Node.js server.",
+    "I can build simple Express APIs with documentation.",
+    "I can build tested Node.js services with auth, validation and database integration independently.",
+    "I can design scalable Node.js systems and optimise event-loop performance."]),
+ 'Computer Networks': ("debugging network issues in distributed systems",
+   ["I know basic terms like IP and ports but would need guidance.",
+    "I understand TCP/UDP, DNS and HTTP basics and can use ping/curl with documentation.",
+    "I can debug connectivity, latency and DNS/TLS issues independently.",
+    "I can design network architecture and reason about load balancing and failure modes."]),
+ 'OOP': ("designing object-oriented code with clean class interfaces",
+   ["I know terms like class and inheritance but would need guidance to apply them.",
+    "I can write classes using encapsulation and inheritance in simple cases.",
+    "I can design module/class interfaces using OOP principles independently.",
+    "I can evaluate design alternatives and refactor large codebases for maintainability."]),
+ 'Design Patterns': ("applying design patterns to structure large applications",
+   ["I have heard of patterns like Singleton/Factory but would need guidance.",
+    "I can recognise and use a few common patterns with examples.",
+    "I can choose and apply suitable patterns in real code independently.",
+    "I can evaluate pattern trade-offs and refactor architecture accordingly."]),
+ 'Docker': ("containerising applications with Docker",
+   ["I would need guidance to build and run a Docker image.",
+    "I can write a basic Dockerfile and run containers with documentation.",
+    "I can containerise a multi-service app with compose, volumes and networking independently.",
+    "I can optimise images and design container deployment for production."]),
+ 'Kubernetes': ("deploying and operating services on Kubernetes",
+   ["I have only heard of Kubernetes and would need a walkthrough.",
+    "I understand pods/services/deployments and can apply YAML with documentation.",
+    "I can deploy, scale and debug services on Kubernetes independently.",
+    "I can design cluster architecture, networking and reliability at scale."]),
+ 'AWS': ("deploying services on AWS",
+   ["I would need a walkthrough to use basic AWS services.",
+    "I can use EC2/S3 basics by following documentation.",
+    "I can deploy and troubleshoot a service on AWS independently.",
+    "I can design secure, observable, cost-aware AWS architecture."]),
+ 'Machine Learning': ("building and evaluating machine learning models",
+   ["I would need guidance to train a basic model.",
+    "I can train standard models with scikit-learn/PyTorch using documentation.",
+    "I can build, evaluate and debug ML pipelines independently.",
+    "I can design experiments, handle data leakage and justify model/metric choices."]),
+ 'Data Structures': ("solving coding problems with the right data structures",
+   ["I would need guidance to choose a data structure for a problem.",
+    "I can use arrays, hashmaps, stacks/queues and basic trees with documentation.",
+    "I can solve medium coding problems and analyse time/space complexity independently.",
+    "I can design custom structures and optimise for large-scale constraints."]),
+ 'Algorithms': ("designing algorithms and analysing complexity",
+   ["I would need guidance to approach an algorithmic problem.",
+    "I can implement sorting/searching and basic recursion with documentation.",
+    "I can solve medium problems with DP/graphs and analyse complexity independently.",
+    "I can design and prove efficient algorithms for hard constraints."]),
+ 'System Design': ("designing scalable backend systems",
+   ["I would need guidance to structure a system design answer.",
+    "I understand basics like load balancers, caching and databases at a high level.",
+    "I can design a scalable service with APIs, storage and caching independently.",
+    "I can reason about consistency, partitioning, failure modes and cost at scale."]),
+ 'SQL': ("querying relational databases with SQL",
+   ["I would need guidance to write basic SELECT queries.",
+    "I can write joins, filtering and aggregations with documentation.",
+    "I can write complex queries, design schemas/indexes and debug performance independently.",
+    "I can optimise queries and schema design at scale."]),
+ 'REST APIs': ("designing and building REST APIs",
+   ["I would need an example to create a basic endpoint.",
+    "I can build simple CRUD endpoints with documentation.",
+    "I can design APIs with validation, auth, errors and tests independently.",
+    "I can design versioned, secure, observable APIs at scale."]),
+ 'Git': ("working in a team with Git",
+   ["I would need guidance for basic commit/push/pull.",
+    "I can commit, branch and resolve simple conflicts with guidance.",
+    "I can manage branches, rebase/merge and resolve conflicts independently.",
+    "I can choose branching strategies and recover from Git mistakes."]),
+}
+
+
 
 def _jd_context(skill, jd_text):
     """Pull the JD lines that mention this skill, plus the role's main work.
@@ -84,22 +231,20 @@ _LEVELS = {
 def _fallback_question(skill, company, role, jd_text):
     mention, work = _jd_context(skill, jd_text)
     where = f'the {role} role at {company}' if role and company else 'this role'
-    if mention:
-        prompt = (f'This JD says: "{mention}" '
-                  f'For {where}, which best describes what you can do with {skill} today?')
-    elif work:
-        prompt = (f'In {where}, the work includes: "{work}" '
-                  f'Which best describes what you can do with {skill} in that work today?')
-    else:
-        prompt = f'For {where}, which best describes what you can do with {skill} today?'
+    scenario, options = SCENARIOS.get(skill, (None, None))
+    if scenario:
+        prompt = (f'For {where}, this skill is about {scenario}. '
+                  f'Which best describes what you can do today?')
+        topic = scenario[0].upper() + scenario[1:]
+        return prompt, options, topic
     _, category = canonical_skill(skill)
     levels = _LEVELS.get(category or 'domain', _LEVELS['domain'])
-    return prompt, [level.format(s=skill) for level in levels]
-
+    prompt = f'For {where}, which best describes what you can do with {skill} today?'
+    return prompt, [level.format(s=skill) for level in levels], f'{skill} in this role'
 
 async def make_questions(gaps, company='', role='', jd_text=''):
     candidates = [g for g in gaps if g.get('unknown') or (g.get('confidence', 0) < .55 and g.get('gap', 0) >= 1.25)]
-    candidates = candidates[:8]
+    candidates = sorted(candidates, key=lambda g: g.get('required_importance', 1) * g.get('gap', 0), reverse=True)[:6]
     if not candidates:
         return []
 
@@ -118,9 +263,8 @@ JD: {jd_text[:12000]}
 Skills needing assessment: {candidates}'''
     fallback = []
     for g in candidates:
-        prompt_text, options = _fallback_question(g['skill'], company, role, jd_text)
-        mention,_work=_jd_context(g['skill'],jd_text)
-        fallback.append({'skill':g['skill'],'topic':(mention[:80] if mention else f"{g['skill']} in this role"),'importance':g.get('required_importance',1),'prompt':prompt_text,'options':options})
+        prompt_text, options, topic = _fallback_question(g['skill'], company, role, jd_text)
+        fallback.append({'skill':g['skill'],'topic':topic,'importance':g.get('required_importance',1),'prompt':prompt_text,'options':options})
     result = await llm.json(prompt, fallback)
     if not isinstance(result, list):
         return fallback
@@ -139,4 +283,4 @@ Skills needing assessment: {candidates}'''
     for f in fallback:
         if f['skill'].lower() not in existing:
             out.append(f)
-    return out[:8]
+    return out[:6]

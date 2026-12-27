@@ -15,7 +15,18 @@ _FALLBACK = [(name, _pattern([name] + TAXONOMY[name][1])) for name in TAXONOMY]
 
 async def extract_requirements(jd_text, company, role):
     text = jd_text or ''
-    fallback = [{'skill': name, 'category': TAXONOMY[name][0], 'importance': 1.0}
+    # Importance from how the JD frames the skill: core requirement vs
+    # 'good to have' / bonus, so assessment asks about core skills first.
+    low = text.lower()
+    def importance(pattern):
+        for m in pattern.finditer(text):
+            window = low[max(0, m.start() - 90):m.end() + 60]
+            if any(k in window for k in ('deep expertise', 'expertise in', 'must have', 'required')):
+                return 1.0
+            if any(k in window for k in ('good to have', 'bonus', 'awareness of', 'familiarity')):
+                return 0.4
+        return 0.8
+    fallback = [{'skill': name, 'category': TAXONOMY[name][0], 'importance': importance(pattern)}
                 for name, pattern in _FALLBACK if pattern.search(text)]
     if not fallback:
         fallback = [{'skill': 'Python', 'category': 'language', 'importance': .8},
