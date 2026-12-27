@@ -296,7 +296,7 @@ Skills needing assessment: {candidates}'''
     for g in candidates:
         prompt_text, options, topic = _fallback_question(g['skill'], company, role, jd_text)
         fallback.append({'skill':g['skill'],'topic':topic,'importance':g.get('required_importance',1),'prompt':prompt_text,'options':options})
-    result = await llm.json(prompt, fallback)
+    result = await llm.json(prompt, fallback, process='assessment-questions')
     if not isinstance(result, list):
         return fallback
     # Keep only safe, usable question objects and fall back per skill if needed.

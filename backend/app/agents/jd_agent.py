@@ -36,6 +36,6 @@ Do NOT return soft skills or vague process phrases (e.g. ownership, communicatio
 Classify each skill into exactly one category: language, framework, tool_platform, database, core_cs, domain.
 Normalize synonyms (e.g. JS -> JavaScript, Golang -> Go).
 Return only JSON array [{{"skill":"Python","category":"language","importance":0.9}}]. Company={company}; Role={role}. JD:\n{text[:16000]}'''
-    result = await llm.json(prompt, fallback)
+    result = await llm.json(prompt, fallback, process='jd-skill-extraction')
     validated = validate_requirements(result if isinstance(result, list) else [])
     return validated or validate_requirements(fallback)

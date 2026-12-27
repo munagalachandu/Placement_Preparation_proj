@@ -166,7 +166,7 @@ Plan with fallback topics: {fallback}
 Retrieved company/interview context: {context}
 Return ONLY the JSON array with order, skill, reason, estimated_hours, topics [{{level, topics[]}}], tasks (4-6 concrete tasks), details {{outcome, practice, interview_focus, evidence_to_add}}, resources (0-4).
 Do not invent company-specific facts unless supported by the retrieved context."""
-    result = await llm.json(prompt, fallback)
+    result = await llm.json(prompt, fallback, process='roadmap-topics-and-tasks')
     plan = fallback
     if isinstance(result, list) and len(result) == len(fallback):
         if all(isinstance(r, dict) and r.get('skill') == f['skill'] for r, f in zip(result, fallback)):
